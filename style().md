@@ -31,7 +31,7 @@ style { 'prototype-name', prototype_table }
 
 ## Examples
 
-Basic retrieval:
+Basic retrieval of raw prototype:
 
 ```lua
 local proto = style 'frame-style'
