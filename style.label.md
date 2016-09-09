@@ -4,7 +4,7 @@
 
 The settings table and all properties within it are optional (defaults shown in comments)...
 
-```
+```lua
 local proto = style.label 'prototype-name' {
   extends    = Prototype; --> 'label_style'
   visible    = Boolean; --> true
