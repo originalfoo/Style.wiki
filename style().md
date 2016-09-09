@@ -18,9 +18,20 @@ If the specified prototype doesn't exist, `nil` is returned as first value.
 
 ## Example
 
+Basic retrieval:
+
 ```lua
 local proto, name = style('frame-style')
 
 -- proto will be a table containing the 'frame-style' prototype
 -- name will be the string prototype name you specified, 'frame-style'
 ```
+
+Changing an existing style:
+
+```lua
+-- change default frame title color to red
+style('frame-style').font_color = color '#f00'
+```
+
+Remember that the prototypes returned from `style()` are in vanilla Factorio format, not the concise format used to define styles using the [Style API](Style API).
