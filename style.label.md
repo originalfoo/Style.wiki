@@ -8,9 +8,9 @@ The settings table and all properties within it are optional (defaults shown in 
 local proto = style.label 'prototype-name' {
   extends    = Prototype; --> 'label_style'
   visible    = Boolean; --> true
-  size       = Size; --> nil
-  minSize    = Size; --> nil
-  maxSize    = Size; --> nil
+  size       = Size; --> nil = stretch to fit contents
+  minSize    = Size; --> {0,0}
+  maxSize    = Size; --> nil = stretch to fit contents
   padding    = Padding; --> {0,0,0,0}
   align      = Alignment; --> 'left'
   font       = Prototype; --> 'default'
@@ -18,3 +18,4 @@ local proto = style.label 'prototype-name' {
 }
 ```
 
+For details of value types, see [Value Types](Value Types) and [Array Parser](Array Parser).
