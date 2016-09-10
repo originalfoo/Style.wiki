@@ -8,7 +8,7 @@
 
 Where:
 
-* `<imageProperty>` (Property) = a property that accepts image objects
+* `<imageProperty>` (Property) = a property that accepts `type = 'monolith'` image objects
 * `<File>` (String) = file name or path (see [`style.path`](style.path) for full details)
 * `<Settings>` (Table) = image settings object
 
