@@ -70,3 +70,49 @@ style.button 'centred-red-semibold' {
   font  = 'default-semibold';
 }
 ```
+
+Define custom images for button states, and left-click sound effect (see also: [`style.path`](style.path), [image API](image API), [sound API](sound API)):
+
+```lua
+-- folder containing gui element images
+style.path = '__MyModName__/graphics/'
+
+-- caption colors
+local colors = {
+  default  = color '#FF9F1BCC'; -- translucent factorio orange
+  hover    = color '#000C'; -- translucent black
+  clicked  = color '#EEEC'; -- translucent white(ish)
+  disabled = color '#888C'; -- translucent dark grey
+}
+
+style.button 'custom_button' {
+  -- if a file path starts with `__`, the `style.path` is ignored
+  sound = sound.effect '__core__/sound/gui-click.ogg';
+
+  default = {
+    color = colors.default;
+    background = image.none; -- no image
+  };
+
+  hover = {
+    color = colors.hover;
+    -- 'buttons.png' is prefixed with `style.path`,
+    -- resulting in '__MyModName__/graphics/buttons.png'
+    background = image.monolith 'buttons.png' {
+      autoSize = true, pos = 0, size = 3
+    };
+  };
+
+  clicked = {
+    color = colors.clicked;
+    background = image.monolith 'buttons.png' {
+      autoSize = true, pos = {3,0}, size = 3
+    };
+  };
+
+  disabled = {
+    color = colors.disabled;
+    background = image.none;
+  };
+}
+```
