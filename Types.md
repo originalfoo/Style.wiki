@@ -51,6 +51,24 @@ style.flow 'my-flow' {
 }
 ```
 
+## Border
+
+Defines the width of the top, right, bottom and left border of a monolith image (in practice, this seems to have no effect whatsoever on the image or element). It is passed through the [Array Parser](Array Parser), so it can accept shorthand notations.
+
+For example, to remove border from an image:
+
+```lua
+local noBorder = image.monolith 'someImage.png' { border = 0 }
+-- equivalent to: border = {0,0,0,0}
+```
+
+If you specify top and right values, the bottom and left values will default to top and right.
+
+```lua
+local mirroredBorder = image.monolith 'someImage.png' { border = {1,2} }
+-- equivalent to: border = {1,2,1,2}
+```
+
 ## Color
 
 A Factorio-style [Color table](http://lua-api.factorio.com/latest/Concepts.html#Color).
