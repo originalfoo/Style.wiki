@@ -12,3 +12,4 @@ Planned for future versions:
 * `style.grid` - for `table` styles
 * `style.checkbox`
 * `style.progress` - for `progressbar` styles
+* any others?
