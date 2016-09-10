@@ -73,6 +73,10 @@ style.label 'blue-text' {
 }
 ```
 
+## Image
+
+See [image API](image API).
+
 ## Padding
 
 Defines the top, right, bottom and left padding of an element. It is passed through the [Array Parser](Array Parser), so it can accept shorthand notations.
@@ -130,3 +134,7 @@ style.frame 'wide-frame' {
   size = {200,50} -- 200px wide, 50px high
 }
 ```
+
+## Sound
+
+See [sound API](sound API).
