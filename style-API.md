@@ -8,7 +8,7 @@ The global `style` object is used to create and retrieve [`LuaGuiElement`](http:
 
 Planned for future versions:
 
-* style.textbox
-* style.grid - for `table` styles
-* style.checkbox
-* style.progress - for `progressbar` styles
+* `style.textbox`
+* `style.grid` - for `table` styles
+* `style.checkbox`
+* `style.progress` - for `progressbar` styles
