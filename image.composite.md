@@ -3,7 +3,7 @@
 > ![Corner image](http://i.imgur.com/exO35eR.png)  
 > See [this forum topic](https://forums.factorio.com/viewtopic.php?p=151025#p151025) for explanation.  
 >  
-> Note: The corner size causes extra padding (of the same size) to be added to the `LuaGuiElement` that uses the style. So if you have a button with `padding = 1`, and use a composite image with `corner = 3`, the button will end up with an equivalent of `padding = 4`.
+> Note: The corner size causes extra padding (of the same size) to be added to the `LuaGuiElement` that uses the style. So if you have a button with `padding = 1`, and use a composite image with `corner = 3`, the button gets an equivalent of `padding = 4`.
 
 ## Syntax
 
