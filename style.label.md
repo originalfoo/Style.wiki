@@ -27,7 +27,7 @@ The `<Settings>` table can contain the following properties (all are optional):
 * `font` ([`<Prototype>`](Types#prototype)) - caption font (default: `default`)
 * `color` ([`<Color>`](Types#color)) - caption color (default: `#FFFF` = solid white)
 
-## Example
+## Examples
 
 Define a simple label style with centred red text in the default semibold font:
 
