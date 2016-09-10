@@ -3,12 +3,12 @@
 ## Syntax
 
 ```lua
-local proto = style.label <Prototype> <Settings>
+local proto = style.label '<Name>' {<Settings>}
 ```
 
 Where:
 * `proto` = Compiled Factorio style prototype (Table)
-* `<Prototype>` = Name of stylesheet (String)
+* `<Name>` = Name of stylesheet (String)
 * `<Settings>` = Stylesheet properties (Table)
 
 > Note: The return value `proto` is just for convenience if you need to do manual adjustments to the Factorio style prototype table. Normally you won't need to do that so can just ignore it.
