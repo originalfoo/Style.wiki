@@ -17,7 +17,7 @@ Where:
 The <Settings> table can contain the following properties (all are optional):
 
 * `autoSize` ([`<Boolean>`](Types#boolean)) - should the image stretch to element dimensions? (default: `false`)
-* `border` ([`<Border>`](Types#border)) - image border (default: `{0,0,0,0}`)
+* `border` ([`<Border>`](Types#border)) - image border (default: `nil`)
 * `pos` ([`<Position>`](Types#position)) - the x,y of top-left corner of the image in the file (default: `{0,0}`)
 * `size` ([`<Size>`](Types#size)) - the width and height of the image (default: remainder of image file)
 * `scale` ([`<Number>`](Types#number)) - image scaling (default: `1.0` = normal size)
