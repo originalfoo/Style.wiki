@@ -1,0 +1,128 @@
+## Alignment
+
+Sets text alignment within an element.
+
+There are three possible values, with obvious effect:
+
+* `left` (default)
+* `center`
+* `right`
+
+The element size must be defined - either by the elements' own stylesheet (using `size` property), or a parent flow or frame stylesheet (using `autoSize` property).
+
+```lua
+style.button 'right-aligned' {
+  align = 'right';
+  size  = {200,30};
+}
+```
+
+## AutoSize
+
+Determines whether a container element, such as a frame or flow, will automatically adjust its own **width** to fit all child elements and/or the **height** of all child elements to be consistent. It is passed through the [Array Parser](Array Parser), so it can accept shorthand notations.
+
+```lua
+style.flow 'manual-sizing' {
+  autoSize = false; -- equivalent to: autoSize = {false,false}
+}
+
+style.flow 'auto-width-only' {
+  autoSize = {true,false};
+}
+
+style.flow 'auto-height-only' {
+  autoSize = {false,true};
+}
+
+style.flow 'auto-width-and-height' {
+  autoSize = true; -- equivalent to: autoSize = {true,true}
+}
+```
+
+## Boolean
+
+A simple boolean `true` or `false` value.
+
+```lua
+style.flow 'my-flow' {
+  visible = false; -- hide flows that use this style
+}
+```
+
+## Color
+
+A Factorio-style [Color table](http://lua-api.factorio.com/latest/Concepts.html#Color).
+
+> For easier maintenance, it's a good idea to define colors separately at the top of your script so that they can be referenced by name in the remainder of your script.
+
+```lua
+style.label 'red-text' {
+  color = {r=1,g=0,b=0,a=1};
+}
+```
+
+Tip: You can use the global `color` function to convert hexadecimal colors to Factorio-style Color objects:
+
+```lua
+style.label 'blue-text' {
+  color = color '#00F'; -- equivalent to: color = {r=0,g=0,b=1,a=1}
+}
+```
+
+## Padding
+
+Defines the top, right, bottom and left padding of an element. It is passed through the [Array Parser](Array Parser), so it can accept shorthand notations.
+
+For example, to remove padding from a frame title:
+
+```lua
+style.frame 'unpadded-title' {
+  title = { padding = 0 } -- equivalent to padding = {0,0,0,0}
+}
+```
+
+If you specify top and right values, the bottom and left values will default to top and right.
+
+```lua
+style.frame 'padded-title' {
+  title = { padding = {2,4} } -- equivalent to padding = {2,4,2,4}
+}
+```
+
+## Prototype
+
+The name of an existing style prototype, usually for a specific `type` of prototype.
+
+For example, the `extends` property should always point to a prototype that's the same `type` as the style being defined (if you're defining a `label_style`, it can only extend another `label_style` prototype).
+
+```lua
+style.label 'my-first-label' { .... }
+
+style.label 'my-second-label' {
+  extends = 'my-first-label';
+}
+```
+
+Another example is `font` properties - if set, they must point to a `font` prototype.
+
+```lua
+style.button 'my-button' {
+  font = 'default'; -- the default font
+}
+```
+
+## Size
+
+Defines width and height. It is passed through the [Array Parser](Array Parser), so it can accept shorthand notations.
+
+> Note: If you specify a fixed `size` property in your style, the `minSize` and `maxSize` properties of that style won't have any effect.
+
+```lua
+style.frame 'my-frame' {
+  size = 50; -- equivalent to {50,50} (width and height both 50px)
+}
+
+style.frame 'wide-frame' {
+  size = {200,50} -- 200px wide, 50px high
+}
+```
