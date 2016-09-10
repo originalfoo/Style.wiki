@@ -1,0 +1,55 @@
+> A basic image
+
+## Syntax
+
+```lua
+<imageProperty> = image.monolith '<File>' { <Settings> };
+```
+
+Where:
+
+* `<imageProperty>` = an applicable image property
+* `<File>` = file name or path (see [`style.path`](style.path) for full details) (String)
+* `<Settings>` = image settings object (Table)
+
+### Settings
+
+The <Settings> table can contain the following properties (all are optional):
+
+* `autoSize` ([`<Boolean>`](Types#boolean)) - should the image stretch to element dimensions? (default: `false`)
+* `border` ([`<Border>`](Types#border)) - image border (default: `{0,0,0,0}`)
+* `pos` ([`<Position>`](Types#position)) - the x,y of top-left corner of the image in the file (default: `{0,0}`)
+* `size` ([`<Size>`](Types#size)) - the width and height of the image (default: remainder of image file)
+* `scale` ([`<Number>`](Types#number)) - image scaling (default: `1.0` = normal size)
+* `opacity` ([`<Number>`](Types#number)) - image opacity (default: `1.0` = fully opaque)
+
+> Note: The `border`, `scale` and `opacity` properties don't appear to have any effect.
+
+## Examples
+
+Take a section of `background.png` starting at `x=0, y=3` (`pos`) and with dimensions `w=3, h=3` (`size`) and use it as background for a frame:
+
+```lua
+style.frame 'solid-frame' {
+  background = image.monolith 'background.png' { pos = {0,3}, size = 3 };
+}
+```
+
+Use a different image file for the background of each state of a button element, stretching the images to the size of the button:
+
+```lua
+style.button 'fancy-button' {
+  default = {
+    background = image.monolith 'default.png'  { autoSize = true };
+  };
+  hover = {
+    background = image.monolith 'hover.png'    { autoSize = true };
+  };
+  clicked = {
+    background = image.monolith 'clicked.png'  { autoSize = true };
+  };
+  disabled = {
+    background = image.monolith 'disabled.png' { autoSize = true };
+  };
+}
+```
