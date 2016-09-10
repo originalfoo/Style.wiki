@@ -68,9 +68,21 @@ The `<Title>` settings table can contain the following properties (all are optio
 Define a simple frame style with no padding on any of its component parts:
 
 ```lua
-style.frame 'basic-frame' {
+style.frame 'unpadded_frame' {
   padding = 0; -- frame padding
   title   = { padding = 0 }; -- title padding
   flow    = { padding = 0 }; -- flow padding
+}
+```
+
+Setting background image, colors, etc:
+
+```lua
+style.frame 'customised_frame' {
+  padding    = {0,6,3,0};
+  autoSize   = true;
+  background = image.composite 'toolbar.png' { corner = 3 };
+  title      = { padding = 0, color = color '#F00' };
+  flow       = { padding = 0, spacing = 0, autoSize = true, maxOnRow = 0 };
 }
 ```
