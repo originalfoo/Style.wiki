@@ -87,9 +87,8 @@ style.button 'custom_button' {
   };
   hover = {
     color = color '#000C'; -- translucent black
-    -- 'buttons.png' is prefixed with `style.path`, because
-    -- it doesn't start with `__`, so resulting path is:
-    -- '__MyModName__/graphics/buttons.png'
+    -- 'buttons.png' is prefixed with `style.path`,
+    -- result: '__MyModName__/graphics/buttons.png'
     background = image.monolith 'buttons.png' {
       autoSize = true, pos = 0, size = 3
     };
