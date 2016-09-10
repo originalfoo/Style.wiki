@@ -1,3 +1,5 @@
+> These are the various property and data types used by the Style mod. For detailed information on where to use them, see: [style API](style API), [image API](image API) and [sound API](sound API).
+
 ## Alignment
 
 Sets text alignment within an element.
