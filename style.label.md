@@ -13,7 +13,7 @@ Where:
 
 > Note: The return value `proto` is just for convenience if you need to do manual adjustments to the Factorio style prototype table. Normally you won't need to do that so can just ignore it.
 
-The `<Settings>` table can contain any of the following properties (all are optional, defaults shown in comments):
+The `<Settings>` table can contain the following properties (all are optional):
 
 * `inherit` ([`<Prototype>`](Types#Prototype)) - inherit properties form parent prototype (default: `label_style`)
 * `visible` ([`<Boolean>`](Types#Boolean)) - visible by default? (default: `true`)
