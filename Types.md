@@ -105,13 +105,13 @@ style.frame 'padded-title' {
 
 The name of an existing style prototype, usually for a specific `type` of prototype.
 
-For example, the `extends` property should always point to a prototype that's the same `type` as the style being defined (if you're defining a `label_style`, it can only extend another `label_style` prototype).
+For example, the `inherit` property should always point to a prototype that's the same `type` as the style being defined (if you're defining a `label_style`, it can only inherit from another `label_style` prototype).
 
 ```lua
 style.label 'my-first-label' { .... }
 
 style.label 'my-second-label' {
-  extends = 'my-first-label';
+  inherit = 'my-first-label';
 }
 ```
 
