@@ -4,7 +4,7 @@
 
 Frames have two sub-elements:
 
-* title - similar to a [label](style.label) but with fewer properties
+* title - a basic [label](style.label) element
 * flow - a fully-featured [flow](style.flow) element
 
 If no caption is set (when adding the frame to the GUI at runtime), the title element will be completely removed from the frame, so consider this when setting padding and sizes for the frame and its flow - they should work regardless of the presence of the title.
