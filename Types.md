@@ -89,7 +89,7 @@ For example, to remove padding from a frame title:
 
 ```lua
 style.frame 'unpadded-title' {
-  title = { padding = 0 } -- equivalent to padding = {0,0,0,0}
+  title = { padding = 0 } -- equivalent to: padding = {0,0,0,0}
 }
 ```
 
@@ -97,7 +97,7 @@ If you specify top and right values, the bottom and left values will default to 
 
 ```lua
 style.frame 'padded-title' {
-  title = { padding = {2,4} } -- equivalent to padding = {2,4,2,4}
+  title = { padding = {2,4} } -- equivalent to: padding = {2,4,2,4}
 }
 ```
 
