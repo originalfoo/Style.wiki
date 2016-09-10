@@ -32,6 +32,7 @@ The `<Settings>` table can contain the following properties (all are optional):
 * `scalable` ([`<Boolean>`](Types#boolean)) - scale background? (default: `true`)
 * `size` ([`<Size>`](Types#size)) - fixed size (default: `nil` = stretch to fit caption)
 * `sound` ([`<Sound>`](Types#sound)) - sound effect when clicked (default: `nil`)
+  * Supported formats: [`sound.effect`](sound.effect)
 * `visible` ([`<Boolean>`](Types#boolean)) - visible by default? (default: `true`)
 
 > Note: The `scalable` property does not seem to have any effect (or maybe it only applies to glyphs on glyph buttons?)
@@ -48,6 +49,7 @@ The button has 4 interaction states:
 For each of these states, the following properties can be defined (all are optional):
 
 * `background` ([`<Image>`](Types#image)) - background image (default: depends on state)
+  * Supported formats: [`image.none`](image.none), [`image.composite`](image.composite), [`image.monolith`](image.monolith)
 * `color` ([`<Color>`](Types#color)) - caption color (default: depends on state)
 
 ### Line
