@@ -30,14 +30,14 @@ The `<Settings>` table can contain the following properties (all are optional):
   * Not sure this property is applicable, needs further testing
 * `background` ([`<Image>`](Types#image)) - background image (default: grey background)
   * Supported formats: [`image.none`](image.none), [`image.composite`](image.composite), [`image.monolith`](image.monolith)
-* `flow` ([`<Flow>`](style.flow#settings)) - styling of the frames' flow element
+* `flow` ([`{<Flow>}`](style.flow#settings)) - styling of the frames' flow element
 * `inherit` ([`'<Prototype>'`](Types#prototype)) - inherit properties form parent prototype (default: `flow_style`)
 * `minSize` ([`<Size>`](Types#size)) - minimum size (default: `{0,0}`)
 * `maxSize` ([`<Size>`](Types#size)) - maximum size (default: `nil` = stretch to fit caption)
 * `padding` ([`<Padding>`](Types#padding)) - internal padding (default: `{2,8,8,8}`)
 * `size` ([`<Size>`](Types#size)) - fixed size (default: `nil` = stretch to fit caption)
 * `spacing` ([`<Spacing>`](Types#spacing)) - horizontal and vertical spacing between child elements (default: `{8,8}`)
-* `title` ([`<Title>`](#title)) - styling of the frames' title (label) element
+* `title` ([`{<Title>}`](#title)) - styling of the frames' title (label) element
 * `visible` ([`<Boolean>`](Types#boolean)) - visible by default? (default: `true`)
 
 > Note: The `maxOnRow` property doesn't seem to have any effect.
@@ -52,10 +52,12 @@ The `<Title>` table can contain the following properties (all are optional):
 
 ## Examples
 
-Define a simple flow style with no spacing:
+Define a simple frame style with no padding on any of its component parts:
 
 ```lua
 style.frame 'basic-frame' {
-  spacing: 0;
+  padding = 0; -- frame padding
+  title   = { padding = 0 }; -- title padding
+  flow    = { padding = 0 }; -- flow padding
 }
 ```
