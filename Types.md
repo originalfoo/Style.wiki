@@ -56,8 +56,10 @@ A Factorio-style [Color table](http://lua-api.factorio.com/latest/Concepts.html#
 > For easier maintenance, it's a good idea to define colors separately at the top of your script so that they can be referenced by name in the remainder of your script.
 
 ```lua
+local red_text = {r=1,g=0,b=0,a=1}
+
 style.label 'red-text' {
-  color = {r=1,g=0,b=0,a=1};
+  color = red_text;
 }
 ```
 
