@@ -6,3 +6,8 @@ The following types of image are currently supported:
 * [`image.composite`](image.composite) - composition images
 * [`image.monolith`](image.monolith) - monolith images
 
+Planned for future releases:
+
+* `image.sprite`
+* `image.basic` - the images that don't define a `type`
+* any others?
