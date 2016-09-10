@@ -1,4 +1,4 @@
-The global `style` object is used to create and retrieve [`LuaGuiElement`](http://lua-api.factorio.com/latest/LuaGuiElement.html) stylesheet prototypes:
+The global `style` object is used to create and retrieve [`LuaGuiElement`](http://lua-api.factorio.com/latest/LuaGuiElement.html) style prototypes:
 
 * [`style()`](style\(\)) - retrieve `data.raw['gui-style'].default` or existing style sheet on it
 * [`style.frame`](style.frame) - define frame stylesheet
