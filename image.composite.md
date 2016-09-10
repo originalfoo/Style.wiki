@@ -1,6 +1,7 @@
 > A composite image comprised of four corners and a scaled "+" shape interior.  
 > 
-> ![Corner image](http://i.imgur.com/exO35eR.png)
+> ![Corner image](http://i.imgur.com/exO35eR.png)  
+> See this [forum topic](https://forums.factorio.com/viewtopic.php?p=151025#p151025) for explanation.
 
 ## Syntax
 
