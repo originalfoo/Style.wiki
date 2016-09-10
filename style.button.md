@@ -80,25 +80,17 @@ Define custom images for button states, and left-click sound effect (see also: [
 -- set to '' if you prefer not to use it
 style.path = '__MyModName__/graphics/'
 
--- caption colors
-local colors = {
-  default  = color '#FF9F1BCC'; -- translucent factorio orange
-  hover    = color '#000C'; -- translucent black
-  clicked  = color '#EEEC'; -- translucent white(ish)
-  disabled = color '#888C'; -- translucent dark grey
-}
-
 style.button 'custom_button' {
   -- if a file path starts with `__`, the `style.path` is ignored
   sound = sound.effect '__core__/sound/gui-click.ogg';
 
   default = {
-    color = colors.default;
+    color = color '#FF9F1BCC'; -- translucent factorio orange
     background = image.none; -- no image
   };
 
   hover = {
-    color = colors.hover;
+    color = color '#000C'; -- translucent black
     -- 'buttons.png' is prefixed with `style.path`, because
     -- it doesn't start with `__`, so resulting path is:
     -- '__MyModName__/graphics/buttons.png'
@@ -108,14 +100,14 @@ style.button 'custom_button' {
   };
 
   clicked = {
-    color = colors.clicked;
+    color = color '#EEEC'; -- translucent white(ish)
     background = image.monolith 'buttons.png' {
       autoSize = true, pos = {3,0}, size = 3
     };
   };
 
   disabled = {
-    color = colors.disabled;
+    color = color '#888C'; -- translucent dark grey
     background = image.none;
   };
 }
