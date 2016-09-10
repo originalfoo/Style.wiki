@@ -8,6 +8,10 @@
 <imageProperty> = image.none;
 ```
 
+Where:
+
+* `<imageProperty>` (Property) = a property that accepts `type = 'none'` image objects
+
 ## Examples
 
 Remove the background image from a frame style:
