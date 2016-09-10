@@ -1,0 +1,36 @@
+> A composite image comprised of four corners and a scaled "+" shape interior.  
+> 
+> ![Corner image](http://i.imgur.com/exO35eR.png)
+
+## Syntax
+
+```lua
+<imageProperty> = image.composite '<File>' { <Settings> };
+```
+
+Where:
+
+* `<imageProperty>` = an applicable image property
+* `<File>` = file name or path (see [`style.path`](style.path) for full details) (String)
+* `<Settings>` = image settings object (Table)
+
+### Settings
+
+The <Settings> table can contain the following properties (all are optional):
+
+* `pos` ([`<Position>`](Types#position)) - the x,y of top-left corner of the image in the file (default: `{0,0}`)
+* `corner` ([`<Size>`](Types#size)) - the width and height of the [corner sections](https://forums.factorio.com/viewtopic.php?p=151025#p151025) (default: `{1,1}`)
+* `scale` ([`<Number>`](Types#number)) - image scaling (default: `1.0` = normal size)
+* `opacity` ([`<Number>`](Types#number)) - image opacity (default: `1.0` = fully opaque)
+
+> Note: The `scale` and `opacity` properties don't appear to have any effect.
+
+## Examples
+
+Add a composite image to frame background:
+
+```lua
+style.frame 'bordered-frame' {
+  background = image.composite 'toolbar.png' { corner = 3 };
+}
+```
