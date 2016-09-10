@@ -1,0 +1,61 @@
+> Create a `frame-style` prototype with a concise stylesheet
+
+## Note
+
+Frames have two sub-elements:
+
+* title - similar to a [label](style.label) but with fewer properties
+* flow - a fully-featured [flow](style.flow) element
+
+If no caption is set (when adding the frame to the GUI at runtime), the title element will be completely removed from the frame, so consider this when setting padding and sizes for the frame and its flow - they should work regardless of the presence of the title.
+
+## Syntax
+
+```lua
+local proto = style.frame '<Name>' {<Settings>}
+```
+
+Where:
+* `proto` = Compiled Factorio style prototype (Table)
+* `<Name>` = Name of stylesheet (String)
+* `<Settings>` = Stylesheet properties (Table)
+
+> Note: The return value `proto` is just for convenience if you need to do manual adjustments to the Factorio style prototype table. Normally you won't need to do that so can just ignore it.
+
+### Settings
+
+The `<Settings>` table can contain the following properties (all are optional):
+
+* `autoSize` ([`<AutoSize>`](Types#autosize)) - scale width to accommodate child elements, and/or scale height of child elements to be consistent (default: `{false,false}`)
+  * Not sure this property is applicable, needs further testing
+* `background` ([`<Image>`](Types#image)) - background image (default: grey background)
+  * Supported formats: [`image.none`](image.none), [`image.composite`](image.composite), [`image.monolith`](image.monolith)
+* `flow` ([`<Flow>`](style.flow#settings)) - styling of the frames' flow element
+* `inherit` ([`'<Prototype>'`](Types#prototype)) - inherit properties form parent prototype (default: `flow_style`)
+* `minSize` ([`<Size>`](Types#size)) - minimum size (default: `{0,0}`)
+* `maxSize` ([`<Size>`](Types#size)) - maximum size (default: `nil` = stretch to fit caption)
+* `padding` ([`<Padding>`](Types#padding)) - internal padding (default: `{2,8,8,8}`)
+* `size` ([`<Size>`](Types#size)) - fixed size (default: `nil` = stretch to fit caption)
+* `spacing` ([`<Spacing>`](Types#spacing)) - horizontal and vertical spacing between child elements (default: `{8,8}`)
+* `title` ([`<Title>`](#title)) - styling of the frames' title (label) element
+* `visible` ([`<Boolean>`](Types#boolean)) - visible by default? (default: `true`)
+
+> Note: The `maxOnRow` property doesn't seem to have any effect.
+
+### Title
+
+The `<Title>` table can contain the following properties (all are optional):
+
+* `color` ([`<Color>`](Types#color)) - caption color (default: `#FFFF` = solid white)
+* `font` ([`'<Prototype>'`](Types#prototype)) - caption font (default: `default`)
+* `padding` ([`<Padding>`](Types#padding)) - internal padding (default: `{0,0,15,0}`)
+
+## Examples
+
+Define a simple flow style with no spacing:
+
+```lua
+style.frame 'basic-frame' {
+  spacing: 0;
+}
+```
