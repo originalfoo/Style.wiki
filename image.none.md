@@ -12,7 +12,7 @@
 
 Remove the background image from a frame style:
 
-```
+```lua
 style.frame 'no_background' {
   background = image.none;
 }
