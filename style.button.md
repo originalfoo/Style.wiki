@@ -17,13 +17,13 @@ Where:
 
 The `<Settings>` table can contain the following properties (all are optional):
 
-* `align` ([`<Alignment>`](Types#alignment)) - caption alignment (default: `center`)
+* `align` ([`'<Alignment>'`](Types#alignment)) - caption alignment (default: `center`)
 * `clicked` ([`{<State>}`](#states)) - mouse clicked state
 * `default` ([`{<State>}`](#states)) - default state
 * `disabled` ([`{<State>}`](#states)) - disabled state
-* `font` ([`<Prototype>`](Types#prototype)) - caption font (default: `default`)
+* `font` ([`'<Prototype>'`](Types#prototype)) - caption font (default: `default`)
 * `hover` ([`{<State>}`](#states)) - mouse hover state
-* `inherit` ([`<Prototype>`](Types#prototype)) - inherit properties form parent prototype (default: `button_style`)
+* `inherit` ([`'<Prototype>'`](Types#prototype)) - inherit properties form parent prototype (default: `button_style`)
 * `line` ([`{<Line>}`](#line)) - line mode (default: `nil`)
 * `maxSize` ([`<Size>`](Types#size)) - maximum size (default: `nil` = stretch to fit caption)
 * `minSize` ([`<Size>`](Types#size)) - minimum size (default: `{0,0}`)
