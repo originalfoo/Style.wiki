@@ -2,28 +2,35 @@
 
 ## Syntax
 
-The settings table and all properties within it are optional (defaults shown in comments)...
-
 ```lua
-local proto = style.label 'prototype-name' {
-  extends = <Prototype>; --> 'label_style'
-  visible = <Boolean>; --> true
-  size    = <Size>; --> nil = stretch to fit contents
-  minSize = <Size>; --> {0,0}
-  maxSize = <Size>; --> nil = stretch to fit contents
-  padding = <Padding>; --> {0,0,0,0}
-  align   = <Alignment>; --> 'left'
-  font    = <Prototype>; --> 'default'
-  color   = <Color>; --> '#FFF' (white)
-}
+local proto = style.label <Prototype> <Settings>
 ```
 
-For details of value types, see [Value Types](Value Types) and [Array Parser](Array Parser).
+Where:
+* `proto` = Compiled Factorio style prototype (Table)
+* `<Prototype>` = Name of stylesheet (String)
+* `<Settings>` = Stylesheet properties (Table)
+
+> Note: The return value `proto` is just for convenience if you need to do manual adjustments to the Factorio style prototype table. Normally you won't need to do that so can just ignore it.
+
+The `<Settings>` table can contain any of the following properties (all are optional, defaults shown in comments):
+
+* `inherit` ([`<Prototype>`](Types#Prototype)) - parent prototype to inherit properties from (default: `label_style`)
+* `visible` ([`<Boolean>`](Types#Boolean)) - visible by default? (default: `true`)
+* `size` ([`<Size>`](Types#Size)) - fixed size? (default: `nil` = stretch to fit caption)
+* `minSize` ([`<Size>`](Types#Size)) - minimum size? (default: `{0,0}`)
+* `maxSize` ([`<Size>`](Types#Size)) - maximum size? (default: `nil` = stretch to fit caption)
+* `padding` ([`<Padding>`](Types#Padding)) - internal padding? (default: `{0,0,0,0}`)
+* `align` ([`<Alignment>`](Types#Alignment)) - caption alignment? (default: `left`)
+* `font` ([`<Prototype>`](Types#Prototype)) - caption font? (default: `default`)
+* `color` ([`<Color>`](Types#Color)) - caption color? (default: `#FFFF` = solid white)
 
 ## Example
 
+Define a simple label style with centred red text in the default semibold font:
+
 ```lua
-style.label 'centered-red-semibold' {
+style.label 'centred-red-semibold' {
   align = 'center';
   color = color '#F00';
   font  = 'default-semibold';
