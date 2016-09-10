@@ -77,6 +77,10 @@ style.label 'blue-text' {
 
 See [image API](image API).
 
+## Number
+
+Usually an integer number (unless specified otherwise).
+
 ## Padding
 
 Defines the top, right, bottom and left padding of an element. It is passed through the [Array Parser](Array Parser), so it can accept shorthand notations.
