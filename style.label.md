@@ -17,15 +17,15 @@ Where:
 
 The `<Settings>` table can contain the following properties (all are optional):
 
-* `inherit` ([`<Prototype>`](Types#Prototype)) - inherit properties form parent prototype (default: `label_style`)
-* `visible` ([`<Boolean>`](Types#Boolean)) - visible by default? (default: `true`)
-* `size` ([`<Size>`](Types#Size)) - fixed size (default: `nil` = stretch to fit caption)
-* `minSize` ([`<Size>`](Types#Size)) - minimum size (default: `{0,0}`)
-* `maxSize` ([`<Size>`](Types#Size)) - maximum size (default: `nil` = stretch to fit caption)
-* `padding` ([`<Padding>`](Types#Padding)) - internal padding (default: `{0,0,0,0}`)
-* `align` ([`<Alignment>`](Types#Alignment)) - caption alignment (default: `left`)
-* `font` ([`<Prototype>`](Types#Prototype)) - caption font (default: `default`)
-* `color` ([`<Color>`](Types#Color)) - caption color (default: `#FFFF` = solid white)
+* `inherit` ([`<Prototype>`](Types#prototype)) - inherit properties form parent prototype (default: `label_style`)
+* `visible` ([`<Boolean>`](Types#boolean)) - visible by default? (default: `true`)
+* `size` ([`<Size>`](Types#size)) - fixed size (default: `nil` = stretch to fit caption)
+* `minSize` ([`<Size>`](Types#size)) - minimum size (default: `{0,0}`)
+* `maxSize` ([`<Size>`](Types#size)) - maximum size (default: `nil` = stretch to fit caption)
+* `padding` ([`<Padding>`](Types#padding)) - internal padding (default: `{0,0,0,0}`)
+* `align` ([`<Alignment>`](Types#alignment)) - caption alignment (default: `left`)
+* `font` ([`<Prototype>`](Types#prototype)) - caption font (default: `default`)
+* `color` ([`<Color>`](Types#color)) - caption color (default: `#FFFF` = solid white)
 
 ## Example
 
