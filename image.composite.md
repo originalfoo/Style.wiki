@@ -13,9 +13,9 @@
 
 Where:
 
-* `<imageProperty>` = an applicable image property
-* `<File>` = file name or path (see [`style.path`](style.path) for full details) (String)
-* `<Settings>` = image settings object (Table)
+* `<imageProperty>` (Property) = a property that accepts image objects
+* `<File>` (String) = file name or path (see [`style.path`](style.path) for full details)
+* `<Settings>` (Table) = image settings object
 
 ### Settings
 
