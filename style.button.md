@@ -76,7 +76,8 @@ style.button 'centred-red-semibold' {
 Define custom images for button states, and left-click sound effect (see also: [`style.path`](style.path), [image API](image API), [sound API](sound API)):
 
 ```lua
--- folder containing gui element images
+-- folder containing images (mandatory)
+-- set to '' if you prefer not to use it
 style.path = '__MyModName__/graphics/'
 
 -- caption colors
@@ -98,8 +99,9 @@ style.button 'custom_button' {
 
   hover = {
     color = colors.hover;
-    -- 'buttons.png' is prefixed with `style.path`,
-    -- resulting in '__MyModName__/graphics/buttons.png'
+    -- 'buttons.png' is prefixed with `style.path`, because
+    -- it doesn't start with `__`, so resulting path is:
+    -- '__MyModName__/graphics/buttons.png'
     background = image.monolith 'buttons.png' {
       autoSize = true, pos = 0, size = 3
     };
