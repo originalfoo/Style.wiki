@@ -24,6 +24,7 @@ The `<Settings>` table can contain the following properties (all are optional):
 * `font` ([`<Prototype>`](Types#prototype)) - caption font (default: `default`)
 * `hover` ([`{<State>}`](#states)) - mouse hover state
 * `inherit` ([`<Prototype>`](Types#prototype)) - inherit properties form parent prototype (default: `button_style`)
+* `line` ([`{<Line>}`](#line)) - line mode (default: `nil`)
 * `maxSize` ([`<Size>`](Types#size)) - maximum size (default: `nil` = stretch to fit caption)
 * `minSize` ([`<Size>`](Types#size)) - minimum size (default: `{0,0}`)
 * `padding` ([`<Padding>`](Types#padding)) - internal padding (default: `{5,5,5,5}`)
