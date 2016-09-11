@@ -1,4 +1,4 @@
-> Retrieve stylesheet prototype or the container where they are stored
+> Retrieve or create stylesheet prototypes, or get the container where they are stored
 
 ## Syntax
 
