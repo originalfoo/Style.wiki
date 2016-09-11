@@ -2,7 +2,7 @@
 
 ## Features
 
-* [`style()`](style\(\)) - retrieve `data.raw['gui-style'].default` or existing style sheet on it
+* [`style()`](style\(\)) - interact directly with `data.raw['gui-style'].default`
 * [`style.frame`](style.frame) - define frame stylesheet
 * [`style.flow`](style.flow) - define flow stylesheet
 * [`style.button`](style.button) - define button / sprite-button stylesheet
