@@ -2,7 +2,7 @@
 
 ## Quick Start
 
-To enable the APIs, simply mark the mod as a dependency in your mods' `info.json`, for example (change version numbers as applicable):
+To enable the APIs, simply mark the mod as a dependency in your mods' **`info.json`**, for example (change version numbers as applicable):
 
 ```json
   "dependencies": ["Style >= 0.0.1","base >= 0.14.3"],
