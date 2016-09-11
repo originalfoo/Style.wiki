@@ -37,7 +37,7 @@ style.path = nil -- clear path at end
 You're then ready to start defining styles:
 
 ```lua
--- define a red lable
+-- define a red label
 style.label 'red-label' { color = color '#F00' }
 ```
 
