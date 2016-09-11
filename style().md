@@ -1,4 +1,6 @@
-> Retrieve or create stylesheet prototypes, or get the container where they are stored
+> Retrieve or create stylesheet prototypes, or get the container where they are stored  
+>  
+> Note: These are verbose (raw) Factorio-style prototype tables.
 
 ## Syntax
 
