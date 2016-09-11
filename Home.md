@@ -12,7 +12,8 @@ To enable the APIs, simply mark the mod as a dependency in your mods' `info.json
 
 Because all data definition scripts are run in a single, shared Lua environment, the `Style` mod automatically provides three global APIs ([`style`](style API), [`image`](image API) and [`sound`](sound API)) that you can start using in your `data.lua` and `data-final-fixes.lua` immediately.
 
-> Do NOT use in `control.lua` - these APIs are for defining prototypes during data loading stage only.
+> **Do not use in `control.lua`**  
+> These APIs are for defining prototypes during data loading stage only.
 
 ### Always set the `style.path`
 
