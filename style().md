@@ -2,7 +2,7 @@
 
 ## Syntax
 
-When use with no parameters, it returns the container object where all stylesheet prototypes are stored:
+When used with no parameters, it returns the container object where all stylesheet prototypes are stored:
 
 ```lua
 local container = style() --> data.raw['gui-style'].default
