@@ -10,23 +10,26 @@ To enable the APIs, simply mark the mod as a dependency in your mods' `info.json
 
 ### Globals automatically defined
 
-Because all data definition scripts are run in a single, shared Lua environment, as soon as the `Style` mod is loaded (which will be before your mod gets loaded, assuming you set the dependency correctly) it publishes three global APIs ([`style`](style API), [`image`](image API) and [`sound`](sound API)) that all subsequently loaded mods can use in their `data.lua` and `data-final-fixes.lua`.
+Because all data definition scripts are run in a single, shared Lua environment, the `Style` mod automatically provides three global APIs ([`style`](style API), [`image`](image API) and [`sound`](sound API)) that you can start using in your `data.lua` and `data-final-fixes.lua` immediately.
 
 > Do NOT use in/from `control.lua` - these APIs are for defining prototypes during data loading stage only.
 
 ### Always set the `style.path`
 
-**Always** define the [`style.path`](style.path) (read the docs!) before using this mod in your scripts!
+**Always** define the [`style.path`](style.path) (read those docs!), which is prefixed to image and sound filenames, before using the [image API](image API) or [sound API](sound API).
 
 ```lua
 -- in your "data.lua" and/or "data-final-fixes.lua" file(s):
 
 style.path = '__MyModName__/graphics/' -- see docs for details
 
--- your 'requires' or script goes here
+  -- your 'requires' statements go here, example:
+  require 'prototypes.styles' --> prototypes/styles.lua
 
-style.path = nil -- always clear value at end
+style.path = nil -- clear path at end
 ```
+
+> Note: You can override the path prefix on an asset by asset basis by specifying a full path in the filename, for example: `'__SomeModName__/sounds/gui-click.ogg'`.
 
 ### Defining styles
 
@@ -34,7 +37,7 @@ You're then ready to start defining styles:
 
 ```lua
 -- define a red lable
-style.label 'red-label' { color = color '#f00' }
+style.label 'red-label' { color = color '#F00' }
 ```
 
 See [style API](style API), [image API](image API) and [sound API](sound API) for full documentation.
@@ -54,3 +57,7 @@ somePlayer.gui.top.add {
 ## Feedback
 
 Please leave feedback to let me know of any bugs, improvements or anything else in the [issue tracker](https://github.com/aubergine10/Style/issues).
+
+## Future plans
+
+As well as extending the 3 existing APIs (see their wiki pages for plans), I also want to extend the Factorio `color` function to add new features such as HSL support and color wheel functionality (complement colors, etc).
