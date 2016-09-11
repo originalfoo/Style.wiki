@@ -25,7 +25,7 @@ Because all data definition scripts are run in a single, shared Lua environment,
 style.path = '__MyModName__/graphics/' -- see docs for details
 
   -- your 'requires' statements go here, example:
-  require 'prototypes.styles' --> prototypes/styles.lua
+  require 'prototypes.styles'
 
 style.path = nil -- clear path at end
 ```
@@ -34,7 +34,7 @@ style.path = nil -- clear path at end
 
 ### Defining styles
 
-You're then ready to start defining styles:
+You're then ready to start defining styles (for example, in your `/prototypes/styles.lua` file):
 
 ```lua
 -- define a red label
