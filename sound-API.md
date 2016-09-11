@@ -1,4 +1,4 @@
-> Define sound effects for use in your stylesheets
+> The global `sound` object is used to create sound descriptor tables that are used in prototypes defined by the [style API](style API).
 
 Available features:
 
