@@ -3,8 +3,9 @@
 ## Features
 
 * [`style()`](style\(\)) - interact directly with `data.raw['gui-style'].default`
-* [`style.frame`](style.frame) - define frame stylesheet
 * [`style.flow`](style.flow) - define flow stylesheet
+* [`style.frame`](style.frame) - define frame stylesheet
+* [`style.scrollpane`](style.scrollpane) - define scroll pane stylesheet
 * [`style.button`](style.button) - define button / sprite-button stylesheet
 * [`style.label`](style.label) - define label stylesheet
 
