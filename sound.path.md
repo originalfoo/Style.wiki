@@ -28,7 +28,7 @@ Define a path to your sounds folder:
 ```lua
 -- always set the path, even if you don't plan on using it
 -- (in which case just set it to nil)
-image.path = '__MyAwesoneMod__/sounds'
+sound.path = '__MyAwesoneMod__/sounds'
 
 local noise = sound.effect 'gui-click.ogg'
 -- path treated as: '__MyAwesoneMod__/sounds/gui-click.ogg'
