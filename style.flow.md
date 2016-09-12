@@ -1,4 +1,4 @@
-> Create a `flow-style` prototype with a concise stylesheet
+> Create a `flow_style` prototype using a concise stylesheet
 
 ## Syntax
 
