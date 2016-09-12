@@ -37,5 +37,6 @@ Add a composite image to frame background:
 ```lua
 style.frame 'bordered-frame' {
   background = image.composite 'toolbar.png' { corner = 3 };
+  -- equivalent to: corner = {3,3}
 }
 ```
