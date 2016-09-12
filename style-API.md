@@ -1,4 +1,4 @@
-> The global `style` object is used to create and retrieve [`LuaGuiElement`](http://lua-api.factorio.com/latest/LuaGuiElement.html) style prototypes.
+> The global `style` object is used to define [`LuaGuiElement`](http://lua-api.factorio.com/latest/LuaGuiElement.html) style prototypes.
 
 ## Features
 
