@@ -2,8 +2,6 @@
 
 ## Features
 
-The following types of image are currently supported:
-
 * [`image.none`](image.none) - no image
 * [`image.composite`](image.composite) - composition image
 * [`image.monolith`](image.monolith) - monolith image
