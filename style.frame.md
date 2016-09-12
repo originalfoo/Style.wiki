@@ -1,4 +1,4 @@
-> Create a `frame-style` prototype with a concise stylesheet
+> Create a `frame_style` prototype using a concise stylesheet
 
 ## Note
 
