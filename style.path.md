@@ -1,9 +1,8 @@
-> ## DEPRECATED  
-> This feature is deprecated from v0.0.3 onwards, and will be removed prior to c1.0.0 release. Use [`image.path`](image.path) and [`sound.path`](sound.path) instead.  
->  
 > Define base path for file assets defined in your style sheets  
 >  
-> Affects all files processed by the [image API](image API) and [sound API](sound API), unless the filename starts with `__` (double underscore) as that usually indicates a fully specified path.
+> Affects all files processed by the [image API](image API) and [sound API](sound API), unless the filename starts with `__` (double underscore) as that usually indicates a fully specified path.  
+> ## DEPRECATED  
+> This feature is deprecated from v0.0.3 onwards, and will be removed prior to c1.0.0 release. Use [`image.path`](image.path) and [`sound.path`](sound.path) instead.
 
 ## Syntax
 
