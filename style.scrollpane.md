@@ -6,7 +6,7 @@
 
 Scroll panes have two sub-elements:
 
-* scrollbar - settings relating to the scrollbar spacing
+* scrollbars - allow the flow element to be scrolled
 * flow - a fully-featured [flow](style.flow) element
 
 ## Syntax
