@@ -1,4 +1,4 @@
-> Create a `button-style` prototype with a concise stylesheet
+> Create a `button_style` prototype using a concise stylesheet
 
 ## Syntax
 
@@ -76,9 +76,8 @@ style.button 'centred-red-semibold' {
 Define custom images for button states, and left-click sound effect (see also: [`style.path`](style.path), [image API](image API), [sound API](sound API)):
 
 ```lua
--- folder containing images (mandatory)
--- set to '' if you prefer not to use it
-style.path = '__MyModName__/graphics/'
+image.path = '__MyModName__/graphics/'
+sound.path = '__core__/sounds/'
 
 style.button 'custom_button' {
   default = {
@@ -87,8 +86,6 @@ style.button 'custom_button' {
   };
   hover = {
     color = color '#000C'; -- translucent black
-    -- 'buttons.png' is prefixed with `style.path`,
-    -- result: '__MyModName__/graphics/buttons.png'
     background = image.monolith 'buttons.png' {
       autoSize = true, pos = 0, size = 3
     };
@@ -103,8 +100,6 @@ style.button 'custom_button' {
     color = color '#888C'; -- translucent dark grey
     background = image.none;
   };
-  -- if a filename starts with `__`, it isn't prefixed with `style.path`,
-  -- so this will pull a sound from the `core` mod that comes with Factorio
   sound = sound.effect '__core__/sound/gui-click.ogg';
 }
 ```
