@@ -1,4 +1,4 @@
-> The global `image` object is used to create image descriptor tables that are used in prototypes defined by the [style API](style API). Before using it, read about [`image.path`](image.path).
+> The global `image` object is used to create image descriptor tables for use in other prototypes. Before using it, read about [`image.path`](image.path).
 
 ## Features
 
