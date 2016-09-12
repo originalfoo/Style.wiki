@@ -22,6 +22,7 @@ The <Settings> table can contain the following properties (all are optional):
 * `size` ([`<Size>`](Types#size)) - the width and height of the image (default: remainder of image file)
 * `scale` ([`<Number>`](Types#number)) - image scaling (default: `1.0` = normal size)
 * `opacity` ([`<Number>`](Types#number)) - image opacity (default: `1.0` = fully opaque)
+* `priority` ([`'<Priority>'`](Types#priority)) - image priority (default: `'extra-high-no-scale'`)
 
 > Note: The `border`, `scale` and `opacity` properties don't appear to have any effect.
 
