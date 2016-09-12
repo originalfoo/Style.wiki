@@ -3,4 +3,5 @@
 ## Features
 
 * [`sound.path`](sound.path) - define base path for all sound API assets
-  * [`sound.effect`](sound.effect) - sound effect 
+  * [`sound.effect`](sound.effect) - basic sound effect
+  * [`sound.random`](sound.random) - random choice from list
