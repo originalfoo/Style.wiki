@@ -33,11 +33,11 @@ The `corner` setting determines the size (width and height) of the top-left corn
 
 ![Corner image](http://i.imgur.com/exO35eR.png)  
 
+> Note: The corner size causes extra padding (of the same size) to be added to the `LuaGuiElement` that uses the style. So if you have a button with `padding = 1`, and use a composite image with `corner = 3`, the button gets an equivalent of `padding = 4`. 
+
 The corners are separated by a 1x1 pixel cross that is used to draw the interior of the GUI element. The left portion of the cross is stretched between the top-left and bottom-left corners, the same sort of thing happens with the other bits of the cross. The centre pixel of the cross is then used to fill the entire remaining interior of the GUI element.
 
 See [this forum topic](https://forums.factorio.com/viewtopic.php?p=151025#p151025) for more information.
-
-> Note: The corner size causes extra padding (of the same size) to be added to the `LuaGuiElement` that uses the style. So if you have a button with `padding = 1`, and use a composite image with `corner = 3`, the button gets an equivalent of `padding = 4`. 
 
 ## Examples
 
