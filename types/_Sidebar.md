@@ -2,7 +2,7 @@
 * [`style`](style API)
 * [`image`](image API)
 * [`sound`](sound API)
-* [Types](Types)
+* **[Types](Types)**
   * [`<Alignment>`](Types#alignment)
   * [`<AutoSize>`](Types#autosize)
   * [`<Boolean>`](Types#boolean)
