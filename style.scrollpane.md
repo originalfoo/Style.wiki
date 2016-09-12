@@ -1,4 +1,4 @@
-> Create a `scroll_pane_style` prototype with a concise stylesheet  
+> Create a `scroll_pane_style` prototype using a concise stylesheet  
 >  
 > Essentially a flow element wrapped in scrollbars
 
