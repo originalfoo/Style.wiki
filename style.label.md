@@ -1,4 +1,4 @@
-> Create a `label-style` prototype with a concise stylesheet
+> Create a `label_style` prototype using a concise stylesheet
 
 ## Syntax
 
