@@ -73,7 +73,7 @@ style.button 'centred-red-semibold' {
 }
 ```
 
-Define custom images for button states, and left-click sound effect (see also: [`style.path`](style.path), [image API](image API), [sound API](sound API)):
+Define custom images for button states, and left-click sound effect:
 
 ```lua
 image.path = '__MyModName__/graphics/'
