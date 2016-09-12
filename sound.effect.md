@@ -24,39 +24,23 @@ Where:
 * `<Volume>` (Number) = volume to apply to `<FileName>` (default: `1.0` = normal volume)
 * `<Preload>` (Boolean) = should file be pre-loaded? (default: `true`)
 
-Define multiple sound files as an array of `'<FileName>'`:
-
-```lua
-<SoundProperty> = sound.effect { '<FileName>', '<FileName>', ... }
--- game will choose one at random each time effect is played
-```
-
-Set same volume and preload state for each filename in a list:
-
-
-```lua
-<SoundProperty> = sound.effect( {<FileNamesArray>}, <Volume>, <Preload> )
-```
-
 ## Examples
 
 In many cases you'll want to override the `style.path` (which is usually pointing at a graphics folder, not your sound folder):
 
 ```lua
-style.path = '__MyAwesoneMod__/graphics'
+sound.path = '__MyAwesoneMod__/sounds'
 
-local clickSound = sound.effect '__MyAwesomeMod__/sound/gui-click.ogg'
--- path treated as: '__MyAwesomeMod__/sound/gui-click.ogg'
+local clickSound = sound.effect 'gui-click.ogg'
+-- path treated as: '__MyAwesomeMod__/sounds/gui-click.ogg'
 
-style.path = nil -- clear the path
+sound.path = nil -- clear the path
 ```
 
-You can use any sound from any other mod (make sure your mod specifies the other mod as dependency in `info.json` though!), for example:
+You can sounds from other mods by specifying full path to file, for example:
 
 ```lua
 -- use the 'gui-click.ogg' sound from the
 -- 'core' mod that's bundled with Factorio
 local clickSound = sound.effect '__core__/sound/gui-click.ogg'
 ```
-
-See [style API](style API) to locate style prototypes (buttons, checkboxes, etc) which have properties that accept sound objects.
