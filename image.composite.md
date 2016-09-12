@@ -1,9 +1,11 @@
-> A composite image comprised of four corners and a scaled "+" shape interior.  
+> A composite image comprised of four corners and a scaled "+" shape interior, commonly used in GUI styles.  
 > 
 > ![Corner image](http://i.imgur.com/exO35eR.png)  
 > See [this forum topic](https://forums.factorio.com/viewtopic.php?p=151025#p151025) for explanation.  
 >  
-> Note: The corner size causes extra padding (of the same size) to be added to the `LuaGuiElement` that uses the style. So if you have a button with `padding = 1`, and use a composite image with `corner = 3`, the button gets an equivalent of `padding = 4`.
+> Note: The corner size causes extra padding (of the same size) to be added to the `LuaGuiElement` that uses the style. So if you have a button with `padding = 1`, and use a composite image with `corner = 3`, the button gets an equivalent of `padding = 4`.  
+>  
+> See [`image.path`](image.path) before using.
 
 ## Syntax
 
@@ -14,7 +16,7 @@
 Where:
 
 * `<imageProperty>` (Property) = a property that accepts `type = 'composition'` image objects
-* `<File>` (String) = file name or path (see [`style.path`](style.path) for full details)
+* `<File>` (String) = file name, with or without path (see [`image.path`](image.path) for full details)
 * `<Settings>` (Table) = image settings object
 
 ### Settings
