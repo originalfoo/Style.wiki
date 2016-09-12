@@ -2,5 +2,5 @@
 
 ## Features
 
-* [`sound.effect`](sound.effect) - sound effect
 * [`sound.path`](sound.path) - define base path for all sound API assets
+  * [`sound.effect`](sound.effect) - sound effect 
