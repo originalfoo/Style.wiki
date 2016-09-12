@@ -151,7 +151,7 @@ style.button 'my-button' {
 
 Defines width and height. It is passed through the [Array Parser](Array Parser), so it can accept shorthand notations.
 
-> Note: If you specify a fixed `size` property in your style, the `minSize` and `maxSize` properties of that style won't have any effect.
+> Note: If you specify a fixed `size` property in your style, the `minSize` and `maxSize` properties of that style are ignored.
 
 ```lua
 style.frame 'my-frame' {
@@ -160,6 +160,21 @@ style.frame 'my-frame' {
 
 style.frame 'wide-frame' {
   size = {200,50} -- 200px wide, 50px high
+}
+```
+
+## Spacing
+
+Defines spacing between elements in a flow or, when used in a `scrollbar` property it defines spacing of scrollbars. It is passed through the [Array Parser](Array Parser), so it can accept shorthand notations.
+
+```lua
+style.flow 'spaced-flow' {
+  spacing = 4; -- equivalent to: {4,4}
+               -- (4px horizontal spacing, 4px vertical spacing)
+}
+
+style.flow 'alt-spaced-flow' {
+  spacing = {2,4} -- 2px horizontal spacing, 4px vertical spacing
 }
 ```
 
