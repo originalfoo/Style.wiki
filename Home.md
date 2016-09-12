@@ -15,44 +15,48 @@ Because all data definition scripts are run in a single, shared Lua environment,
 > **Do not use in `control.lua`**  
 > These APIs are for defining prototypes during data loading stage only.
 
-### Always set the `style.path`
+### Set paths
 
-**Always** define the [`style.path`](style.path) (read those docs!), which is prefixed to image and sound filenames, before using the [image API](image API) or [sound API](sound API).
+The [image API](image API) and [sound API](sound API) both have a `.path` property that sets the default folder they look in for files; be sure to set the path if you're using either of these APIs...
 
 ```lua
 -- in your "data.lua" and/or "data-final-fixes.lua" file(s):
 
-style.path = '__MyModName__/graphics/' -- see docs for details
+image.path = '__MyModName__/sounds/'
+sound.path = '__MyModName__/sounds/'
 
-  -- your 'requires' statements go here, example:
+  -- your prototype scripts go here, for example:
   require 'prototypes.styles'
 
-style.path = nil -- clear path at end
+image.path = nil
+sound.path = nil
 ```
-
-> Note: You can override the path prefix on an asset by asset basis by specifying a full path in the filename, for example: `'__SomeModName__/sounds/gui-click.ogg'`.
 
 ### Defining styles
 
-You're then ready to start defining styles (for example, in your `/prototypes/styles.lua` file):
+You're now ready to start defining styles:
 
 ```lua
--- define a red label
+-- in your prototype scripts, for example: /prototypes/styles.lua
 style.label 'red-label' { color = color '#F00' }
+style.label 'green-label' { color = color '#0F0' }
 ```
 
 See [style API](style API), [image API](image API) and [sound API](sound API) for full documentation.
 
 ### Using the styles
 
-Much later, when your `control.lua` is adding GUI elements to a players' screen, it can use the style as follows:
+Much later, when displaying GUI elements, use a style as follows:
 
 ```lua
-somePlayer.gui.top.add {
+local theLabel = somePlayer.gui.top.add {
   type = 'label',
   style = 'red-label', --> your style
   caption = 'Hello World!'
 }
+
+-- change to green?
+theLabel.style = 'green-label'
 ```
 
 ## Feedback
