@@ -22,14 +22,13 @@ The [image API](image API) and [sound API](sound API) both have a `.path` proper
 ```lua
 -- in your "data.lua" and/or "data-final-fixes.lua" file(s):
 
-image.path = '__MyModName__/sounds/'
+image.path = '__MyModName__/graphics/'
 sound.path = '__MyModName__/sounds/'
 
   -- your prototype scripts go here, for example:
   require 'prototypes.styles'
 
-image.path = nil
-sound.path = nil
+image.path, sound.path = nil, nil
 ```
 
 ### Defining styles
