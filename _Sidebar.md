@@ -2,6 +2,7 @@
 * [`style`](style API)
   * [`()`](style\(\))
   * [`.button`](style.button)
+  * [`.checkbox`](style.checkbox)
   * [`.flow`](style.flow)
   * [`.frame`](style.frame)
   * [`.label`](style.label)
@@ -15,4 +16,5 @@
 * [`sound`](sound API)
   * [`.effect`](sound.effect)
   * [`.path`](sound.path)
+  * [`.random`](sound.random)
 * [Types](Types)
