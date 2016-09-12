@@ -37,7 +37,7 @@ The `<Settings>` table can contain the following properties (all are optional):
 
 ### Flow
 
-The `<Flow>` settings define the style of the flow element within the scroll pane (all are optional):
+The `<Flow>` settings table can contain the following properties (all are optional):
 
 * `autoSize` ([`<AutoSize>`](Types#autosize)) - scale width to accommodate child elements, and/or scale height of child elements to be consistent (default: `{false,false}`)
 * `inherit` ([`'<Prototype>'`](Types#prototype)) - inherit properties form parent prototype (default: `flow_style`)
@@ -53,7 +53,7 @@ The `<Flow>` settings define the style of the flow element within the scroll pan
 
 ### Scrollbar
 
-The `<Scrollbar>` settings allow basic styling of the scrollbar:
+The `<Scrollbar>` settings table can contain the following properties (all are optional):
 
 * `spacing` ([`<Spacing>`](Types#spacing)) - horizontal and vertical spacing of scrollbars (default: `{8,8}`)
 
