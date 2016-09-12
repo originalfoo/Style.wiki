@@ -21,7 +21,13 @@ style.button 'right-aligned' {
 
 ## AutoSize
 
-Determines whether a container element, such as a frame or flow, will automatically adjust its own **width** to fit all child elements and/or the **height** of all child elements to be consistent. It is passed through the [Array Parser](Array Parser), so it can accept shorthand notations.
+Determines how child elements are sized on a flow. It is passed through the [Array Parser](Array Parser), so it can accept shorthand notations.
+
+```lua
+autoSize = { <width>, <height> } -- booleans
+```
+
+The `<width>` setting tells a vertical flow to make all it's children use the full width of the flow, which is defined by the widest element in that flow. However, if you set the flow `size`, `minSize` or `maxSize`, it stops working - probably a bug in the Factorio graphics library.
 
 ```lua
 style.flow 'manual-sizing' {
