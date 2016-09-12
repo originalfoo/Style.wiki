@@ -45,6 +45,7 @@ The `<Settings>` table can contain the following properties (all are optional):
 The `<Flow>` settings table can contain the following properties (all are optional):
 
 * `autoSize` ([`<AutoSize>`](Types#autosize)) - scale width to accommodate child elements, and/or scale height of child elements to be consistent (default: `{false,false}`)
+* `inherit` ([`'<Prototype>'`](Types#prototype)) - inherit properties form parent prototype (default: `flow_style`)
 * `minSize` ([`<Size>`](Types#size)) - minimum size (default: `{0,0}`)
 * `maxOnRow` ([`Number`](Types#number)) - maximum child elements per row (default: `0`)
 * `maxSize` ([`<Size>`](Types#size)) - maximum size (default: `nil` = stretch to fit caption)
