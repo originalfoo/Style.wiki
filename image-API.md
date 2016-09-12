@@ -2,8 +2,9 @@
 
 ## Features
 
+* [`image.path`](image.path) - define base path for all image API assets
+
 * [`image.none`](image.none) - no image
 * [`image.composite`](image.composite) - composition image
 * [`image.monolith`](image.monolith) - monolith image
-* [`image.path`](image.path) - define base path for all image API assets
 * [`image.raw`](image.raw) - basic image with no frills
