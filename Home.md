@@ -16,8 +16,10 @@ When Style mod loads, it automatically puts its APIs in the global (`_G`) scope 
 * [`image`](image API) - create image descriptor tables
 * [`sound`](sound API) - create sound descriptor tables
 
+This works because all data scripts are run in a single shared Lua environment (they aren't sandboxed), so any globals defined by one script are available to all subsequent scripts.
+
 > **Note: Do not use in `control.lua`**  
-> These APIs are for defining prototypes during data loading stage only.
+> These APIs only exist during data loading stage, they are not present in the scope of `control.lua`.
 
 ### Defining styles
 
