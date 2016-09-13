@@ -17,4 +17,5 @@
   * [`.effect`](sound.effect)
   * [`.path`](sound.path)
   * [`.random`](sound.random)
+* [`shortcut`](shortcut API)
 * [Types](Types)
