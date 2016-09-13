@@ -43,11 +43,13 @@ The `<HandlerFunction>` should be like any other event handler, it accepts a sin
 
 The scope defines what (your mod, other mods, the game?) can receive the event:
 
-* `global` (default) - anything can receive the event (`consuming = 'none'`)
-* `self` - only your mod can receive the event (`consuming = 'all'`)
-* `self + game` - your mod and the game (but not other mods) can receive the event (`consuming = 'script-only'`)
+* `global` (default) - anything can receive the event (`consume = 'none'`)
+* `self` - only your mod can receive the event (`consume = 'all'`)
+* `self + game` - your mod and the game (but not other mods) can receive the event (`consume = 'script'`)
   * Only applies if your mod is the first to register the shortcut keys, otherwise...?
-* `self + mods` - your mod and other mods (but not the game) can receive the event (`consuming = 'game-only'`)
+* `self + mods` - your mod and other mods (but not the game) can receive the event (`consume = 'game'`)
+
+> If you prefer to think in terms of `consuming` (like the Factorio API), you can use the `consume` property instead of `scope` - applicable options are shown above.
 
 ### Customising shortcuts
 
