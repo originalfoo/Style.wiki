@@ -19,7 +19,7 @@ When Style mod loads, it automatically puts its APIs in the global (`_G`) scope 
 This works because all data scripts are run in a single shared Lua environment (they aren't sandboxed), so any globals defined by one script are available to all subsequent scripts.
 
 > **Note: Do not use in `control.lua`**  
-> These APIs only exist during data loading stage, they won't work in `control.lua`.
+> These APIs are for prototyping, they don't exist and won't work in `control.lua`.
 
 ### Defining styles
 
