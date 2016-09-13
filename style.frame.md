@@ -30,7 +30,7 @@ The `<Settings>` table can contain the following properties (all are optional):
 * `background` ([`<Image>`](Types#image)) - background image (default: grey background)
   * Supported formats: [`image.none`](image.none), [`image.composite`](image.composite), [`image.monolith`](image.monolith)
 * `flow` ([`{<Flow>}`](#flow)) - styling of the frames' flow element
-* `inherit` ([`'<Prototype>'`](Types#prototype)) - inherit properties form parent prototype (default: `flow_style`)
+* `inherit` ([`'<Prototype>'`](Types#prototype)) - inherit properties form parent prototype (default: `frame_style`)
 * `minSize` ([`<Size>`](Types#size)) - minimum size (default: `{0,0}`)
 * `maxSize` ([`<Size>`](Types#size)) - maximum size (default: `nil` = stretch to fit caption)
 * `padding` ([`<Padding>`](Types#padding)) - internal padding (default: `{2,8,8,8}`)
