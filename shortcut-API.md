@@ -25,7 +25,7 @@ Shortcut keys are in the form: `<modifier(s)> + <key>`, where `<modifiers>` are 
 * `CONTROL`
 * `SHIFT`
 
-It is possible for the shortcut keys to be displayed in a localised string (for example a caption or tooltip on a GUI element). For more information, see [this forum topic](https://forums.factorio.com/viewtopic.php?p=200995#p200995).
+> It is possible for the shortcut keys to be displayed in a localised string (for example a caption or tooltip on a GUI element). For more information, see [this forum topic](https://forums.factorio.com/viewtopic.php?p=200995#p200995).
 
 ### Event name
 
