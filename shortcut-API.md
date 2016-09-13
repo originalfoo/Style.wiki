@@ -69,7 +69,7 @@ Define a shortcut (in `data.lua` or a script it requires):
 ```lua
 shortcut 'Shift + Control + P` {
   event = 'my-event-name';
-  scope = 'self';
+  scope = 'self + mods'; -- my mod, other mods, not game
 }
 ```
 
