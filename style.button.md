@@ -32,7 +32,7 @@ The `<Settings>` table can contain the following properties (all are optional):
 * `scalable` ([`<Boolean>`](Types#boolean)) - scale background? (default: `true`)
 * `size` ([`<Size>`](Types#size)) - fixed size (default: `nil` = stretch to fit caption)
 * `sound` ([`<Sound>`](Types#sound)) - sound effect when clicked (default: `nil`)
-  * Supported formats: [`sound.effect`](sound.effect)
+  * Supported formats: [`sound.effect`](sound.effect), [`sound.random`](sound.random)
 * `visible` ([`<Boolean>`](Types#boolean)) - visible by default? (default: `true`)
 
 > Note: The `scalable` property does not seem to have any effect (or maybe it only applies to glyphs on glyph buttons?)
