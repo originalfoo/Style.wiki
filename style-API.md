@@ -2,12 +2,12 @@
 
 ## Features
 
-* **[`style()`](style\(\))** - interact directly with `data.raw['gui-style'].default`
-* **[`style.button`](style.button)** - define button / sprite-button stylesheet
+* **[`style()`](style\(\))** - interact directly with `data.raw['gui-style'].default` [v0.0.1+](https://github.com/aubergine10/Style/releases/tag/v0.0.1)
+* **[`style.button`](style.button)** - define button / sprite-button stylesheet [v0.0.1+](https://github.com/aubergine10/Style/releases/tag/v0.0.1)
 * **[`style.checkbox`](style.checkbox)** - define checkbox stylesheet [v0.0.3+](https://github.com/aubergine10/Style/releases/tag/v0.0.3)
-* **[`style.flow`](style.flow)** - define flow stylesheet
-* **[`style.frame`](style.frame)** - define frame stylesheet
-* **[`style.label`](style.label)** - define label stylesheet
+* **[`style.flow`](style.flow)** - define flow stylesheet [v0.0.1+](https://github.com/aubergine10/Style/releases/tag/v0.0.1)
+* **[`style.frame`](style.frame)** - define frame stylesheet [v0.0.1+](https://github.com/aubergine10/Style/releases/tag/v0.0.1)
+* **[`style.label`](style.label)** - define label stylesheet [v0.0.1+](https://github.com/aubergine10/Style/releases/tag/v0.0.1)
 * **[`style.scrollpane`](style.scrollpane)** - define scroll pane stylesheet [v0.0.2+](https://github.com/aubergine10/Style/releases/tag/v0.0.2)
 * **[`style.textfield`](style.textfield)** - define textfield pane stylesheet [v0.0.5+](https://github.com/aubergine10/Style/releases/tag/v0.0.5)
 
