@@ -1,4 +1,4 @@
-> Create a `textfield_style` prototype using a concise stylesheet
+> Create a `textfield_style` prototype using a concise stylesheet [v0.0.5+](https://github.com/aubergine10/Style/releases/tag/v0.0.5)
 
 ## Syntax
 
