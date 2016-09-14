@@ -1,4 +1,4 @@
-> Define base path for sound assets defined in your style sheets  
+> Define base path for sound assets defined in your style sheets [v0.0.3+](https://github.com/aubergine10/Style/releases/tag/v0.0.3)  
 >  
 > Affects all files processed by the [sound API](sound API), except filenames which start with `__` (double underscore) as that usually indicates a fully specified path.
 
