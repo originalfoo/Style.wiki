@@ -81,7 +81,7 @@ local mirroredBorder = image.monolith 'someImage.png' { border = {1,2} }
 
 Defines a color, the following formats are allowed:
 
-* Factorio-style [Color table](http://lua-api.factorio.com/latest/Concepts.html#Color).  [v0.0.1+](https://github.com/aubergine10/Style/releases/tag/v0.0.1)
+* Factorio-style [Color table](http://lua-api.factorio.com/latest/Concepts.html#Color): `{r=r,g=g,b=b,a=a}`  [v0.0.1+](https://github.com/aubergine10/Style/releases/tag/v0.0.1)
 * Shortform table: `{r,g,b,a}` (numerically indexed) [v0.0.6+](https://github.com/aubergine10/Style/releases/tag/v0.0.6)
 * Hex string, with or without the `#` prefix, in one of the following formats: [v0.0.6+](https://github.com/aubergine10/Style/releases/tag/v0.0.6)
   * `rrggbbaa`
