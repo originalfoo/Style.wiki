@@ -1,4 +1,4 @@
-> A raw image sprite with no fancy stuff (most commonly used in non-GUI prototypes)  
+> A raw image sprite with no fancy stuff (most commonly used in non-GUI prototypes) [v0.0.3+](https://github.com/aubergine10/Style/releases/tag/v0.0.3)  
 >  
 > See [`image.path`](image.path) before using.
 
