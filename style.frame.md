@@ -4,8 +4,8 @@
 
 Frames have two sub-elements:
 
-* title - a basic [label](style.label) element
-* flow - a fully-featured [flow](style.flow) element
+* **title** - a basic [label](style.label) element
+* **flow** - a fully-featured [flow](style.flow) element
 
 If no caption is set (when adding the frame to the GUI at runtime), the title element will be completely removed from the frame, so consider this when setting padding and sizes for the frame and its flow - they should work regardless of the presence of the title.
 
@@ -16,9 +16,9 @@ local proto = style.frame '<Name>' {<Settings>}
 ```
 
 Where:
-* `proto` = Compiled Factorio style prototype (Table)
-* `<Name>` = Name of stylesheet (String)
-* `<Settings>` = Stylesheet properties (Table)
+* **`proto`** = Compiled Factorio style prototype (Table)
+* **`<Name>`** = Name of stylesheet (String)
+* **`<Settings>`** = Stylesheet properties (Table)
 
 > Note: The return value `proto` is just for convenience if you need to do manual adjustments to the Factorio style prototype table. Normally you won't need to do that so can just ignore it.
 
@@ -26,17 +26,17 @@ Where:
 
 The `<Settings>` table can contain the following properties (all are optional):
 
-* `autoSize` ([`<AutoSize>`](Types#autosize)) - scale width to accommodate child elements, and/or scale height of child elements to be consistent (default: `{false,false}`)
-* `background` ([`<Image>`](Types#image)) - background image (default: grey background)
+* **`autoSize`** ([`<AutoSize>`](Types#autosize)) - scale width to accommodate child elements, and/or scale height of child elements to be consistent (default: `{false,false}`)
+* **`background`** ([`<Image>`](Types#image)) - background image (default: grey background)
   * Supported formats: [`image.none`](image.none), [`image.composite`](image.composite), [`image.monolith`](image.monolith)
-* `flow` ([`{<Flow>}`](#flow)) - styling of the frames' flow element
-* `inherit` ([`'<Prototype>'`](Types#prototype)) - inherit properties form parent prototype (default: `frame_style`)
-* `minSize` ([`<Size>`](Types#size)) - minimum size (default: `{0,0}`)
-* `maxSize` ([`<Size>`](Types#size)) - maximum size (default: `nil` = stretch to fit caption)
-* `padding` ([`<Padding>`](Types#padding)) - internal padding (default: `{2,8,8,8}`)
-* `size` ([`<Size>`](Types#size)) - fixed size (default: `nil` = stretch to fit caption)
-* `title` ([`{<Title>}`](#title)) - styling of the frames' title (label) element
-* `visible` ([`<Boolean>`](Types#boolean)) - visible by default? (default: `true`)
+* **`flow`** ([`{<Flow>}`](#flow)) - styling of the frames' flow element
+* **`inherit`** ([`'<Prototype>'`](Types#prototype)) - inherit properties form parent prototype (default: `frame_style`)
+* **`minSize`** ([`<Size>`](Types#size)) - minimum size (default: `{0,0}`)
+* **`maxSize`** ([`<Size>`](Types#size)) - maximum size (default: `nil` = stretch to fit caption)
+* **`padding`** ([`<Padding>`](Types#padding)) - internal padding (default: `{2,8,8,8}`)
+* **`size`** ([`<Size>`](Types#size)) - fixed size (default: `nil` = stretch to fit caption)
+* **`title`** ([`{<Title>}`](#title)) - styling of the frames' title (label) element
+* **`visible`** ([`<Boolean>`](Types#boolean)) - visible by default? (default: `true`)
 
 > Note: The `autoSize` property doesn't seem to have any effect; possibly not applicable to frame level (although some aspects of official API docs make this seem the case). Needs further testing.
 
@@ -44,15 +44,15 @@ The `<Settings>` table can contain the following properties (all are optional):
 
 The `<Flow>` settings table can contain the following properties (all are optional):
 
-* `autoSize` ([`<AutoSize>`](Types#autosize)) - scale width to accommodate child elements, and/or scale height of child elements to be consistent (default: `{false,false}`)
-* `inherit` ([`'<Prototype>'`](Types#prototype)) - inherit properties form parent prototype (default: `flow_style`)
-* `minSize` ([`<Size>`](Types#size)) - minimum size (default: `{0,0}`)
-* `maxOnRow` ([`Number`](Types#number)) - maximum child elements per row (default: `0`)
-* `maxSize` ([`<Size>`](Types#size)) - maximum size (default: `nil` = stretch to fit caption)
-* `padding` ([`<Padding>`](Types#padding)) - internal padding (default: `{0,0,0,0}`)
-* `size` ([`<Size>`](Types#size)) - fixed size (default: `nil` = stretch to fit caption)
-* `spacing` ([`<Spacing>`](Types#spacing)) - horizontal and vertical spacing between child elements (default: `{8,8}`)
-* `visible` ([`<Boolean>`](Types#boolean)) - visible by default? (default: `true`)
+* **`autoSize`** ([`<AutoSize>`](Types#autosize)) - consistent child width or height (default: `{false,false}`)
+* **`inherit`** ([`'<Prototype>'`](Types#prototype)) - inherit properties form parent prototype (default: `flow_style`)
+* **`minSize`** ([`<Size>`](Types#size)) - minimum size (default: `{0,0}`)
+* **`maxOnRow`** ([`Number`](Types#number)) - maximum child elements per row (default: `0`)
+* **`maxSize`** ([`<Size>`](Types#size)) - maximum size (default: `nil` = stretch to fit caption)
+* **`padding`** ([`<Padding>`](Types#padding)) - internal padding (default: `{0,0,0,0}`)
+* **`size`** ([`<Size>`](Types#size)) - fixed size (default: `nil` = stretch to fit caption)
+* **`spacing`** ([`<Spacing>`](Types#spacing)) - spacing between child elements (default: `{8,8}`)
+* **`visible`** ([`<Boolean>`](Types#boolean)) - visible by default? (default: `true`)
 
 > Note: The `maxOnRow` property doesn't seem to have any effect.
 
@@ -60,9 +60,9 @@ The `<Flow>` settings table can contain the following properties (all are option
 
 The `<Title>` settings table can contain the following properties (all are optional):
 
-* `color` ([`<Color>`](Types#color)) - caption color (default: `#FFFF` = solid white)
-* `font` ([`'<Prototype>'`](Types#prototype)) - caption font (default: `default`)
-* `padding` ([`<Padding>`](Types#padding)) - internal padding (default: `{0,0,15,0}`)
+* **`color`** ([`<Color>`](Types#color)) - caption color (default: `#FFFF` = solid white)
+* **`font`** ([`'<Prototype>'`](Types#prototype)) - caption font (default: `default`)
+* **`padding`** ([`<Padding>`](Types#padding)) - internal padding (default: `{0,0,15,0}`)
 
 ## Examples
 
