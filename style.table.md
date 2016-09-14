@@ -17,7 +17,7 @@ Where:
 
 The `<Settings>` table can contain the following properties (all are optional):
 
-* **`cellPadding`** ([`<Number>`](Types#number)) - padding between cells? (default: `0`)
+* **`cellPadding`** ([`<Number>`](Types#number)) - padding between cells (default: `0`)
 * **`col`** ([`<Col>`](#row)) - column settings
 * **`inherit`** ([`'<Prototype>'`](Types#prototype)) - inherit properties form parent prototype (default: `table_style`)
 * **`minSize`** ([`<Size>`](Types#size)) - minimum size (default: `nil`)
@@ -28,14 +28,16 @@ The `<Settings>` table can contain the following properties (all are optional):
 * **`spacing`** ([`<Spacing>`](Types#spacing)) - spacing between rows and cols (default: `{5,5}`)
 * **`visible`** ([`<Boolean>`](Types#boolean)) - visible by default? (default: `true`)
 
+> Note: The `cellPadding` property needs further investigation to determine: _what exactly does it do?_
+
 ### Row
 
 The `<Row>` settings table can contain the following properties (all are optional):
 
 * **`background`** ([`<Image>`](Types#image)) - background image _for odd-numbered rows_ (default: `image.none`)
   * Supported formats: [`image.none`](image.none), [`image.composite`](image.composite), [`image.monolith`](image.monolith)
-* **hovered** ([`<Color>`](Types#color)) - highlight color for rows the mouse hovers over (default: `nil` = no hover highlight)
-* **selected** ([`<Color>`](Types#color)) - highlight color for selected rows (default: `nil` = no select highlight)
+* **hovered** ([`<Color>`](Types#color)) - highlight hovered rows? (default: `nil` = no hover highlight)
+* **selected** ([`<Color>`](Types#color)) - highlight selected rows? (default: `nil` = no select highlight)
 
 > Note: There doesn't appear to be any way for mods to mark a row as selected, and as such the `selected` property is of no use to mods.
 
