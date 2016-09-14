@@ -4,8 +4,8 @@
 
 ## Features
 
-* **[`image.path`](image.path)** ([v0.0.3+](https://github.com/aubergine10/Style/releases/tag/v0.0.3)) - define base path for all image API assets
+* **[`image.path`](image.path)** - define base path for all image API assets [v0.0.3+](https://github.com/aubergine10/Style/releases/tag/v0.0.3)
   * **[`image.none`](image.none)** - no image
   * **[`image.composite`](image.composite)** - composition image
   * **[`image.monolith`](image.monolith)** - monolith image
-  * **[`image.raw`](image.raw)** ([v0.0.3+](https://github.com/aubergine10/Style/releases/tag/v0.0.3)) - basic image with no frills
+  * **[`image.raw`](image.raw)** - basic image with no frills [v0.0.3+](https://github.com/aubergine10/Style/releases/tag/v0.0.3)
