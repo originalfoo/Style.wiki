@@ -1,4 +1,4 @@
-> Define keyboard shortcuts that trigger custom events
+> Define keyboard shortcuts that trigger custom events [v0.0.4+](https://github.com/aubergine10/Style/releases/tag/v0.0.4)
 
 ## Syntax
 
@@ -12,7 +12,7 @@ shortcut <Keys> {
 Where:
 
 * **`<Keys>`** (`<String | Array(String)>`) = the keyboard shortcut, eg. `'Alt + R'` (automatically converted to uppercase)
-  * If you specify an array of keys (strings), the first one that isn't already in use will be chosen; if they are all already in use, the first element of the array will be chosen.
+  * If you specify an array of keys (strings), the first one that isn't already in use will be chosen; if they are all already in use, the first element of the array will be chosen. [v0.0.6+](https://github.com/aubergine10/Style/releases/tag/v0.0.6)
 * **`<EventName>`** (`<String>`) = the event to trigger when the shortcut `<Keys>` are pressed
 * **`<Scope>`** (`<String>`) = the scope of the event
 
@@ -66,7 +66,7 @@ The `<EventName>` is used as the locale key; to provide translations for it you'
 
 ## Logging
 
-To help track down issues with keyboard shortcuts, the `shortcut` API automatically logs all shortcuts, regardless of whether they were defined by the API or not.
+To help track down issues with keyboard shortcuts, the `shortcut` API automatically logs all shortcuts, regardless of whether they were defined by the API or not. [v0.0.6+](https://github.com/aubergine10/Style/releases/tag/v0.0.6)
 
 For example, you might see something like this in your log file:
 
