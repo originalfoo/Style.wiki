@@ -36,8 +36,8 @@ A simple textfield style:
 
 ```lua
 style.textfield 'red-textfield' {
-  color: color '#F00';
-  highlight: color '#FF0';
+  color: '#F00';  -- shortform requires v0.0.6+
+  highlight: '#FF0';
 }
 ```
 
