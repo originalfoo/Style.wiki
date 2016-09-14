@@ -11,6 +11,10 @@
 * **[`style.scrollpane`](style.scrollpane)** - define scroll pane stylesheet [v0.0.2+](https://github.com/aubergine10/Style/releases/tag/v0.0.2)
 * **[`style.textfield`](style.textfield)** - define textfield pane stylesheet [v0.0.5+](https://github.com/aubergine10/Style/releases/tag/v0.0.5)
 
+There is also a utility method that provides shortform notations for symmetrical array-like properties (see [Types](Types) for a list of properties that automatically support this feature):
+
+* **[`style.parse`](style.parse)** - expand shortform notations of arrays [v0.0.1+](https://github.com/aubergine10/Style/releases/tag/v0.0.1)
+
 ## Future plans
 
 * `style.grid` - v0.0.6 for `table` styles
