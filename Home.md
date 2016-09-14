@@ -14,7 +14,7 @@ When Style mod loads, it automatically puts its APIs in the global (`_G`) scope 
 
 * **[`style`](style API)** - define `*_style` prototypes [v0.0.1+](https://github.com/aubergine10/Style/releases/tag/v0.0.1)
 * **[`image`](image API)** - create image descriptor tables [v0.0.1+](https://github.com/aubergine10/Style/releases/tag/v0.0.1)
-* **[`sound`](sound API)** - create sound descriptor tables [v0.0.1+](https://github.com/aubergine10/Style/releases/tag/v0.0.1)
+* **[`sound`](sound API)** - create sound descriptor tables [v0.0.3+](https://github.com/aubergine10/Style/releases/tag/v0.0.3)
 * **[`shortcut`](shortcut API)** - define `custom-input` prototypes [v0.0.4+](https://github.com/aubergine10/Style/releases/tag/v0.0.1)
 
 This works because all data scripts run in a shared Lua environment (they aren't sandboxed), so any globals defined by one script are available to all subsequent scripts.
