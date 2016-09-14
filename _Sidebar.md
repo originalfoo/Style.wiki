@@ -7,6 +7,7 @@
   * [`.frame`](style.frame)
   * [`.label`](style.label)
   * [`.scrollpane`](style.scrollpane)
+  * [`.textfield`](style.textfield)
 * [`image`](image API)
   * [`.composite`](image.composite)
   * [`.monolith`](image.monolith)
