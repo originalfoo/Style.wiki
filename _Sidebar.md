@@ -6,18 +6,18 @@
   * [`.flow`](style.flow)
   * [`.frame`](style.frame)
   * [`.label`](style.label)
-  * _[`.parse`](style.parse) (utility)_
+  * _[`.parse`](style.parse)_
   * [`.scrollpane`](style.scrollpane)
   * [`.textfield`](style.textfield)
 * **[`image`](image API)**
   * [`.composite`](image.composite)
   * [`.monolith`](image.monolith)
   * [`.none`](image.none)
-  * _[`.path`](image.path) (property)_
+  * _[`.path`](image.path)_
   * [`.raw`](image.raw)
 * **[`sound`](sound API)**
   * [`.effect`](sound.effect)
-  * _[`.path`](sound.path) (property)_
+  * _[`.path`](sound.path)_
   * [`.random`](sound.random)
 * **[`shortcut`](shortcut API)**
 * [Types](Types)
