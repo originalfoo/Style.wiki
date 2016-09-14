@@ -81,12 +81,12 @@ style.checkbox 'custom_checkbox' {
     };
   };
   clicked = {
-    background = image.monolith 'checkbox.png' {
+    background = image.raw 'checkbox.png' {
       pos = {16,0}, size = 16
     };
   };
   selected = {
-    background = image.monolith 'checkbox.png' {
+    background = image.raw 'checkbox.png' {
       pos = {32,0}, size = 16
     };
   };
