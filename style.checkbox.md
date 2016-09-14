@@ -60,7 +60,7 @@ Customise checkbox caption:
 ```lua
 style.checkbox 'centred-red-semibold' {
   align = 'center';
-  color = color '#F00';
+  color = '#F00'; -- shortform requires v0.0.6+
   font  = 'default-semibold';
 }
 ```
