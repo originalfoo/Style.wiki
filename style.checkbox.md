@@ -85,7 +85,7 @@ style.checkbox 'custom_checkbox' {
       pos = {16,0}, size = 16
     };
   };
-  disabled = {
+  selected = {
     background = image.monolith 'checkbox.png' {
       pos = {32,0}, size = 16
     };
