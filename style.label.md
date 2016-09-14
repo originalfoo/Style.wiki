@@ -7,9 +7,9 @@ local proto = style.label '<Name>' {<Settings>}
 ```
 
 Where:
-* `proto` = Compiled Factorio style prototype (Table)
-* `<Name>` = Name of stylesheet (String)
-* `<Settings>` = Stylesheet properties (Table)
+* **`proto`** = Compiled Factorio style prototype (Table)
+* **`<Name>`** = Name of stylesheet (String)
+* **`<Settings>`** = Stylesheet properties (Table)
 
 > Note: The return value `proto` is just for convenience if you need to do manual adjustments to the Factorio style prototype table. Normally you won't need to do that so can just ignore it.
 
@@ -17,15 +17,15 @@ Where:
 
 The `<Settings>` table can contain the following properties (all are optional):
 
-* `align` ([`'<Alignment>'`](Types#alignment)) - caption alignment (default: `left`)
-* `color` ([`<Color>`](Types#color)) - caption color (default: `#FFFF` = solid white)
-* `font` ([`'<Prototype>'`](Types#prototype)) - caption font (default: `default`)
-* `inherit` ([`'<Prototype>'`](Types#prototype)) - inherit properties form parent prototype (default: `label_style`)
-* `minSize` ([`<Size>`](Types#size)) - minimum size (default: `{0,0}`)
-* `maxSize` ([`<Size>`](Types#size)) - maximum size (default: `nil` = stretch to fit caption)
-* `padding` ([`<Padding>`](Types#padding)) - internal padding (default: `{0,0,0,0}`)
-* `size` ([`<Size>`](Types#size)) - fixed size (default: `nil` = stretch to fit caption)
-* `visible` ([`<Boolean>`](Types#boolean)) - visible by default? (default: `true`)
+* **`align`** ([`'<Alignment>'`](Types#alignment)) - caption alignment (default: `left`)
+* **`color`** ([`<Color>`](Types#color)) - caption color (default: `#FFFF` = solid white)
+* **`font`** ([`'<Prototype>'`](Types#prototype)) - caption font (default: `default`)
+* **`inherit`** ([`'<Prototype>'`](Types#prototype)) - inherit properties form parent prototype (default: `label_style`)
+* **`minSize`** ([`<Size>`](Types#size)) - minimum size (default: `{0,0}`)
+* **`maxSize`** ([`<Size>`](Types#size)) - maximum size (default: `nil` = stretch to fit caption)
+* **`padding`** ([`<Padding>`](Types#padding)) - internal padding (default: `{0,0,0,0}`)
+* **`size`** ([`<Size>`](Types#size)) - fixed size (default: `nil` = stretch to fit caption)
+* **`visible`** ([`<Boolean>`](Types#boolean)) - visible by default? (default: `true`)
 
 ## Examples
 
