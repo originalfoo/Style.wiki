@@ -2,11 +2,6 @@
 
 ## Syntax
 
-Note: Frames have two sub-elements:
-
-* **title** - a basic [label](style.label) element
-* **flow** - a fully-featured [flow](style.flow) element
-
 ```lua
 local proto = style.frame '<Name>' {<Settings>}
 ```
