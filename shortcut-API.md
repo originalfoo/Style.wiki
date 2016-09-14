@@ -95,14 +95,29 @@ shortcut 'Shift + Control + P' {
 
 The spacing around `+` is important for proper operation of the API.
 
+You'll see an entry in the log file:
+
+```
+1.693 Loading mod YourMod 1.0.0 (data.lua)
+1.695 Script shortcut.lua:27: Shortcut "SHIFT + CONTROL + P" triggers "my-event-name" (game-only)*
+```
+
 Or you can provide a list of keys, in order of preference (the API will choose first un-used keys from the list, otherwise it will use the first element of the list if they are all already in use):
 
 ```lua
 -- choose first available keyboard shortcut, or failing that use the first choice
 shortcut { 'Shift + Control + P', 'Alt + P', 'P' } {
-  event = 'my-event-name';
-  scope = 'self + mods'; -- my mod, other mods, not game
+  event = 'another-event';
+  scope = 'self'; -- my mod, other mods, not game
 }
+```
+
+If your mod defined both those events, your log file would show:
+
+```
+1.693 Loading mod YourMod 1.0.0 (data.lua)
+1.695 Script shortcut.lua:27: Shortcut "SHIFT + CONTROL + P" triggers "my-event-name" (game-only)*
+1.695 Script shortcut.lua:27: Shortcut "ALT + P" triggers "another-event" (all)*
 ```
 
 Define locale string (in `locale/en/shortcuts.cfg`):
