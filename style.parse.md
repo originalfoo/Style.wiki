@@ -1,10 +1,10 @@
-> Provides CSS-like array parsing, whereby symmetrical values can be reduced to a shortform notation [v0.0.1+](https://github.com/aubergine10/Style/releases/tag/v0.0.1)
+> Provides CSS-like array parsing, whereby symmetrical values can be reduced to a shortform notation [v0.0.1+](https://github.com/aubergine10/Style/releases/tag/v0.0.1)  
+>  
+> See [Types](Types) for details of which properties provide shortform options.
 
 ## What it does
 
 The array parser is an internal function (accessible via `style.parse` should you need it elsewhere) which enables array-like properties to be specified in short-form.
-
-> See [Types](Types) for details of which properties provide shortform options.
 
 ## How it works
 
