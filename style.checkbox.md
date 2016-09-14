@@ -7,9 +7,9 @@ local proto = style.checkbox '<Name>' {<Settings>}
 ```
 
 Where:
-* `proto` = Compiled Factorio style prototype (Table)
-* `<Name>` = Name of stylesheet (String)
-* `<Settings>` = Stylesheet properties (Table)
+* **`proto`** = Compiled Factorio style prototype (Table)
+* **`<Name>`** = Name of stylesheet (String)
+* **`<Settings>`** = Stylesheet properties (Table)
 
 > Note: The return value `proto` is just for convenience if you need to do manual adjustments to the Factorio style prototype table. Normally you won't need to do that so can just ignore it.
 
@@ -17,38 +17,38 @@ Where:
 
 The `<Settings>` table can contain the following properties (all are optional):
 
-* `align` ([`'<Alignment>'`](Types#alignment)) - caption alignment (default: `left`)
-* `clicked` ([`{<State>}`](#states)) - mouse clicked state
-* `default` ([`{<State>}`](#states)) - default state
-* `selected` ([`{<State>}`](#states)) - selected state
-* `font` ([`'<Prototype>'`](Types#prototype)) - caption font (default: `default`)
-* `hover` ([`{<State>}`](#states)) - mouse hover state
-* `inherit` ([`'<Prototype>'`](Types#prototype)) - inherit properties form parent prototype (default: `checkbox_style`)
-* `maxSize` ([`<Size>`](Types#size)) - maximum size (default: `nil` = stretch to fit caption)
-* `minSize` ([`<Size>`](Types#size)) - minimum size (default: `{0,0}`)
-* `padding` ([`<Padding>`](Types#padding)) - internal padding (default: `{5,5,5,5}`)
-* `size` ([`<Size>`](Types#size)) - fixed size (default: `nil` = stretch to fit caption)
-* `sound` ([`<Sound>`](Types#sound)) - sound effect when clicked (default: `nil`)
+* **`align`** ([`'<Alignment>'`](Types#alignment)) - caption alignment (default: `left`)
+* **`clicked`** ([`{<State>}`](#states)) - mouse clicked state
+* **`default`** ([`{<State>}`](#states)) - default state
+* **`selected`** ([`{<State>}`](#states)) - selected state
+* **`font`** ([`'<Prototype>'`](Types#prototype)) - caption font (default: `default`)
+* **`hover`** ([`{<State>}`](#states)) - mouse hover state
+* **`inherit`** ([`'<Prototype>'`](Types#prototype)) - inherit properties form parent prototype (default: `checkbox_style`)
+* **`maxSize`** ([`<Size>`](Types#size)) - maximum size (default: `nil` = stretch to fit caption)
+* **`minSize`** ([`<Size>`](Types#size)) - minimum size (default: `{0,0}`)
+* **`padding`** ([`<Padding>`](Types#padding)) - internal padding (default: `{5,5,5,5}`)
+* **`size`** ([`<Size>`](Types#size)) - fixed size (default: `nil` = stretch to fit caption)
+* **`sound`** ([`<Sound>`](Types#sound)) - sound effect when clicked (default: `nil`)
   * Supported formats: [`sound.effect`](sound.effect), [`sound.random`](sound.random)
-* `visible` ([`<Boolean>`](Types#boolean)) - visible by default? (default: `true`)
+* **`visible`** ([`<Boolean>`](Types#boolean)) - visible by default? (default: `true`)
 
 ### States
 
-The button has 3 interaction states which define the background for the empty checkbox:
+The checkbox has 3 interaction states which define the background for the empty checkbox:
 
-* `default` - default state
-* `hover` - mouse is over checkbox
-* `clicked` - mouse is clicked on checkbox
+* **`default`** - default state
+* **`hover`** - mouse is over checkbox
+* **`clicked`** - mouse is clicked on checkbox
 
 > Note: Unlike buttons, checkboxes don't have a `disabled` state.
 
 In addition, there is a value state which defines the "tick" image to overlay when the checkbox is selected:
 
-* `selected` - checkbox is ticked
+* **`selected`** - checkbox is ticked
 
 For each of these states, the following properties can be defined (all are optional):
 
-* `background` ([`<Image>`](Types#image)) - background image (default: depends on state)
+* **`background`** ([`<Image>`](Types#image)) - background image (default: depends on state)
   * Supported formats: [`image.none`](image.none), [`image.raw`](image.raw)
 
 > The default size of checkbox images is 16x16 pixels. It appears that only raw images can be used; further testing is required to determine if monolith and composite images can be used.
