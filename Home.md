@@ -12,10 +12,10 @@ To enable the APIs, simply mark the mod as a dependency in your mods' **`info.js
 
 When Style mod loads, it automatically puts its APIs in the global (`_G`) scope so you can immediately start using them:
 
-* [`style`](style API) - define `*_style` prototypes
-* [`image`](image API) - create image descriptor tables
-* [`sound`](sound API) - create sound descriptor tables
-* [`shortcut`](shortcut API) - define `custom-input` prototypes
+* **[`style`](style API)** - define `*_style` prototypes
+* **[`image`](image API)** - create image descriptor tables
+* **[`sound`](sound API)** - create sound descriptor tables
+* **[`shortcut`](shortcut API)** - define `custom-input` prototypes
 
 This works because all data scripts are run in a single shared Lua environment (they aren't sandboxed), so any globals defined by one script are available to all subsequent scripts.
 
