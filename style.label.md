@@ -34,7 +34,7 @@ Define a simple label style with centred red text in the default semibold font:
 ```lua
 style.label 'centred-red-semibold' {
   align = 'center';
-  color = color '#F00';
+  color = '#F00'; -- shortform requires v0.0.6+
   font  = 'default-semibold';
 }
 ```
@@ -44,7 +44,7 @@ In the example above, the `align` property would have no effect because the labe
 ```lua
 style.label 'centred-red-semibold' {
   align = 'center';
-  color = color '#F00';
+  color = '#F00';
   font  = 'default-semibold';
   minSize = { 200, 20 }; -- 200px wide, 20px high; will stretch if text is bigger
 }
