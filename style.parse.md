@@ -1,4 +1,4 @@
-> Provides CSS-like array parsing, whereby symmetrical values can be reduced to a shortform notation
+> Provides CSS-like array parsing, whereby symmetrical values can be reduced to a shortform notation [v0.0.1+](https://github.com/aubergine10/Style/releases/tag/v0.0.1)
 
 ## What it does
 
