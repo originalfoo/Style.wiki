@@ -1,4 +1,4 @@
-> Define one or more sound effects, with same volume and preload state, for your stylesheets
+> Define one or more sound effects, with same volume and preload state, for your stylesheets [v0.0.3+](https://github.com/aubergine10/Style/releases/tag/v0.0.3)
 
 ## Syntax
 
