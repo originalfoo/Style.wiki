@@ -10,7 +10,7 @@ When used with no parameters, it returns the container object where all styleshe
 local container = style() --> data.raw['gui-style'].default
 ```
 
-When called with the name of an existing style sheet, it returns the existing prototype table if found:
+When called with the name of a style sheet, it returns the existing prototype table if found:
 
 ```lua
 local proto = style 'prototype-name'
