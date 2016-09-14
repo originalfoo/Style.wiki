@@ -29,6 +29,8 @@ autoSize = { <width>, <height> } -- booleans
 
 The `<width>` setting tells a vertical flow to make all it's children use the full width of the flow, which is defined by the widest element in that flow. However, if you set the flow `size`, `minSize` or `maxSize`, it stops working - probably a bug in the Factorio graphics library.
 
+The `<height>` setting behaves similarly, but for height.
+
 ```lua
 style.flow 'manual-sizing' {
   autoSize = false; -- equivalent to: autoSize = {false,false}
