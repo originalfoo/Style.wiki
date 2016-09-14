@@ -5,19 +5,19 @@
 To enable the APIs, simply mark the mod as a dependency in your mods' **`info.json`**, for example (change version numbers as applicable):
 
 ```json
-  "dependencies": ["Style >= 0.0.3","base >= 0.14.3"],
+  "dependencies": ["Style >= 0.0.6","base >= 0.14"],
 ```
 
 ### Globals automatically defined
 
 When Style mod loads, it automatically puts its APIs in the global (`_G`) scope so you can immediately start using them:
 
-* **[`style`](style API)** - define `*_style` prototypes
-* **[`image`](image API)** - create image descriptor tables
-* **[`sound`](sound API)** - create sound descriptor tables
-* **[`shortcut`](shortcut API)** - define `custom-input` prototypes
+* **[`style`](style API)** - define `*_style` prototypes [v0.0.1+](https://github.com/aubergine10/Style/releases/tag/v0.0.1)
+* **[`image`](image API)** - create image descriptor tables [v0.0.1+](https://github.com/aubergine10/Style/releases/tag/v0.0.1)
+* **[`sound`](sound API)** - create sound descriptor tables [v0.0.1+](https://github.com/aubergine10/Style/releases/tag/v0.0.1)
+* **[`shortcut`](shortcut API)** - define `custom-input` prototypes [v0.0.4+](https://github.com/aubergine10/Style/releases/tag/v0.0.1)
 
-This works because all data scripts are run in a single shared Lua environment (they aren't sandboxed), so any globals defined by one script are available to all subsequent scripts.
+This works because all data scripts run in a shared Lua environment (they aren't sandboxed), so any globals defined by one script are available to all subsequent scripts.
 
 > **Note: Do not use in `control.lua`**  
 > These APIs are for prototyping, they don't exist and won't work in `control.lua`.
