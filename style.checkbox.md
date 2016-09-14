@@ -1,4 +1,4 @@
-> Create a `checkbox_style` prototype using a concise stylesheet
+> Create a `checkbox_style` prototype using a concise stylesheet [v0.0.3+](https://github.com/aubergine10/Style/releases/tag/v0.0.3)
 
 ## Syntax
 
