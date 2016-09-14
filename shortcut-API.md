@@ -68,6 +68,8 @@ The `<EventName>` is used as the locale key; to provide translations for it you'
 
 To help track down issues with keyboard shortcuts, the `shortcut` API automatically logs all shortcuts, regardless of whether they were defined by the API or not. [v0.0.6+](https://github.com/aubergine10/Style/releases/tag/v0.0.6)
 
+> Note: Shortcuts hard-coded in the base game are not logged as mods have no access to them.
+
 For example, you might see something like this in your log file:
 
 ```
