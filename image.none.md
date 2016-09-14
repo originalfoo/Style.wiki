@@ -1,4 +1,4 @@
-> Used to remove images (rather than specifying a blank image).  
+> Used to remove images (rather than specifying a blank image). [v0.0.1+](https://github.com/aubergine10/Style/releases/tag/v0.0.1)  
 >  
 > Note: Only tested on GUI element style prototypes.
 
