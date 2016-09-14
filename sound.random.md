@@ -1,4 +1,4 @@
-> Provide a list of sound effects and the game will choose one at random each time the effect is played.
+> Provide a list of sound effects and the game will choose one at random each time the effect is played. [v0.0.3+](https://github.com/aubergine10/Style/releases/tag/v0.0.3)
 
 ## Syntax
 
