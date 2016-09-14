@@ -20,4 +20,5 @@
   * _[`.path`](sound.path)_
   * [`.random`](sound.random)
 * **[`shortcut`](shortcut API)**
+  * [`.defined`](shortcut.defined)
 * [Types](Types)
