@@ -1,4 +1,4 @@
-> The APIs provided by this mod make it much easier to define style prototypes for your LuaGuiElement types.
+> The APIs provided by this mod make it much easier to define style prototypes for your LuaGuiElement types, and also simplify creation of keyboard shortcuts.
 
 ## Quick Start
 
