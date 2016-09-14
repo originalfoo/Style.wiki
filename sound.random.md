@@ -3,11 +3,11 @@
 ## Syntax
 
 ```lua
-<SoundProperty> = sound.random(
+<SoundProperty> = sound.random {
   sound.effect '<FileName>',
   sound.effect '<FileName>',
   -- etc...
-);
+};
 ```
 
 Where:
