@@ -76,7 +76,7 @@ style.frame 'customised_frame' {
   padding    = {0,6,3,0};
   autoSize   = true;
   background = image.composite 'toolbar.png' { corner = 3 };
-  title      = { padding = 0, color = color '#F00' };
+  title      = { padding = 0, color = '#F00' };  -- shortform color requires v0.0.6+
   flow       = { padding = 0, spacing = 0, autoSize = true, maxOnRow = 0 };
 }
 ```
