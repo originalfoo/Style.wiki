@@ -23,7 +23,7 @@ That will have padding values of:
 * Bottom = 3
 * Left = 4
 
-In the majority of cases, however, your arrays will be much more symmetrical - the array parser facilitates more concise, shorthand notation for such scenarios.
+In many cases, however, your arrays are likely to be symmetrical...
 
 ### Axial symmetry
 
