@@ -68,7 +68,7 @@ Define a simple button style with centred red text in the default semibold font:
 ```lua
 style.button 'centred-red-semibold' {
   align = 'center';
-  color = color '#F00';
+  color = '#F00'; -- shortform requires v0.0.6+
   font  = 'default-semibold';
 }
 ```
@@ -81,23 +81,23 @@ sound.path = '__core__/sounds/'
 
 style.button 'custom_button' {
   default = {
-    color = color '#FF9F1BCC'; -- translucent factorio orange
+    color = '#FF9F1BCC'; -- transluscent orange; shortform requires v0.0.6+
     background = image.none; -- no image
   };
   hover = {
-    color = color '#000C'; -- translucent black
+    color = '#000C'; -- translucent black
     background = image.monolith 'buttons.png' {
       autoSize = true, pos = 0, size = 3
     };
   };
   clicked = {
-    color = color '#EEEC'; -- translucent white(ish)
+    color = '#EEEC'; -- translucent white(ish)
     background = image.monolith 'buttons.png' {
       autoSize = true, pos = {3,0}, size = 3
     };
   };
   disabled = {
-    color = color '#888C'; -- translucent dark grey
+    color = '#888C'; -- translucent dark grey
     background = image.none;
   };
   sound = sound.effect '__core__/sound/gui-click.ogg';
