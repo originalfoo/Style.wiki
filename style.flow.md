@@ -24,7 +24,7 @@ The `<Settings>` table can contain the following properties (all are optional):
 * **`maxSize`** ([`<Size>`](Types#size)) - maximum size (default: `nil` = stretch to fit caption)
 * **`padding`** ([`<Padding>`](Types#padding)) - internal padding (default: `{0,0,0,0}`)
 * **`size`** ([`<Size>`](Types#size)) - fixed size (default: `nil` = stretch to fit caption)
-* **`spacing`** ([`<Spacing>`](Types#spacing)) - horizontal and vertical spacing between child elements (default: `{8,8}`)
+* **`spacing`** ([`<Spacing>`](Types#spacing)) - spacing between child elements (default: `{8,8}`)
 * **`visible`** ([`<Boolean>`](Types#boolean)) - visible by default? (default: `true`)
 
 > Note: The `maxOnRow` property doesn't seem to have any effect.
