@@ -10,21 +10,21 @@
 
 Where:
 
-* `<imageProperty>` (Property) = a property that accepts `type = 'monolith'` image objects
-* `<File>` (String) = file name, with or without path (see [`image.path`](image.path) for full details)
-* `<Settings>` (Table) = image settings object
+* **`<imageProperty>`** (Property) = a property that accepts `type = 'monolith'` image objects
+* **`<File>`** (String) = file name, with or without path (see [`image.path`](image.path) for full details)
+* **`<Settings>`** (Table) = image settings object
 
 ### Settings
 
 The <Settings> table can contain the following properties (all are optional):
 
-* `autoSize` ([`<Boolean>`](Types#boolean)) - should the image stretch to element dimensions? (default: `false`)
-* `border` ([`<Border>`](Types#border)) - image border (default: `nil`)
-* `pos` ([`<Position>`](Types#position)) - the x,y of top-left corner of the image in the file (default: `{0,0}`)
-* `size` ([`<Size>`](Types#size)) - the width and height of the image (default: remainder of image file)
-* `scale` ([`<Number>`](Types#number)) - image scaling (default: `1.0` = normal size)
-* `opacity` ([`<Number>`](Types#number)) - image opacity (default: `1.0` = fully opaque)
-* `priority` ([`'<Priority>'`](Types#priority)) - image priority (default: `'extra-high-no-scale'`)
+* **`autoSize`** ([`<Boolean>`](Types#boolean)) - should the image stretch to element dimensions? (default: `false`)
+* **`border`** ([`<Border>`](Types#border)) - image border (default: `nil`)
+* **`pos`** ([`<Position>`](Types#position)) - the x,y of top-left corner of the image in the file (default: `{0,0}`)
+* **`size`** ([`<Size>`](Types#size)) - the width and height of the image (default: remainder of image file)
+* **`scale`** ([`<Number>`](Types#number)) - image scaling (default: `1.0` = normal size)
+* **`opacity`** ([`<Number>`](Types#number)) - image opacity (default: `1.0` = fully opaque)
+* **`priority`** ([`'<Priority>'`](Types#priority)) - image priority (default: `'extra-high-no-scale'`)
 
 > Note: The `border`, `scale` and `opacity` properties don't appear to have any effect.
 
