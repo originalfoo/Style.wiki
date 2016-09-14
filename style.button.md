@@ -1,4 +1,4 @@
-> Create a `button_style` prototype using a concise stylesheet
+> Create a `button_style` prototype using a concise stylesheet [v0.0.1+](https://github.com/aubergine10/Style/releases/tag/v0.0.1)
 
 ## Syntax
 
