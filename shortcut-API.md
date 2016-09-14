@@ -36,6 +36,7 @@ The `scope` setting defines what (your mod, other mods, the game?) can receive t
 * **`self`** - only your mod can receive the event (`consume = 'all'`)
 * **`self + game`** - your mod and the game (but not other mods) can receive the event (`consume = 'script-only'`)
   * Only applies if your mod is the first to register the shortcut keys, otherwise...?
+  * Using a preference list in the `<Keys>` setting helps avoid this problem
 * **`self + mods`** - your mod and other mods (but not the game) can receive the event (`consume = 'game-only'`)
 
 > If you prefer to think in terms of `consuming` (like the Factorio API), you can use the `consume` property instead of `scope` - applicable options are shown above.
