@@ -12,8 +12,8 @@ image.path = '__<ModName>__/<Path>'
 
 Where:
 
-* `<ModName>` (String) - name of your mod as defined in its `info.json` file
-* `<Path>` (String) - optional path, eg. to a `/graphics` folder.
+* **`<ModName>`** (String) - name of your mod as defined in its `info.json` file
+* **`<Path>`** (String) - optional path, eg. to a `/graphics` folder.
 
 Clearing the path (always do this at the end of your `data.lua`):
 
