@@ -4,7 +4,7 @@
 
 The array parser is an internal function (accessible via `style.parse` should you need it elsewhere) which enables array-like properties to be specified in short-form.
 
-See [Types](Types) for details of which properties provide shortform options.
+> See [Types](Types) for details of which properties provide shortform options.
 
 ## How it works
 
