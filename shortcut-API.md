@@ -3,7 +3,7 @@
 ## Syntax
 
 ```lua
-shortcut '<Keys>' {
+shortcut <Keys> {
   event = '<EventName>';
   scope = '<Scope>';
 }
@@ -11,7 +11,8 @@ shortcut '<Keys>' {
 
 Where:
 
-* `<Keys>` (`<String>`) = the keyboard shortcut, eg. `'Alt + R'` (automatically converted to uppercase)
+* `<Keys>` (`<String | Array(String)>`) = the keyboard shortcut, eg. `'Alt + R'` (automatically converted to uppercase)
+  * If you specify an array of keys (strings), the first one that isn't already in use will be chosen; if they are all already in use, the first element of the array will be chosen.
 * `<EventName>` (`<String>`) = the event to trigger when the shortcut `<Keys>` are pressed
 * `<Scope>` (`<String>`) = the scope of the event
 
@@ -41,13 +42,13 @@ The `<HandlerFunction>` should be like any other event handler, it accepts a sin
 
 ### Scope
 
-The scope defines what (your mod, other mods, the game?) can receive the event:
+The `scope` setting defines what (your mod, other mods, the game?) can receive the event:
 
-* `global` (default) - anything can receive the event (`consume = 'none'`)
-* `self` - only your mod can receive the event (`consume = 'all'`)
-* `self + game` - your mod and the game (but not other mods) can receive the event (`consume = 'script'`)
+* **`global`** (default) - anything can receive the event (`consume = 'none'`)
+* **`self`** - only your mod can receive the event (`consume = 'all'`)
+* **`self + game`** - your mod and the game (but not other mods) can receive the event (`consume = 'script-only'`)
   * Only applies if your mod is the first to register the shortcut keys, otherwise...?
-* `self + mods` - your mod and other mods (but not the game) can receive the event (`consume = 'game'`)
+* **`self + mods`** - your mod and other mods (but not the game) can receive the event (`consume = 'game-only'`)
 
 > If you prefer to think in terms of `consuming` (like the Factorio API), you can use the `consume` property instead of `scope` - applicable options are shown above.
 
@@ -62,12 +63,43 @@ The `<EventName>` is used as the locale key; to provide translations for it you'
 <EventName> = <LocalisedString>
 ```
 
+## Logging
+
+To help track down issues with keyboard shortcuts, the `shortcut` API automatically logs all shortcuts, regardless of whether they were defined by the API or not.
+
+For example, you might see something like this in your log file:
+
+```
+1.687 Loading mod FooBar 0.0.1 (data.lua)
+1.693 Loading mod Earthquake 1.0.0 (data.lua)
+1.695 Script shortcut.lua:27: Shortcut "SHIFT + E" triggers "SNAFU" (none)
+1.695 Script shortcut.lua:27: Shortcut "SHIFT + E" triggers "earthquake" (none)*
+```
+
+An asterisk `*` at the end of the line indicates that the shortcut was defined with `shortcut` API, and will directly relate to the preceding mod in the log file (so the `"earthquake"` event is definitely from the `Earthquake` mod).
+
+If there's no asterisk, then something else defined the shortcut (like the `"SNAFU"` event in the example above). Because non-API created events don't log themselves, they'll show up in the log some time later (a final check is performed during `data-final-fixes.lua`). In the example above, it's likely that the `"SNAFU"` event was defined by the `FooBar` mod.
+
+The string in parentheses is the Factorio `consuming` setting of the `custom-input` prototype. See [Scope](#scope) to determine which scopes the values relate to.
+
 ## Example
 
 Define a shortcut (in `data.lua` or a script it requires):
 
 ```lua
-shortcut 'Shift + Control + P` {
+shortcut 'Shift + Control + P' {
+  event = 'my-event-name';
+  scope = 'self + mods'; -- my mod, other mods, not game
+}
+```
+
+The spacing around `+` is important for proper operation of the API.
+
+Or you can provide a list of keys, in order of preference (the API will choose first un-used keys from the list, otherwise it will use the first element of the list if they are all already in use):
+
+```lua
+-- choose first available keyboard shortcut, or failing that use the first choice
+shortcut { 'Shift + Control + P', 'Alt + P', 'P' } {
   event = 'my-event-name';
   scope = 'self + mods'; -- my mod, other mods, not game
 }
