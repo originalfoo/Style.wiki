@@ -79,23 +79,25 @@ local mirroredBorder = image.monolith 'someImage.png' { border = {1,2} }
 
 ## Color
 
-A Factorio-style [Color table](http://lua-api.factorio.com/latest/Concepts.html#Color).
+Defines a color, the following formats are allowed:
+
+* Factorio-style [Color table](http://lua-api.factorio.com/latest/Concepts.html#Color).  [v0.0.1+](https://github.com/aubergine10/Style/releases/tag/v0.0.1)
+* Shortform table: `{r,g,b,a}` (numerically indexed) [v0.0.6+](https://github.com/aubergine10/Style/releases/tag/v0.0.6)
+* Hex string, with or without the `#` prefix, in one of the following formats: [v0.0.6+](https://github.com/aubergine10/Style/releases/tag/v0.0.6)
+  * `rrggbbaa`
+  * `rgba`
+  * `rrggbb`
+  * `rgb`
+  * `ww` -- greyscale
+  * `w` -- greyscale
 
 > For easier maintenance, it's a good idea to define colors separately at the top of your script so that they can be referenced by name in the remainder of your script.
 
 ```lua
-local red_text = {r=1,g=0,b=0,a=1}
+local red_text = '#F00' -- equivalent to: red_text = {r=1}
 
 style.label 'red-text' {
   color = red_text;
-}
-```
-
-Tip: You can use the global `color` function to convert hexadecimal colors to Factorio-style Color objects:
-
-```lua
-style.label 'blue-text' {
-  color = color '#00F'; -- equivalent to: color = {r=0,g=0,b=1,a=1}
 }
 ```
 
