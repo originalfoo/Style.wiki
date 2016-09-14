@@ -11,10 +11,10 @@ shortcut <Keys> {
 
 Where:
 
-* `<Keys>` (`<String | Array(String)>`) = the keyboard shortcut, eg. `'Alt + R'` (automatically converted to uppercase)
+* **`<Keys>`** (`<String | Array(String)>`) = the keyboard shortcut, eg. `'Alt + R'` (automatically converted to uppercase)
   * If you specify an array of keys (strings), the first one that isn't already in use will be chosen; if they are all already in use, the first element of the array will be chosen.
-* `<EventName>` (`<String>`) = the event to trigger when the shortcut `<Keys>` are pressed
-* `<Scope>` (`<String>`) = the scope of the event
+* **`<EventName>`** (`<String>`) = the event to trigger when the shortcut `<Keys>` are pressed
+* **`<Scope>`** (`<String>`) = the scope of the event
 
 ### Keys
 
@@ -28,18 +28,6 @@ Shortcut keys are in the form: `<modifier(s)> + <key>`, where `<modifiers>` are 
 
 > It is possible for the shortcut keys to be displayed in a localised string (for example a caption or tooltip on a GUI element). For more information, see [this forum topic](https://forums.factorio.com/viewtopic.php?p=200995#p200995).
 
-### Event name
-
-Shortcut-triggered events are referenced by name, not integer. To add an event handler in your `control.lua`, use:
-
-```lua
-script.on_event( '<EventName>', '<HandlerFunction>' )
-```
-
-The `<HandlerFunction>` should be like any other event handler, it accepts a single `event` parameter which is a table containing at least one property `tick` (the `game.tick` of when the shortcut keys were pressed).
-
-> Other `event` table properties have not yet been investigated. If you're bored, do some digging and let me know what you find!
-
 ### Scope
 
 The `scope` setting defines what (your mod, other mods, the game?) can receive the event:
@@ -52,7 +40,19 @@ The `scope` setting defines what (your mod, other mods, the game?) can receive t
 
 > If you prefer to think in terms of `consuming` (like the Factorio API), you can use the `consume` property instead of `scope` - applicable options are shown above.
 
-### Customising shortcuts
+## Handling Events
+
+Shortcut-triggered events are referenced by name, not integer. To add an event handler in your `control.lua`, use:
+
+```lua
+script.on_event( '<EventName>', '<HandlerFunction>' )
+```
+
+The `<HandlerFunction>` should be like any other event handler, it accepts a single `event` parameter which is a table containing at least one property `tick` (the `game.tick` of when the shortcut keys were pressed) and `player_index` (the id of the player, which you can use to get full player object via `game.players[event.player_index]`).
+
+> Other `event` table properties have not yet been investigated. If you're bored, do some digging and let me know what you find!
+
+## Customising shortcuts
 
 Players can customise keyboard shortcuts via `Options Menu > Keyboard > Mods tab`.
 
@@ -120,17 +120,22 @@ If your mod defined both those events, your log file would show:
 1.695 Script shortcut.lua:27: Shortcut "ALT + P" triggers "another-event" (all)*
 ```
 
-Define locale string (in `locale/en/shortcuts.cfg`):
+Define locale strings (for example, in `locale/en/shortcuts.cfg`):
 
 ```
 [control]
 my-event-name = Test shortcut
+another-event = Another shortcut test
 ```
 
-Listen to the event (in `control.lua` or a script it requires):
+Listen to the events (in `control.lua` or a script it requires):
 
 ```lua
 script.on_event( 'my-event-name', function( event )
   game.players[event.player_index].print( 'Test event was triggered' )
+end )
+
+script.on_event( 'another-event', function( event )
+  game.players[event.player_index].print( 'The other test event was triggered' )
 end )
 ```
