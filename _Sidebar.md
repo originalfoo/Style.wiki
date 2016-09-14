@@ -13,11 +13,11 @@
   * [`.composite`](image.composite)
   * [`.monolith`](image.monolith)
   * [`.none`](image.none)
-  * [`.path`](image.path)
+  * _[`.path`](image.path) (prop)_
   * [`.raw`](image.raw)
 * **[`sound`](sound API)**
   * [`.effect`](sound.effect)
-  * [`.path`](sound.path)
+  * _[`.path`](sound.path) (prop)_
   * [`.random`](sound.random)
 * **[`shortcut`](shortcut API)**
 * [Types](Types)
