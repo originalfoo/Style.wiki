@@ -6,7 +6,7 @@
   * [`.flow`](style.flow)
   * [`.frame`](style.frame)
   * [`.label`](style.label)
-  * _[`.parse`](style.parse) (internal)_
+  * _[`.parse`](style.parse) (util)_
   * [`.scrollpane`](style.scrollpane)
   * [`.textfield`](style.textfield)
 * **[`image`](image API)**
