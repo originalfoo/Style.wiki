@@ -5,7 +5,7 @@
 To enable the APIs, simply mark the mod as a dependency in your mods' **`info.json`**, for example (change version numbers as applicable):
 
 ```json
-  "dependencies": ["Style >= 0.0.6","base >= 0.14"],
+  "dependencies": ["Style >= 0.0.6"],
 ```
 
 ### Globals automatically defined
