@@ -1,4 +1,4 @@
-> Create a `scroll_pane_style` prototype using a concise stylesheet  
+> Create a `scroll_pane_style` prototype using a concise stylesheet [v0.0.2+](https://github.com/aubergine10/Style/releases/tag/v0.0.2)  
 >  
 > Essentially a flow element wrapped in scrollbars
 
