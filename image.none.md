@@ -10,7 +10,7 @@
 
 Where:
 
-* `<imageProperty>` (Property) = a property that accepts `type = 'none'` image objects
+* **`<imageProperty>`** (Property) = a property that accepts `type = 'none'` image objects
 
 ## Examples
 
