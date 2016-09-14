@@ -1,4 +1,4 @@
-> A composite image comprised of four corners and a scaled "+" shape interior, commonly used in GUI styles.   
+> A composite image comprised of four corners and a scaled "+" shape interior, commonly used in GUI styles. [v0.0.1+](https://github.com/aubergine10/Style/releases/tag/v0.0.1)   
 >  
 > See [`image.path`](image.path) before using.
 
