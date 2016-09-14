@@ -8,6 +8,7 @@
   * [`.label`](style.label)
   * _[`.parse`](style.parse)_
   * [`.scrollpane`](style.scrollpane)
+  * [`.table`](style.table)
   * [`.textfield`](style.textfield)
 * **[`image`](image API)**
   * [`.composite`](image.composite)
