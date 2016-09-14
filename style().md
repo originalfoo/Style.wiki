@@ -1,4 +1,4 @@
-> Retrieve or create stylesheet prototypes, or get the container where they are stored  
+> Retrieve existing raw styles prototypes [v0.0.1+](https://github.com/aubergine10/Style/releases/tag/v0.0.1)  
 >  
 > Note: These are verbose (raw) Factorio-style prototype tables.
 
