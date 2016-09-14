@@ -2,6 +2,7 @@
 * [`style`](style API)
 * [`image`](image API)
 * [`sound`](sound API)
+* [`shortcut`](shortcut API)
 * **[Types](Types)**
   * [`<Alignment>`](Types#alignment)
   * [`<AutoSize>`](Types#autosize)
