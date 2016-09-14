@@ -84,12 +84,12 @@ Defines a color, the following formats are allowed:
 * Factorio-style [Color table](http://lua-api.factorio.com/latest/Concepts.html#Color): `{r=r,g=g,b=b,a=a}`  [v0.0.1+](https://github.com/aubergine10/Style/releases/tag/v0.0.1)
 * Shortform table: `{r,g,b,a}` (numerically indexed) [v0.0.6+](https://github.com/aubergine10/Style/releases/tag/v0.0.6)
 * Hex string, with or without the `#` prefix, in one of the following formats: [v0.0.6+](https://github.com/aubergine10/Style/releases/tag/v0.0.6)
-  * `rrggbbaa`
-  * `rgba`
-  * `rrggbb`
-  * `rgb`
-  * `ww` -- greyscale
-  * `w` -- greyscale
+  * `'rrggbbaa'`
+  * `'rrggbb'`
+  * `'rgba'`
+  * `'rgb'`
+  * `'ww'` -- greyscale
+  * `'w'` -- greyscale
 
 > For easier maintenance, it's a good idea to define colors separately at the top of your script so that they can be referenced by name in the remainder of your script.
 
