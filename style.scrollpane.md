@@ -24,6 +24,7 @@ The `<Settings>` table can contain the following properties (all are optional):
 * **`minSize`** ([`<Size>`](Types#size)) - minimum size (default: `{0,0}`)
 * **`maxSize`** ([`<Size>`](Types#size)) - maximum size (default: `nil` = stretch to fit caption)
 * **`padding`** ([`<Padding>`](Types#padding)) - internal padding (default: `{2,8,8,8}`)
+* **`scalable`** ([`Boolean`](Types#boolean)) - resize element when game window resized? (default: `true`) [v0.0.7+](https://github.com/aubergine10/Style/releases/tag/v0.0.7)
 * **`scrollbar`** ([`{<Scrollbar>}`](#scrollbar)) - styling of the scrollbars
 * **`size`** ([`<Size>`](Types#size)) - fixed size (default: `nil` = stretch to fit caption)
 * **`visible`** ([`<Boolean>`](Types#boolean)) - visible by default? (default: `true`)
