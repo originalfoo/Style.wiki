@@ -13,7 +13,7 @@ Where:
 
 > Note: The return value `proto` is just for convenience if you need to do manual adjustments to the Factorio style prototype table. Normally you won't need to do that so can just ignore it.
 
-### Settings
+### \<Settings>
 
 The `<Settings>` table can contain the following properties (all are optional):
 
@@ -37,7 +37,7 @@ The `<Settings>` table can contain the following properties (all are optional):
 
 > Note: The `scalable` property does not seem to have any effect (or maybe it only applies to glyphs on glyph buttons?)
 
-### States
+### \<State>
 
 The button has 4 interaction states:
 
@@ -52,7 +52,7 @@ For each of these states, the following properties can be defined (all are optio
   * Supported formats: [`image.none`](image.none), [`image.composite`](image.composite), [`image.monolith`](image.monolith)
 * **`color`** ([`<Color>`](Types#color)) - caption color (default: depends on state)
 
-### Line
+### \<Line>
 
 Buttons also have a "line" feature, which is not yet fully investigated, with the following properties (all are optional):
 
