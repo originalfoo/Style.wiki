@@ -15,7 +15,7 @@ Where:
 
 > Note: The return value `proto` is just for convenience if you need to do manual adjustments to the Factorio style prototype table. Normally you won't need to do that so can just ignore it.
 
-### <Settings>
+### \<Settings>
 
 The `<Settings>` table can contain the following properties (all are optional):
 
@@ -29,7 +29,7 @@ The `<Settings>` table can contain the following properties (all are optional):
 * **`size`** ([`<Size>`](Types#size)) - fixed size (default: `nil` = stretch to fit caption)
 * **`visible`** ([`<Boolean>`](Types#boolean)) - visible by default? (default: `true`)
 
-### <Flow>
+### \<Flow>
 
 The `<Flow>` settings table can contain the following properties (all are optional):
 
@@ -46,7 +46,7 @@ The `<Flow>` settings table can contain the following properties (all are option
 
 > Note: The `maxOnRow` property doesn't seem to have any effect.
 
-### <Scrollbar>
+### \<Scrollbar>
 
 The `<Scrollbar>` settings table can contain the following properties (all are optional):
 
