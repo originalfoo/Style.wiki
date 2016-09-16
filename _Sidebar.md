@@ -6,7 +6,7 @@
   * [`.flow`](style.flow)
   * [`.frame`](style.frame)
   * [`.label`](style.label)
-  * _[`.parse`](style.parse)_ rename in 0.0.7
+  * _[`.expand`](style.expand)_
   * [`.scrollpane`](style.scrollpane)
   * [`.table`](style.table)
   * [`.textfield`](style.textfield)
