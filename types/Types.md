@@ -21,7 +21,7 @@ style.button 'right-aligned' {
 
 ## AutoSize
 
-Determines how child elements are sized on a flow. It is passed through [`style.parse`](style.parse), so it can accept shorthand notations.
+Determines how child elements are sized on a flow. It is passed through [`style.expand`](style.expand), so it can accept shorthand notations.
 
 ```lua
 autoSize = { <width>, <height> } -- booleans
@@ -61,7 +61,7 @@ style.flow 'my-flow' {
 
 ## Border
 
-Defines the width of the top, right, bottom and left border of a monolith image (in practice, this seems to have no effect whatsoever on the image or element). It is passed through [`style.parse`](style.parse), so it can accept shorthand notations.
+Defines the width of the top, right, bottom and left border of a monolith image (in practice, this seems to have no effect whatsoever on the image or element). It is passed through [`style.expand`](style.expand), so it can accept shorthand notations.
 
 For example, to remove border from an image:
 
@@ -111,7 +111,7 @@ Usually an integer number (unless specified otherwise).
 
 ## Padding
 
-Defines the top, right, bottom and left padding of an element. It is passed through [`style.parse`](style.parse), so it can accept shorthand notations.
+Defines the top, right, bottom and left padding of an element. It is passed through [`style.expand`](style.expand), so it can accept shorthand notations.
 
 For example, to remove padding from a frame title:
 
@@ -153,7 +153,7 @@ style.button 'my-button' {
 
 ## Size
 
-Defines width and height. It is passed through [`style.parse`](style.parse), so it can accept shorthand notations.
+Defines width and height. It is passed through [`style.expand`](style.expand), so it can accept shorthand notations.
 
 > Note: If you specify a fixed `size` property in your style, the `minSize` and `maxSize` properties of that style are ignored.
 
@@ -169,7 +169,7 @@ style.frame 'wide-frame' {
 
 ## Spacing
 
-Defines spacing between elements in a flow or, when used in a `scrollbar` property it defines spacing of scrollbars. It is passed through [`style.parse`](style.parse), so it can accept shorthand notations.
+Defines spacing between elements in a flow or, when used in a `scrollbar` property it defines spacing of scrollbars. It is passed through [`style.expand`](style.expand), so it can accept shorthand notations.
 
 ```lua
 style.flow 'spaced-flow' {
