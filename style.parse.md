@@ -1,8 +1,9 @@
 > Provides CSS-like array parsing, whereby symmetrical values can be reduced to a shortform notation [v0.0.1+](https://github.com/aubergine10/Style/releases/tag/v0.0.1)  
 >  
-> **Warning: This function is badly named, and will likely be renamed prior to 1.0 release.**  
->  
 > See [Types](Types) for details of which properties provide shortform options.
+>  
+> # DEPRECATED in v0.0.7  
+> Use [`style.expand`](style.expand) instead
 
 ## What it does
 
