@@ -22,11 +22,12 @@ The `<Settings>` table can contain the following properties (all are optional):
   * Supported formats: [`image.none`](image.none), [`image.composite`](image.composite), [`image.monolith`](image.monolith)
 * **`color`** ([`<Color>`](Types#color)) - text color (default: `#0000` = solid black)
 * **`font`** ([`'<Prototype>'`](Types#prototype)) - text font (default: `default`)
+* **`highlight`** ([`<Color>`](Types#color)) - background color of highlighted (selected) text (default: `{r=0.66, g=0.7, b=0.83}`)
 * **`inherit`** ([`'<Prototype>'`](Types#prototype)) - inherit properties form parent prototype (default: `textfield_style`)
 * **`minSize`** ([`<Size>`](Types#size)) - minimum size (default: `{150,nil}`)
 * **`maxSize`** ([`<Size>`](Types#size)) - maximum size (default: `{150,nil}`)
 * **`padding`** ([`<Padding>`](Types#padding)) - internal padding (default: `{0,3,0,2}`)
-* **`highlight`** ([`<Color>`](Types#color)) - background color of highlighted (selected) text (default: `{r=0.66, g=0.7, b=0.83}`)
+* **`scalable`** ([`Boolean`](Types#boolean)) - resize element when game window resized? (default: `false`) [v0.0.7+](https://github.com/aubergine10/Style/releases/tag/v0.0.7)
 * **`size`** ([`<Size>`](Types#size)) - fixed size (default: `nil`)
 * **`visible`** ([`<Boolean>`](Types#boolean)) - visible by default? (default: `true`)
 
