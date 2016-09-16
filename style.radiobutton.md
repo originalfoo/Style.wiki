@@ -20,7 +20,6 @@ The `<Settings>` table can contain the following properties (all are optional):
 * **`align`** ([`'<Alignment>'`](Types#alignment)) - caption alignment (default: `left`)
 * **`clicked`** ([`{<State>}`](#state)) - mouse clicked state
 * **`default`** ([`{<State>}`](#state)) - default state
-* **`selected`** ([`{<State>}`](#state)) - selected state
 * **`font`** ([`'<Prototype>'`](Types#prototype)) - caption font (default: `default`)
 * **`hover`** ([`{<State>}`](#state)) - mouse hover state
 * **`inherit`** ([`'<Prototype>'`](Types#prototype)) - inherit properties form parent prototype (default: `checkbox_style`)
@@ -28,6 +27,7 @@ The `<Settings>` table can contain the following properties (all are optional):
 * **`minSize`** ([`<Size>`](Types#size)) - minimum size (default: `{0,0}`)
 * **`padding`** ([`<Padding>`](Types#padding)) - internal padding (default: `{5,5,5,5}`)
 * **`scalable`** ([`Boolean`](Types#boolean)) - resize element when game window resized? (default: `false`)
+* **`selected`** ([`{<State>}`](#state)) - selected state
 * **`size`** ([`<Size>`](Types#size)) - fixed size (default: `nil` = stretch to fit caption)
 * **`sound`** ([`<Sound>`](Types#sound)) - sound effect when clicked (default: `nil`)
   * Supported formats: [`sound.effect`](sound.effect), [`sound.random`](sound.random)
