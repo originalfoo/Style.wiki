@@ -13,7 +13,7 @@ Where:
 
 > Note: The return value `proto` is just for convenience if you need to do manual adjustments to the Factorio style prototype table. Normally you won't need to do that so can just ignore it.
 
-### Settings
+### \<Settings>
 
 The `<Settings>` table can contain the following properties (all are optional):
 
@@ -33,7 +33,7 @@ The `<Settings>` table can contain the following properties (all are optional):
   * Supported formats: [`sound.effect`](sound.effect), [`sound.random`](sound.random)
 * **`visible`** ([`<Boolean>`](Types#boolean)) - visible by default? (default: `true`)
 
-### States
+### \<State>
 
 The checkbox has 3 interaction states which define the background for the empty checkbox:
 
