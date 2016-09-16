@@ -13,7 +13,7 @@ Where:
 
 > Note: The return value `proto` is just for convenience if you need to do manual adjustments to the Factorio style prototype table. Normally you won't need to do that so can just ignore it.
 
-### Settings
+### \<Settings>
 
 The `<Settings>` table can contain the following properties (all are optional):
 
