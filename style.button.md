@@ -29,7 +29,7 @@ The `<Settings>` table can contain the following properties (all are optional):
 * **`minSize`** ([`<Size>`](Types#size)) - minimum size (default: `{0,0}`)
 * **`padding`** ([`<Padding>`](Types#padding)) - internal padding (default: `{5,5,5,5}`)
 * **`pieColor`** ([`<Color>`](Types#color)) - crafting progress pie chart color (default: `#FFFF` = solid white)
-* **`scalable`** ([`<Boolean>`](Types#boolean)) - scale background? (default: `true`)
+* **`scalable`** ([`<Boolean>`](Types#boolean)) - resize element when game window resized? (default: `false`)
 * **`size`** ([`<Size>`](Types#size)) - fixed size (default: `nil` = stretch to fit caption)
 * **`sound`** ([`<Sound>`](Types#sound)) - sound effect when clicked (default: `nil`)
   * Supported formats: [`sound.effect`](sound.effect), [`sound.random`](sound.random)
