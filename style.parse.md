@@ -3,7 +3,7 @@
 > See [Types](Types) for details of which properties provide shortform options.
 >  
 > # DEPRECATED in v0.0.7  
-> Use [`style.expand`](style.expand) instead
+> This feature is deprecated from v0.0.7 onwards, and will be removed prior to v1.0.0 release. Use [`style.expand`](style.expand) instead
 
 ## What it does
 
