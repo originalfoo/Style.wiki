@@ -39,6 +39,7 @@ The `<Flow>` settings table can contain the following properties (all are option
 * **`maxOnRow`** ([`Number`](Types#number)) - maximum child elements per row (default: `0`)
 * **`maxSize`** ([`<Size>`](Types#size)) - maximum size (default: `nil` = stretch to fit caption)
 * **`padding`** ([`<Padding>`](Types#padding)) - internal padding (default: `{0,0,0,0}`)
+* **`scalable`** ([`Boolean`](Types#boolean)) - resize element when game window resized? (default: `true`) [v0.0.7+](https://github.com/aubergine10/Style/releases/tag/v0.0.7)
 * **`size`** ([`<Size>`](Types#size)) - fixed size (default: `nil` = stretch to fit caption)
 * **`spacing`** ([`<Spacing>`](Types#spacing)) - horizontal and vertical spacing between child elements (default: `{8,8}`)
 * **`visible`** ([`<Boolean>`](Types#boolean)) - visible by default? (default: `true`)
