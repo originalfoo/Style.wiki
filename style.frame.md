@@ -13,7 +13,7 @@ Where:
 
 > Note: The return value `proto` is just for convenience if you need to do manual adjustments to the Factorio style prototype table. Normally you won't need to do that so can just ignore it.
 
-### Settings
+### \<Settings>
 
 The `<Settings>` table can contain the following properties (all are optional):
 
@@ -32,7 +32,7 @@ The `<Settings>` table can contain the following properties (all are optional):
 
 > Note: The `autoSize` property doesn't seem to have any effect; possibly not applicable to frame level (although some aspects of official API docs make this seem the case). Needs further testing.
 
-### Flow
+### \<Flow>
 
 The `<Flow>` settings table can contain the following properties (all are optional):
 
@@ -49,7 +49,7 @@ The `<Flow>` settings table can contain the following properties (all are option
 
 > Note: The `maxOnRow` property doesn't seem to have any effect.
 
-### Title
+### \<Title>
 
 The `<Title>` settings table can contain the following properties (all are optional):
 
