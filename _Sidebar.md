@@ -7,6 +7,7 @@
   * [`.frame`](style.frame)
   * [`.label`](style.label)
   * _[`.expand`](style.expand)_
+  * [`.radiobutton`](style.radiobutton)
   * [`.scrollpane`](style.scrollpane)
   * [`.table`](style.table)
   * [`.textfield`](style.textfield)
