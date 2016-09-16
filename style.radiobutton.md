@@ -18,11 +18,11 @@ Where:
 The `<Settings>` table can contain the following properties (all are optional):
 
 * **`align`** ([`'<Alignment>'`](Types#alignment)) - caption alignment (default: `left`)
-* **`clicked`** ([`{<State>}`](#states)) - mouse clicked state
-* **`default`** ([`{<State>}`](#states)) - default state
-* **`selected`** ([`{<State>}`](#states)) - selected state
+* **`clicked`** ([`{<State>}`](#state)) - mouse clicked state
+* **`default`** ([`{<State>}`](#state)) - default state
+* **`selected`** ([`{<State>}`](#state)) - selected state
 * **`font`** ([`'<Prototype>'`](Types#prototype)) - caption font (default: `default`)
-* **`hover`** ([`{<State>}`](#states)) - mouse hover state
+* **`hover`** ([`{<State>}`](#state)) - mouse hover state
 * **`inherit`** ([`'<Prototype>'`](Types#prototype)) - inherit properties form parent prototype (default: `checkbox_style`)
 * **`maxSize`** ([`<Size>`](Types#size)) - maximum size (default: `nil` = stretch to fit caption)
 * **`minSize`** ([`<Size>`](Types#size)) - minimum size (default: `{0,0}`)
