@@ -62,7 +62,7 @@ A different font file could be specified in other locales (eg. `/locale/cn/fonts
 You just define fonts like the first example, only using the locale key from your `fonts.cfg` file, for example:
 
 ```lua
-style.font
+style.font --> /fonts/my-cool-font.ttf
   'cool-12' { size = 12, localeKey = 'cool-font' }
   'cool-14' { size = 14 }
   'cool-16' { size = 16 }
