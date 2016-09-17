@@ -63,7 +63,7 @@ style.font
   'cool-14' { size = 14, localeKey = 'cool-font' }
 ```
 
-### Using it in GUI elements
+### Use in GUI elements
 
 Most GUI elements have a `font` property, so you can set the font in their style prototype. For example:
 
