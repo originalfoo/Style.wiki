@@ -24,7 +24,7 @@ The <Settings> table can contain the following properties (all are optional):
 * **`priority`** ([`'<Priority>'`](Types#priority)) - the rendering priority of the image (default: `extra-high-no-scale`)
 * **`scale`** ([`<Number>`](Types#number)) - image scaling (default: `1.0` = normal size)
 * **`size`** ([`<Size>`](Types#size)) - the width and height of the image (default: remainder of image file)
-* **`tint`** ([`<Color>`](Types#color)) - apply a color tint to the image (default = `nil`)
+* **`tint`** ([`<Color>`](Types#color)) - apply a color tint to the image (default = `nil`) [v0.0.8+](https://github.com/aubergine10/Style/releases/tag/v0.0.8) 
 
 > Note: The `opacity`, `scale` and `tint` properties can be unreliable - it depends on where the image is used (eg. they work on entity prototypes, but not some others).
 
