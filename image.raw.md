@@ -19,13 +19,14 @@ Where:
 The <Settings> table can contain the following properties (all are optional):
 
 * **`autoSize`** ([`<Boolean>`](Types#boolean)) - should the image stretch to element dimensions? (default: `false`)
-* **`pos`** ([`<Position>`](Types#position)) - the x,y of top-left corner of the image in the file (default: `{0,0}`)
-* **`size`** ([`<Size>`](Types#size)) - the width and height of the image (default: remainder of image file)
-* **`scale`** ([`<Number>`](Types#number)) - image scaling (default: `1.0` = normal size)
 * **`opacity`** ([`<Number>`](Types#number)) - image opacity (default: `1.0` = fully opaque)
-* **`priority`** ([`'<Priority>'`](Types#priority)) - image priority (default: `'extra-high-no-scale'`)
+* **`pos`** ([`<Position>`](Types#position)) - the x,y of top-left corner of the image in the file (default: `{0,0}`)
+* **`priority`** ([`'<Priority>'`](Types#priority)) - the rendering priority of the image (default: `extra-high-no-scale`)
+* **`scale`** ([`<Number>`](Types#number)) - image scaling (default: `1.0` = normal size)
+* **`size`** ([`<Size>`](Types#size)) - the width and height of the image (default: remainder of image file)
+* **`tint`** ([`<Color>`](Types#color)) - apply a color tint to the image (default = `nil`)
 
-> Note: The `scale` and `opacity` properties don't appear to have any effect, particularly when used in GUI styles.
+> Note: The `opacity`, `scale` and `tint` properties can be unreliable - it depends on where the image is used (eg. they work on entity prototypes, but not some others).
 
 ## Examples
 
