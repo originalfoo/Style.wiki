@@ -15,9 +15,9 @@ Where:
 
 ### \<Settings>
 
-The `<Settings>` table can contain the following properties (`size` is optional):
+The `<Settings>` table can contain the following properties:
 
-* **`localeKey`** (`String`) - **mandatory:** the locale key that specifies which `.ttf` font file to use
+* **`localeKey`** (`String`) - the locale key that specifies which `.ttf` font file to use (default: the most recently used `localeKey`)
 * **`size`** ([`<Number>`](Types#number)) - font size (default: `12`)
 
 ## Example
@@ -28,8 +28,9 @@ This is useful if you just want to add some new sizes:
 
 ```lua
 style.font
-  'default-24' { size = 24, localeKey = 'default' }
-  'default-32' { size = 32, localeKey = 'default' }
+  'default-24' { size = 24, localeKey = 'default' } -- must specify localeKey
+  'default-32' { size = 32 } -- localeKey defaults to most recently used
+  'default-48' { size = 48 } -- which is 'default'
 ```
 
 ## Custom font files
@@ -60,7 +61,9 @@ You just define fonts like the first example, only using the locale key from you
 ```lua
 style.font
   'cool-12' { size = 12, localeKey = 'cool-font' }
-  'cool-14' { size = 14, localeKey = 'cool-font' }
+  'cool-14' { size = 14 }
+  'cool-16' { size = 16 }
+  'cool-18' { size = 18 }
 ```
 
 ### Use in GUI elements
@@ -76,8 +79,8 @@ style.label 'cool_label' {
 In addition, elements that support fonts can have their font changed at runtime, for example:
 
 ```lua
--- initially our cool font at size 14
-local myLabel = somePLayer.gui.top.add{
+-- start with cool font at size 14
+local myLabel = somePlayer.gui.top.add {
   type    = 'label',
   style   = 'cool_label',
   caption = 'Hello world!'
