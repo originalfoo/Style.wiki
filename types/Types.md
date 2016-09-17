@@ -91,15 +91,15 @@ Defines a color, the following formats are allowed:
   * `'ww'` -- greyscale
   * `'w'` -- greyscale
 
-> For easier maintenance, it's a good idea to define colors separately at the top of your script so that they can be referenced by name in the remainder of your script.
-
-```lua
-local red_text = '#F00' -- equivalent to: red_text = {r=1}
-
-style.label 'red-text' {
-  color = red_text;
-}
-```
+> For easier maintenance, it's a good idea to define colors separately at the top of your script so that they can be referenced by name in the remainder of your script.  
+>  
+>```lua
+>local red_text = '#F00' -- equivalent to: red_text = {r=1}
+>
+>style.label 'red-text' {
+>  color = red_text;
+>}
+>```
 
 ## Image
 
