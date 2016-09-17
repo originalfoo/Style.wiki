@@ -96,9 +96,7 @@ Defines a color, the following formats are allowed:
 >```lua
 >local red_text = '#F00' -- equivalent to: red_text = {r=1}
 >
->style.label 'red-text' {
->  color = red_text;
->}
+>style.label 'red-text' { color = red_text }
 >```
 
 ## Image
