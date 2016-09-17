@@ -1,0 +1,88 @@
+> Create a `font` prototype using a concise specification [v0.0.8+](https://github.com/aubergine10/Style/releases/tag/v0.0.8)
+
+## Syntax
+
+```lua
+style.font
+  '<Name>' {<Settings>}
+  '<Name>' {<Settings>} -- chainable!
+  ...
+```
+
+Where:
+* **`<Name>`** (`String`) = Name of font (that will be used in style prototypes)
+* **`<Settings>`** = (`Table`) Font properties
+
+### \<Settings>
+
+The `<Settings>` table can contain the following properties (all are optional):
+
+* **`localeKey`** (`String`) - the locale key that specifies which `.ttf` font file to use
+* **`size`** ([`<Number>`](Types#number)) - font size (default: `12`)
+
+## Examples
+
+You can use existing fonts, for example the `default` font that is used for most aspects of the game.
+
+This is useful if you just want to add some new sizes:
+
+```lua
+style.font
+  'default-24' { size = 24, localeKey = 'default' }
+  'default-32' { size = 32, localeKey = 'default' }
+```
+
+### Custom font files
+
+If you want to add your own font, you'll first need to include its `.ttf` file in the `/fonts` folder of your mod, for example: `/fonts/my-cool-font.ttf`
+
+> Note: This only works properly on Factorio 0.14.3 and above, so it's a good idea to add a `base >= 0.14.3` dependency to your mods' `info.json` file.
+
+### Defining the locale key
+
+Next, you'll need to link to the font from a locale file. This might seem strange, until you realise it allows different font files to be chosen depending on player locale. For example, if a player is Chinese, they don't need a font containing Japanese characters.
+
+Assuming you want the font to be available to all languages for sake of simplicity, create a file `/locale/en/fonts.cfg` and then define the font in that file as follows:
+
+```
+[font]
+cool-font = __MyMod__/fonts/my-cool-font.ttf
+```
+
+This tells the game that a font called 'cool-font' can be found in the file `/fonts/my-cool-font.ttf` within a mod called `MyMod`.
+
+A different font file could be specified in other locales (eg. `/locale/cn/fonts.cfg` for Chinese), but if not the game will default to the font defined in the `en` locale.
+
+### Adding the font prototypes
+
+You just define fonts like the first example, only using the locale key from your `fonts.cfg` file, for example:
+
+```lua
+style.font
+  'cool-12' { size = 12, localeKey = 'cool-font' }
+  'cool-14' { size = 14, localeKey = 'cool-font' }
+```
+
+### Using it in GUI elements
+
+Most GUI elements have a `font` property, so you can set the font in their style prototype. For example:
+
+```lua
+style.label 'cool_label' {
+  font = 'cool-14'
+}
+```
+
+In addition, elements that support fonts can have their font changed at runtime, for example:
+
+```lua
+-- initially our cool font at size 14
+local myLabel = somePLayer.gui.top.add{
+  type    = 'label',
+  style   = 'cool_label',
+  caption = 'Hello world!'
+}
+
+-- let's set it to size 12:
+myLabel.style.font = 'cool-12'
+```
