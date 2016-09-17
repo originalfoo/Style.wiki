@@ -43,13 +43,13 @@ style.label( 'green-label' )( { color = '#0F0' } )
 The verbose syntax is useful if you want to programmatically generate styles, for example in a loop:
 
 ```lua
-local config = {
- [ 'red-label' ] = '#F00',
- ['green-label'] = '#0F0'
+local labels = {
+ [ 'red' ] = '#F00',
+ ['green'] = '#0F0'
 }
 
-for name, hex in pairs( config ) do
-  style.label( name )( { color = hex } )
+for name, hex in pairs( labels ) do
+  style.label( name..'-label' )( { color = hex } )
 end
 ```
 
