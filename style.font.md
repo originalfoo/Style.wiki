@@ -40,7 +40,9 @@ style.font -- bigger font sizes:
 
 > Note: This requires Factorio 0.14.3 and above (a [bug was fixed](https://forums.factorio.com/viewtopic.php?t=31916)), so it's a good idea to add a `base >= 0.14.3` dependency to your mods' `info.json` file.
 
-If you want to add your own font, you'll first need to include its `.ttf` file in the `/fonts` folder of your mod, for example: `/fonts/my-cool-font.ttf`
+If you want to add your own font, you'll first need to include its `.ttf` file in the `/fonts` folder of your mod.
+
+For example: `/fonts/my-cool-font.ttf`
 
 ### Defining the locale key
 
