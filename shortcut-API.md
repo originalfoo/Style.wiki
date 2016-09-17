@@ -11,7 +11,7 @@ shortcut <Keys> {
 
 Where:
 
-* **`<Keys>`** (`<String | Array(String)>`) = **mandatory,** the keyboard shortcut, eg. `'Alt + R'` (automatically converted to uppercase)
+* **`<Keys>`** (`<String> | <Array(String)>`) = **mandatory,** the keyboard shortcut, eg. `'Alt + R'` (automatically converted to uppercase)
   * If you specify an array of keys (strings), the first one that isn't [already in use](shortcut.defined) will be chosen; if they are all already in use, the first element of the array will be chosen. [v0.0.6+](https://github.com/aubergine10/Style/releases/tag/v0.0.6)
 * **`<EventName>`** (`<String>`) = **mandatory,** the event to trigger when the shortcut `<Keys>` are pressed
 * **`<Scope>`** (`<String>`) = optional, the scope of the event (default `global`, which equates to `consume = none`)
