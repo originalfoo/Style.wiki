@@ -20,7 +20,7 @@ The `<Settings>` table can contain the following properties (all are optional):
 * **`localeKey`** (`String`) - the locale key that specifies which `.ttf` font file to use
 * **`size`** ([`<Number>`](Types#number)) - font size (default: `12`)
 
-## Examples
+## Example
 
 You can use existing fonts, for example the `default` font that is used for most aspects of the game.
 
