@@ -28,8 +28,8 @@ You're now ready to start defining styles in your `data.lua` and `data-final-fix
 
 ```lua
 -- example: /prototypes/styles.lua
-style.label 'red-label'   { color = color '#F00' }
-style.label 'green-label' { color = color '#0F0' }
+style.label 'red-label'   { color = '#F00' }
+style.label 'green-label' { color = '#0F0' }
 ```
 
 ### Applying the styles
