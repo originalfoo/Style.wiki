@@ -31,9 +31,9 @@ style.font
   'default-32' { size = 32 }
   'default-48' { size = 48 }
 
-  'default-24' { size = 24, localeKey = 'default-bold' }
-  'default-32' { size = 32 }
-  'default-48' { size = 48 }
+  'bold-24' { size = 24, localeKey = 'default-bold' }
+  'bold-32' { size = 32 }
+  'bold-48' { size = 48 }
 ```
 
 ## Custom font files
