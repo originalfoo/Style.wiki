@@ -45,10 +45,7 @@ So, `style.label` is a function that accepts a single parameter (name of the lab
 The verbose syntax is useful if you want to programmatically generate styles, for example in a loop:
 
 ```lua
-local colors = {
- [ 'red' ] = '#F00',
- ['green'] = '#0F0'
-}
+local colors = { red = '#F00', green = '#0F0' }
 
 for name, hex in pairs( colors ) do
   style.label( name..'-label' ) { color = hex }
