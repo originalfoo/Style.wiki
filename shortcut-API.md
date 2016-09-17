@@ -85,7 +85,7 @@ If there's no asterisk, then something else defined the shortcut (like the `"SNA
 
 The string in parentheses is the Factorio `consuming` setting of the `custom-input` prototype. See [Scope](#scope) to determine which scopes the values relate to.
 
-## Example
+## Examples
 
 Define a shortcut (in `data.lua` or a script it requires):
 
