@@ -15,9 +15,9 @@ Where:
 
 ### \<Settings>
 
-The `<Settings>` table can contain the following properties (all are optional):
+The `<Settings>` table can contain the following properties (`size` is optional):
 
-* **`localeKey`** (`String`) - the locale key that specifies which `.ttf` font file to use
+* **`localeKey`** (`String`) - **mandatory:** the locale key that specifies which `.ttf` font file to use
 * **`size`** ([`<Number>`](Types#number)) - font size (default: `12`)
 
 ## Example
