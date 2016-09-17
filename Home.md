@@ -40,6 +40,8 @@ style.label(  'red-label'  )( { color = '#F00' } )
 style.label( 'green-label' )( { color = '#0F0' } )
 ```
 
+So, `style.label` is a function that accepts a single parameter (name of the label). It returns another function which accepts a single parameter (settings table). In Lua, if you have a function that takes a single parameter, and that parameter is either a string _literal_ or a table _literal_, you don't need the `()` parentheses.
+
 The verbose syntax is useful if you want to programmatically generate styles, for example in a loop:
 
 ```lua
@@ -49,7 +51,7 @@ local labels = {
 }
 
 for name, hex in pairs( labels ) do
-  style.label( name..'-label' )( { color = hex } )
+  style.label( name..'-label' ) { color = hex }
 end
 ```
 
