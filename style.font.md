@@ -4,6 +4,7 @@
 
 ```lua
 style.font
+
   '<Name>' {<Settings>}
   '<Name>' {<Settings>} -- chainable!
   ...
@@ -63,6 +64,7 @@ You just define fonts like the first example, only using the locale key from you
 
 ```lua
 style.font
+
   'cool-12' { size = 12, localeKey = 'cool-font' }
   'cool-14' { size = 14 }
   'cool-16' { size = 16 }
