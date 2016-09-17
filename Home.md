@@ -27,7 +27,7 @@ This works because all data scripts run in a shared Lua environment (they aren't
 You're now ready to start defining styles in your `data.lua` and `data-final-fixes.lua`, for example:
 
 ```lua
--- example: /prototypes/styles.lua
+-- /prototypes/styles.lua
 style.label 'red-label'   { color = '#F00' }
 style.label 'green-label' { color = '#0F0' }
 ```
