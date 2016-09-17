@@ -18,7 +18,7 @@ Where:
 The `<Settings>` table can contain the following properties:
 
 * **`localeKey`** (`String`) - the locale key that specifies which `.ttf` font file to use (default: the most recently used `localeKey`)
-* **`size`** ([`<Number>`](Types#number)) - font size (default: `12`)
+* **`size`** ([`<Number>`](Types#number)) - font size (default: `14`)
 
 ## Example
 
