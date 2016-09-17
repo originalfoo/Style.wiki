@@ -6,6 +6,7 @@
 * **[`style.button`](style.button)** - define button / sprite-button stylesheet [v0.0.1+](https://github.com/aubergine10/Style/releases/tag/v0.0.1)
 * **[`style.checkbox`](style.checkbox)** - define checkbox stylesheet [v0.0.3+](https://github.com/aubergine10/Style/releases/tag/v0.0.3)
 * **[`style.flow`](style.flow)** - define flow stylesheet [v0.0.1+](https://github.com/aubergine10/Style/releases/tag/v0.0.1)
+* **[`style.font`](style.font)** - define font prototypes [v0.0.8+](https://github.com/aubergine10/Style/releases/tag/v0.0.8)
 * **[`style.frame`](style.frame)** - define frame stylesheet [v0.0.1+](https://github.com/aubergine10/Style/releases/tag/v0.0.1)
 * **[`style.label`](style.label)** - define label stylesheet [v0.0.1+](https://github.com/aubergine10/Style/releases/tag/v0.0.1)
 * **[`style.radiobutton`](style.radiobutton)** - define radiobutton stylesheet [v0.0.7+](https://github.com/aubergine10/Style/releases/tag/v0.0.7)
