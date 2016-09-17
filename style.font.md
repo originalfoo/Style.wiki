@@ -32,11 +32,11 @@ style.font
   'default-32' { size = 32, localeKey = 'default' }
 ```
 
-### Custom font files
-
-If you want to add your own font, you'll first need to include its `.ttf` file in the `/fonts` folder of your mod, for example: `/fonts/my-cool-font.ttf`
+## Custom font files
 
 > Note: This only works properly on Factorio 0.14.3 and above, so it's a good idea to add a `base >= 0.14.3` dependency to your mods' `info.json` file.
+
+If you want to add your own font, you'll first need to include its `.ttf` file in the `/fonts` folder of your mod, for example: `/fonts/my-cool-font.ttf`
 
 ### Defining the locale key
 
