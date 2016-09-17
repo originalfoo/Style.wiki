@@ -85,7 +85,7 @@ In addition, elements that support fonts can have their font changed at runtime,
 -- start with cool font at size 14
 local myLabel = somePlayer.gui.top.add {
   type    = 'label',
-  style   = 'cool_label',
+  style   = 'cool_label', --> font = 'cool-14'
   caption = 'Hello world!'
 }
 
