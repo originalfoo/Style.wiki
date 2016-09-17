@@ -21,9 +21,9 @@ The <Settings> table can contain the following properties (all are optional):
 * **`corner`** ([`<Size>`](Types#size)) - the width and height of the [corner sections](https://forums.factorio.com/viewtopic.php?p=151025#p151025) (default: `{1,1}`)
 * **`opacity`** ([`<Number>`](Types#number)) - image opacity (default: `1.0` = fully opaque)
 * **`pos`** ([`<Position>`](Types#position)) - the x,y of top-left corner of the image in the file (default: `{0,0}`)
-* **`priority`** ([`'<Priority>'`](Types#priority)) - the rendering priority of the image (default: `extra-high-no-scale`)
+* **`priority`** ([`'<Priority>'`](Types#priority)) - the rendering priority of the image (default: `extra-high-no-scale`) [v0.0.8+](https://github.com/aubergine10/Style/releases/tag/v0.0.8) 
 * **`scale`** ([`<Number>`](Types#number)) - image scaling (default: `1.0` = normal size)
-* **`tint`** ([`<Color>`](Types#color)) - apply a color tint to the image (default = `nil`)
+* **`tint`** ([`<Color>`](Types#color)) - apply a color tint to the image (default = `nil`) [v0.0.8+](https://github.com/aubergine10/Style/releases/tag/v0.0.8) 
 
 > Note: The `opacity`, `scale` and `tint` properties don't appear to have any effect at present.
 
