@@ -25,7 +25,7 @@ The `<Settings>` table can contain the following properties:
 You can use existing fonts, for example the `default` or `default-bold` fonts that are used for most aspects of the game. This is useful if you just want to add some new sizes:
 
 ```lua
-style.font
+style.font -- bigger font sizes:
 
   'default-24' { size = 24, localeKey = 'default' }
   'default-32' { size = 32 }
