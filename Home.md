@@ -32,6 +32,27 @@ style.label 'red-label'   { color = '#F00' }
 style.label 'green-label' { color = '#0F0' }
 ```
 
+If you're new to Lua and wondering how that syntax works, it's semantic sugar for this:
+
+```lua
+-- verbose syntax version of above
+style.label(  'red-label'  )( { color = '#F00' } )
+style.label( 'green-label' )( { color = '#0F0' } )
+```
+
+The verbose syntax is useful if you want to programmatically generate styles, for example in a loop:
+
+```lua
+local config = {
+ [ 'red-label' ] = '#F00',
+ ['green-label'] = '#0F0'
+}
+
+for name, hex in pairs( config ) do
+  style.label( name )( { color = hex } )
+end
+```
+
 ### Applying the styles
 
 When displaying GUI elements in-game, set styles as follows:
