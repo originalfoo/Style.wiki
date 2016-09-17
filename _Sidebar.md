@@ -4,6 +4,7 @@
   * [`.button`](style.button)
   * [`.checkbox`](style.checkbox)
   * [`.flow`](style.flow)
+  * _[`.font`](style.font)_
   * [`.frame`](style.frame)
   * [`.label`](style.label)
   * _[`.expand`](style.expand)_
@@ -12,6 +13,7 @@
   * [`.table`](style.table)
   * [`.textfield`](style.textfield)
 * **[`image`](image-API)**
+  * [`.animation`](image.animation)
   * [`.composite`](image.composite)
   * [`.monolith`](image.monolith)
   * [`.none`](image.none)
