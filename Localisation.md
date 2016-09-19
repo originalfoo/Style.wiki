@@ -34,7 +34,7 @@ Locale files tell the game what text to show for various locale keys, with each 
 
 **Filename and type:** 
 
-Locale files must be named `<Filename>.cfg`, where `<Filename>` can be anything you want. The `.cfg` must be in lowercase, and the file must be ***** format. You can have as multiple `.cfg` files per language folder, the game will treat them as one big file.
+Locale files must be named `<Filename>.cfg`, where `<Filename>` can be anything you want. The `.cfg` must be in lowercase, and the file must be UTF-8 without BOM format (Tip: just copy an existing file and edit that). You can have as multiple `.cfg` files per language folder, the game will treat them as one big file.
 
 **Folder:**
 
