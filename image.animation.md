@@ -18,7 +18,7 @@ Where:
 
 The <Settings> table can contain the following properties (all are optional):
 
-* **`blend`** ([`'<BlendMode>'`](#blendmode)) - image blend mode (default: `'normal'`)
+* **`blend`** ([`'<BlendMode>'`](Types#blendmode)) - image blend mode (default: `'normal'`)
 * **`columns`** ([`<Number>`](Types#number)) - number of columns in the sprite sheet (default: `nil`)
 * **`directions`** ([`<Number>`](Types#number)) - number of directions the  entity can face (default: `1`)
 * **`flags`** ([`{<Flags>}`](#flags)) - additional image flags (default: `nil`)
