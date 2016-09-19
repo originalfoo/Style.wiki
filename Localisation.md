@@ -101,6 +101,8 @@ somePlayer.gui.top.add {
 }
 ```
 
+Note: Parameters are always typecast to `<String>` type, so the numeric `somePlayer.index` above would be turned in to a string automatically.
+
 We can choose what parameters to show in our locale file. For example, if we just want to show the player name:
 
 ```
@@ -161,14 +163,16 @@ my-caption = __3__ __2__ is called "__1__".
 
 ## Concatenate locale strings
 
+This is useful when locale text is already defined and you don't want to add new keys to your locale files.
+
 If a locale object has an empty key, it's parameters (localised where necessary) will be concatenated, for example: `{'', {'item-name.iron-axe'}, ' test'}`
 
 ```lua
 somePlayer.gui.top.add {
   caption = {
     '',                     -- empty locale key
-    {'item-name.iron-axe'}, -- nested locale object
-    ' test'                 -- static text
+    {'item-name.iron-axe'}, -- reference existing locale key
+    ' test'                 -- static value to append
   },
   style = 'label_style',
   type = 'label'
