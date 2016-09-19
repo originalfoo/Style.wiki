@@ -2,7 +2,7 @@
 
 ## Locale objects
 
-Any GUI element that can display text, with the one exception of the `textfield` element, can be localised if you provide the caption in the correct format.
+Any [LuaGuiElement](http://lua-api.factorio.com/latest/LuaGuiElement.html) that has a `.caption` can be localised if you provide the caption in the correct format.
 
 If you just provide a plain text string, it will be shown as-is, and can't be localised:
 
