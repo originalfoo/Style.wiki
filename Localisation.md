@@ -29,7 +29,7 @@ somePlayer.gui.top.add {
 Locale files tell the game what text to show for various locale keys, with each line in the file defining one association:
 
 ```
-<LocaleKey> = <TranslatedText>
+<LocaleKey> = <LocaleString>
 ```
 
 **Filename and type:** 
