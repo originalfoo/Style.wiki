@@ -1,0 +1,130 @@
+> How to make your GUI text (and other game text) translatable...
+
+## Locale objects
+
+Any GUI element that can display text, with the one exception of the `textfield` element, can be localised if you provide the caption in the correct format.
+
+If you just provide a plain text string, it will be shown as-is, and can't be localised:
+
+```lua
+somePlayer.gui.top.add {
+  caption = 'Static label caption!', -- static text
+  style = 'label_style',
+  type = 'label'
+}
+```
+
+To make it localisable, you need to specify a **locale key** in a table, like so:
+
+```lua
+somePlayer.gui.top.add {
+  caption = {'label.my-caption'}, -- locale key: label.my-caption
+  style = 'label_style',
+  type = 'label'
+}
+```
+
+## Locale files
+
+Locale files tell the game what text to show for various locale keys, with each line in the file defining one association:
+
+```
+<LocaleKey> = <TranslatedText>
+```
+
+**Filename and type:** 
+
+Locale files must be named `<Filename>.cfg`, where `<Filename>` can be anything you want. The `.cfg` must be in lowercase, and the file must be ***** format. You can have as multiple `.cfg` files per language folder, the game will treat them as one big file.
+
+**Folder:**
+
+Locale files must be placed in a folder `/locale/<Language>/` within your mod folder, where `<Language>` is a two character [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes#Partial_ISO_639_table) language code.
+
+For example, `en` is the code for English, which is also the default game language.
+
+If the game can't find a particular locale key in the players' chosen language, it will default to using the `en` language for that key.
+
+**Example:**
+
+As we're dealing with GUI elements, we'll call our file `gui.cfg` and we'll put it in the `en` (English) locale folder: `/locale/en/gui.cfg`
+
+The contents of the file will look like this:
+
+```
+label.my-caption = Translated label caption!
+```
+
+## Key groups
+
+Locale keys starting with the same text, followed by a `.` period, can be grouped together under a heading. This makes files easier to maintain.
+
+For example, if we had several labels, all starting with `label.`, we could group them under a `[label]` heading like this:
+
+```
+[label]
+my-caption = Text for label.my-caption
+another-caption = Text for label.another-caption
+```
+
+Note how we've removed `label.` from the locale keys - the game will automatically add it back in based on the `[label]` heading.
+
+You'll notice that groups are used extensively in locale files that come with the vanilla game. For example, you'll see things like this in the `base` mod locale files:
+
+```
+[item-name]
+someItem = some text
+
+[item-description]
+someItem = some text
+```
+
+Whenever an `item` prototype is defined, it gets two locale keys (possibly more?) associated with it:
+
+* `item-name.someItem` - the short description
+* `item-description.someItem` - the long description
+
+## Parameters
+
+So far, we've looked at basic text translation. But what happens if you want a changeable nvalue to appear within that text? That's where parameters come in.
+
+For example, let's add the player name and index as parameters to our label caption:
+
+```lua
+somePlayer.gui.top.add {
+  caption = {
+    'label.my-caption', -- the locale key
+    somePlayer.name,    -- __1__ = player name
+    somePlayer.index    -- __2__ = player index
+  },
+  style = 'label_style',
+  type = 'label'
+}
+```
+
+We can choose what parameters to show in our locale file. For example, if we just want to show the player name:
+
+```
+[label]
+my-caption = Player name is __1__.
+```
+
+If the player name was `factorian`, the label would show: `Player name is factorian.`
+
+Maybe we want to show the index and name, so we could change that to:
+
+```
+[label]
+my-caption = Player __2__ is called "__1__".
+```
+
+If the `factorian` player has index `3`, the label would show: `Player 3 is called "factorian".`
+
+## Special parameters
+
+There's a few [special parameters](https://forums.factorio.com/viewtopic.php?f=25&t=32775) that you can use in your locale strings:
+
+* **`__CONTROL__<EventName>__` - the [shortcut keys](shortcut-API) used to trigger an event
+* **`__ENTITY__<name>__`** - short name for entity `<name>`, for example: `__ENTITY__iron-ore__`
+* **`__ITEM__<name>__`** - short name for item `<name>`, for example: `__ITEM__defender-capsule__`
+* **`__hold__`** and **`__press__`** - keyboard and mouse interactions
+* **`__<LocaleKey>__` - any existing locale key (needs further testing)
