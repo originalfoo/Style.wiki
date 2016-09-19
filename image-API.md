@@ -10,3 +10,9 @@
   * **[`image.composite`](image.composite)** - composition image [v0.0.1+](https://github.com/aubergine10/Style/releases/tag/v0.0.1)
   * **[`image.monolith`](image.monolith)** - monolith image [v0.0.1+](https://github.com/aubergine10/Style/releases/tag/v0.0.1)
   * **[`image.raw`](image.raw)** - a form of monolith image used mostly in element prototypes [v0.0.3+](https://github.com/aubergine10/Style/releases/tag/v0.0.3)
+
+## TO-DO
+
+* `sprite` images
+* `icon` images
+* `layers` (layered `animation`) and `icons` (layered `icon`)
