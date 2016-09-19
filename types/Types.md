@@ -49,6 +49,17 @@ style.flow 'auto-width-and-height' {
 }
 ```
 
+## BlendMode
+
+Specific to [`image.animation`](image.animation), defines the mode in which animation frames are rendered to the screen:
+
+* `nil` - use default, presumed to be `'normal'`
+* `'additive'`
+* `'additive-soft'`
+* `'normal'`
+
+Note yet sure what effect these have, or even if that's a full list of possible modes.
+
 ## Boolean
 
 A simple boolean `true` or `false` value.
@@ -126,6 +137,19 @@ style.frame 'padded-title' {
   title = { padding = {2,4} } -- equivalent to: padding = {2,4,2,4}
 }
 ```
+
+## Priority
+
+Priority to use for an [`image`](image-API):
+
+* `'extra-high-no-scale'` - should be used for all GUI element images
+* `'extra-high'`
+* `'high'`
+* `'medium'`
+* `'low'`
+* `'very-low'`
+
+It's not clear what the values mean, despite being discussed multiple times in the forums.
 
 ## Prototype
 
