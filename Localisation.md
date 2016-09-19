@@ -121,17 +121,35 @@ my-caption = Player __2__ is called "__1__".
 
 If the `factorian` player has index `3`, the label would show: `Player 3 is called "factorian".`
 
+Note: To mark something as a parameter, you only need to prefix it with `__`, the suffix is optional so long as the following character isn't an identifier character (alphanumeric, `.`, `_` and `-`). The example above would work just as well as:
+
+```
+[label]
+my-caption = Player __2 is called "__1".
+```
+
+Without the quotes, however, it would need to be:
+
+```
+[label]
+my-caption = Player __2 is called __1__.
+```
+
+...because `.` is a valid identifier character.
+
 ## Special parameters
 
 There's a few [special parameters](https://forums.factorio.com/viewtopic.php?f=25&t=32775) that you can use in your locale strings:
 
 * **`__CONTROL__<EventName>__`** - the [shortcut keys](shortcut-API) used to trigger an event
   * `__CONTROL__` is shorthand for `control.`
+* **`__hold__`** and **`__press__`** - keyboard and mouse interactions
+  * Commonly used with `__CONTROL__` for example:
+  * `__press __CONTROL__close-gui__`
 * **`__ENTITY__<name>__`** - short name for entity `<name>`, for example: `__ENTITY__iron-ore__`
   * `__ENTITY__` is shorthand for `entity-name.`
 * **`__ITEM__<name>__`** - short name for item `<name>`, for example: `__ITEM__defender-capsule__`
   * `__ITEM__` is shorthand for `item-name.`
-* **`__hold__`** and **`__press__`** - keyboard and mouse interactions
 * **`__<LocaleKey>__`** - any existing locale key (needs further testing)
 
 ## Nested locale objects
