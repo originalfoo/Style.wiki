@@ -25,4 +25,5 @@
   * [`.random`](sound.random)
 * **[`shortcut`](shortcut-API)**
   * _[`.defined`](shortcut.defined)_
+* [Localisation](Localisation)
 * [Types](Types)
