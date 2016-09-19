@@ -3,6 +3,7 @@
 * [`image`](image API)
 * [`sound`](sound API)
 * [`shortcut`](shortcut API)
+* [Localisation](Localisation)
 * **[Types](Types)**
   * [`<Alignment>`](Types#alignment)
   * [`<AutoSize>`](Types#autosize)
