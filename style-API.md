@@ -18,7 +18,8 @@ There is also a utility method that provides shortform notations for symmetrical
 
 * **[`style.expand`](style.expand)** - expand shortform notations of arrays [v0.0.7+](https://github.com/aubergine10/Style/releases/tag/v0.0.7)
 
-## Future plans
+## TO-DO
 
+* `style.sprite` - which might actually be same as `image.sprite`?
 * `style.progress` - v0.0.7 for `progressbar` styles
 * any others?
