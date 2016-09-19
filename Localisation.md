@@ -163,9 +163,9 @@ my-caption = __3__ __2__ is called "__1__".
 
 ## Concatenate locale strings
 
-This is useful when locale text is already defined and you don't want to add new keys to your locale files.
+This is useful when locale text is already defined elsewhere and you don't want to add new keys to your locale files.
 
-If a locale object has an empty key, it's parameters (localised where necessary) will be concatenated, for example: `{'', {'item-name.iron-axe'}, ' test'}`
+If a locale object has an [empty key](https://forums.factorio.com/viewtopic.php?p=51558#p51558), it's parameters (localised where necessary) will be concatenated, for example: `{'', {'item-name.iron-axe'}, ' test'}`
 
 ```lua
 somePlayer.gui.top.add {
