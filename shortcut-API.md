@@ -44,30 +44,7 @@ The `scope` setting defines what (your mod, other mods, the game?) can receive t
 
 > If you prefer to think in terms of `consuming` (like the Factorio API), you can use the `consume` property instead of `scope` - applicable options are shown above.
 
-## Handling Events
-
-Shortcut-triggered events are referenced by name, not integer. To add an event handler in your `control.lua`, use:
-
-```lua
-script.on_event( '<EventName>', '<HandlerFunction>' )
-```
-
-The `<HandlerFunction>` should be like any other event handler, it accepts a single `event` parameter which is a table containing at least one property `tick` (the `game.tick` of when the shortcut keys were pressed) and `player_index` (the id of the player, which you can use to get full player object via `game.players[event.player_index]`).
-
-> Other `event` table properties have not yet been investigated. If you're bored, do some digging and let me know what you find!
-
-## Customising shortcuts
-
-Players can customise keyboard shortcuts via `Options Menu > Keyboard > Mods tab`.
-
-The `<EventName>` is used as the locale key; to provide translations for it you'll need to add a locale string, for example in `locale/en/shortcuts.cfg`:
-
-```
-[control]
-<EventName> = <LocalisedString>
-```
-
-## Logging
+## Event logging
 
 To help track down issues with keyboard shortcuts, the `shortcut` API automatically logs all shortcuts, regardless of whether they were defined by the API or not. [v0.0.6+](https://github.com/aubergine10/Style/releases/tag/v0.0.6)
 
@@ -130,7 +107,14 @@ If your mod defined both those events, your log file would show:
 
 ### Locale strings
 
-Define locale strings (for example, in `locale/en/shortcuts.cfg`):
+Players can customise keyboard shortcuts via `Options Menu > Keyboard > Mods tab`. The text shown on that tab is defined in a locale file, for example in `locale/en/shortcuts.cfg`, in the `[control]` section with a key of `<EventName>`:
+
+```
+[control]
+<EventName> = <LocalisedString>
+```
+
+So you might have something like this:
 
 ```
 [control]
@@ -140,14 +124,34 @@ another-event = Another shortcut test
 
 ### Event handlers
 
-Listen to the events (in `control.lua` or a script it requires):
+Shortcut-triggered events are referenced by name, not integer. To add an event handler in your `control.lua`, use:
+
+```lua
+script.on_event( '<EventName>', <HandlerFunction> )
+```
+
+The `<HandlerFunction>` should be like any other event handler, it accepts a single `event` parameter which is a table containing at least two properties:
+
+* **`tick`** (`<Number>`) - the `game.tick` at the time the event was triggered
+* **`player_index`** (`<Number>`) - the id of the player who triggered the event
+  * you can get full player object using `game.players[event.player_index]`
+
+> Other `event` table properties have not yet been investigated. If you're bored, do some digging and let me know what you find!
+
+An example event handler is shown below:
 
 ```lua
 script.on_event( 'my-event-name', function( event )
-  game.players[event.player_index].print( 'Test event was triggered' )
+  -- get full player object
+  local player = game.players[event.player_index]
+  -- print a message to their console
+  player.print( 'Test event was triggered at '..tostring(event.tick) )
 end )
 
 script.on_event( 'another-event', function( event )
-  game.players[event.player_index].print( 'The other test event was triggered' )
+  -- get full player object
+  local player = game.players[event.player_index]
+  -- print a message to their console
+  player.print( 'The other event was triggered at '..tostring(event.tick) )
 end )
 ```
