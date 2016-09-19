@@ -123,8 +123,56 @@ If the `factorian` player has index `3`, the label would show: `Player 3 is call
 
 There's a few [special parameters](https://forums.factorio.com/viewtopic.php?f=25&t=32775) that you can use in your locale strings:
 
-* **`__CONTROL__<EventName>__` - the [shortcut keys](shortcut-API) used to trigger an event
+* **`__CONTROL__<EventName>__`** - the [shortcut keys](shortcut-API) used to trigger an event
+  * `__CONTROL__` is shorthand for `control.`
 * **`__ENTITY__<name>__`** - short name for entity `<name>`, for example: `__ENTITY__iron-ore__`
+  * `__ENTITY__` is shorthand for `entity-name.`
 * **`__ITEM__<name>__`** - short name for item `<name>`, for example: `__ITEM__defender-capsule__`
+  * `__ITEM__` is shorthand for `item-name.`
 * **`__hold__`** and **`__press__`** - keyboard and mouse interactions
-* **`__<LocaleKey>__` - any existing locale key (needs further testing)
+* **`__<LocaleKey>__`** - any existing locale key (needs further testing)
+
+## Nested locale objects
+
+It's possible to nest locale objects within other locale objects, for example:
+
+```lua
+somePlayer.gui.top.add {
+  caption = {
+    'label.my-caption', -- the locale key
+    somePlayer.name,    -- __1__ = player name
+    somePlayer.index,   -- __2__ = player index
+    {'type.player'}     -- __3__ = type of thing
+  },
+  style = 'label_style',
+  type = 'label'
+}
+```
+
+And in our locale file:
+
+```
+[type]
+player = Player
+
+[label]
+my-caption = __3__ __2__ is called "__1__".
+```
+
+## Concatenate locale strings
+
+If a locale object has an empty key, it's parameters (localised where necessary) will be concatenated, for example: `{'', {'item-name.iron-axe'}, ' test'}`
+
+```lua
+somePlayer.gui.top.add {
+  caption = {
+    '',                     -- empty locale key
+    {'item-name.iron-axe'}, -- nested locale object
+    ' test'                 -- static text
+  },
+  style = 'label_style',
+  type = 'label'
+}
+```
+
+The label will show something like: `Iron axe test`
