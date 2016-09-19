@@ -90,6 +90,8 @@ The string in parentheses is the Factorio `consuming` setting of the `custom-inp
 
 ## Examples
 
+## Defining shortcuts
+
 Define a shortcut (in `data.lua` or a script it requires):
 
 ```lua
@@ -126,6 +128,8 @@ If your mod defined both those events, your log file would show:
 1.695 Script shortcut.lua:27: Shortcut "ALT + P" triggers "another-event" (all)*
 ```
 
+### Locale strings
+
 Define locale strings (for example, in `locale/en/shortcuts.cfg`):
 
 ```
@@ -133,6 +137,8 @@ Define locale strings (for example, in `locale/en/shortcuts.cfg`):
 my-event-name = Test shortcut
 another-event = Another shortcut test
 ```
+
+## Event handlers
 
 Listen to the events (in `control.lua` or a script it requires):
 
