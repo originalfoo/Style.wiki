@@ -77,11 +77,11 @@ Define custom images for button states, and left-click sound effect:
 
 ```lua
 image.path = '__MyModName__/graphics/'
-sound.path = '__core__/sounds/'
+sound.path = '__core__/sound/'
 
 style.button 'custom_button' {
   default = {
-    color = '#FF9F1BCC'; -- transluscent orange; shortform requires v0.0.6+
+    color = '#FF9F1BCC'; -- translucent orange; shortform requires v0.0.6+
     background = image.none; -- no image
   };
   hover = {
@@ -100,6 +100,6 @@ style.button 'custom_button' {
     color = '#888C'; -- translucent dark grey
     background = image.none;
   };
-  sound = sound.effect '__core__/sound/gui-click.ogg';
+  sound = sound.effect 'gui-click.ogg';
 }
 ```
