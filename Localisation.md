@@ -167,10 +167,12 @@ There's a few [special parameters](https://forums.factorio.com/viewtopic.php?f=2
   * ⚠️ _These don't seem to work in mods_
   * Commonly used with `__CONTROL__` for example:
   * `__press __CONTROL__close-gui__`
-* **`__ENTITY__<name>__`** - short name for entity `<name>`, for example: `__ENTITY__iron-ore__`
-  * `__ENTITY__` is shorthand for `entity-name.`
+* **`__ENTITY__<Name>__`** - short name for entity `<name>`, for example: `__ENTITY__iron-ore__`
+  * References `entity-name.<Name>`
 * **`__ITEM__<name>__`** - short name for item `<name>`, for example: `__ITEM__defender-capsule__`
-  * `__ITEM__` is shorthand for `item-name.`
+  * References `item-name.<Name>`
+
+> There doesn't seem to be a reference for technology or fluid names ([forum topic](https://forums.factorio.com/viewtopic.php?f=25&t=32775)).
 
 ## Nested locale objects
 
