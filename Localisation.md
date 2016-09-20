@@ -32,7 +32,7 @@ You can also use locale objects in prototype definitions, there's two ways to do
 {
   type = '<Type>',
   name = '<Name>',
-  localised_name = { '<localeKey>' },
+  localised_name = { '<localeKey>' }, -- optional
   -- ....
 },
 ```
