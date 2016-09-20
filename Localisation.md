@@ -93,15 +93,16 @@ To translate the `test` item from the earlier example, we'd make an `item.cfg` f
 
 ```
 item-name.test = Name of test item
-item-description.test = Description of test item
+item-description.test = Description of \ntest item
 
 custom.test = Custom name for test item
 ```
 
+You can add line feeds in to descriptions by using `\n` (FYI: this also works in the `description` property of your mods' `info.json`).
 
 ## Key groups
 
-Locale keys starting with the same text, followed by a `.` period, can be grouped together under a heading. This makes files easier to maintain.
+Locale keys starting with the same text, followed by a `.` period, can be grouped together under a heading. This makes files easier to read and maintain.
 
 For example, if we had several labels, all starting with `label.`, we could group them under a `[label]` heading like this:
 
@@ -113,7 +114,7 @@ another-caption = Text for label.another-caption
 
 Note how we've removed `label.` from the locale keys - the game will automatically add it back in based on the `[label]` heading.
 
-It's even more common to use groups for locale keys associated with prototypes:
+The same applies to prototype locale keys:
 
 ```
 [item-name]
@@ -125,8 +126,6 @@ test = Description of test item
 [custom]
 test = Custom name for test item
 ```
-
-Groups make your locale files much easier to read and maintain.
 
 ## Parameters
 
