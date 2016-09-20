@@ -1,6 +1,6 @@
 > How to make your GUI text (and other game text) translatable...
 
-## Locale objects
+## Locale objects in GUI
 
 Any [LuaGuiElement](http://lua-api.factorio.com/latest/LuaGuiElement.html) that has a `.caption` can be localised if you provide the caption in the correct format.
 
@@ -23,6 +23,31 @@ somePlayer.gui.top.add {
   type = 'label'
 }
 ```
+
+## Locale objects in prototypes
+
+You can also use locale objects in prototype definitions, there's two ways to do it:
+
+```lua
+{
+  type = '<Type>',
+  name = '<Name>',
+  localised_name = { '<localeKey>' },
+  -- ....
+},
+```
+
+By default, all prototypes generate two locale keys based on their `<Type>` and `<Name>`:
+
+* `<Type>-name.<Name>` - short name
+* `<Type>-description.<Name>` - longer description
+
+For example, if you define an `item` called `test`, it's locale keys will be:
+
+* `item-name.test`
+* `item-description.test`
+
+For more advanced use, you can set the `localised_name` property to override the locale key for the description. This is extremely useful as you can also include parameters (see later).
 
 ## Locale files
 
@@ -72,16 +97,11 @@ You'll notice that groups are used extensively in locale files that come with th
 
 ```
 [item-name]
-someItem = some text
+test = some text
 
 [item-description]
-someItem = some text
+test = some text
 ```
-
-Whenever an `item` prototype is defined, it gets two locale keys (possibly more?) associated with it:
-
-* `item-name.someItem` - the short description
-* `item-description.someItem` - the long description
 
 ## Parameters
 
@@ -144,13 +164,13 @@ There's a few [special parameters](https://forums.factorio.com/viewtopic.php?f=2
 * **`__CONTROL__<EventName>__`** - the [shortcut keys](shortcut-API) used to trigger an event
   * `__CONTROL__` is shorthand for `control.`
 * **`__hold__`** and **`__press__`** - keyboard and mouse interactions
+  * ⚠️ _These don't seem to work in mods_
   * Commonly used with `__CONTROL__` for example:
   * `__press __CONTROL__close-gui__`
 * **`__ENTITY__<name>__`** - short name for entity `<name>`, for example: `__ENTITY__iron-ore__`
   * `__ENTITY__` is shorthand for `entity-name.`
 * **`__ITEM__<name>__`** - short name for item `<name>`, for example: `__ITEM__defender-capsule__`
   * `__ITEM__` is shorthand for `item-name.`
-* **`__<LocaleKey>__`** - any existing locale key (needs further testing)
 
 ## Nested locale objects
 
