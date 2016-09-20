@@ -4,7 +4,7 @@
 
 Any [LuaGuiElement](http://lua-api.factorio.com/latest/LuaGuiElement.html) that has a `.caption` can be localised if you provide the caption in the correct format.
 
-If you just provide a plain text string, it will be shown as-is, and can't be localised:
+String literals will be treated as static text:
 
 ```lua
 somePlayer.gui.top.add {
@@ -14,11 +14,11 @@ somePlayer.gui.top.add {
 }
 ```
 
-To make it localisable, you need to specify a **locale key** in a table, like so:
+To make it localisable, specify a **locale key**, in a table, like so:
 
 ```lua
 somePlayer.gui.top.add {
-  caption = {'label.my-caption'}, -- locale key: label.my-caption
+  caption = { 'label.my-caption' }, -- locale key: label.my-caption
   style = 'label_style',
   type = 'label'
 }
@@ -32,7 +32,6 @@ You can also use locale objects in prototype definitions, there's two ways to do
 {
   type = '<Type>',
   name = '<Name>',
-  localised_name = { '<localeKey>' }, -- optional
   -- ....
 },
 ```
@@ -47,7 +46,18 @@ For example, if you define an `item` called `test`, it's locale keys will be:
 * `item-name.test`
 * `item-description.test`
 
-For more advanced use, you can set the `localised_name` property to override the locale key for the description. This is extremely useful as you can also include parameters (see later).
+For more advanced use, you can set the `localised_name` property to override the locale key for the name. For example:
+
+```lua
+{
+  type = '<Type>',
+  name = '<Name>',
+  localised_name = { 'custom.thing' }, -- custom locale object
+  -- ....
+},
+```
+
+This is extremely useful as you can also include parameters and use nesting ([forum topic](https://forums.factorio.com/viewtopic.php?p=208239#p208239)).
 
 ## Locale files
 
@@ -59,7 +69,9 @@ Locale files tell the game what text to show for various locale keys, with each 
 
 **Filename and type:** 
 
-Locale files must be named `<Filename>.cfg`, where `<Filename>` can be anything you want. The `.cfg` must be in lowercase, and the file must be UTF-8 without BOM format (Tip: just copy an existing file and edit that). You can have as multiple `.cfg` files per language folder, the game will treat them as one big file.
+Locale files must be named `<Filename>.cfg`, where `<Filename>` can be anything you want. The `.cfg` must be in lowercase, and the file must be UTF-8 without BOM format (Tip: just copy an existing file and edit that).
+
+You can have multiple `.cfg` files per language folder, the game will treat them as one big file. It's beneficial to split different types of thing in to separate locale files, for example `gui.cfg` for GUI elements, `items.cfg` for items, `entities.cfg` for entities, and so on.
 
 **Folder:**
 
@@ -71,13 +83,21 @@ If the game can't find a particular locale key in the players' chosen language, 
 
 **Example:**
 
-As we're dealing with GUI elements, we'll call our file `gui.cfg` and we'll put it in the `en` (English) locale folder: `/locale/en/gui.cfg`
-
-The contents of the file will look like this:
+To translate the `label` GUI element from the earlier example, we'd make a `gui.cfg` file in the `en` (English) locale folder, so `/locale/en/gui.cfg`, which would look something like:
 
 ```
 label.my-caption = Translated label caption!
 ```
+
+To translate the `test` item from the earlier example, we'd make an `item.cfg` file in the same folder, so `/locale/en/item.cfg`, which would look something like:
+
+```
+item-name.test = Name of test item
+item-description.test = Description of test item
+
+custom.test = Custom name for test item
+```
+
 
 ## Key groups
 
@@ -93,15 +113,20 @@ another-caption = Text for label.another-caption
 
 Note how we've removed `label.` from the locale keys - the game will automatically add it back in based on the `[label]` heading.
 
-You'll notice that groups are used extensively in locale files that come with the vanilla game. For example, you'll see things like this in the `base` mod locale files:
+It's even more common to use groups for locale keys associated with prototypes:
 
 ```
 [item-name]
-test = some text
+test = Name of test item
 
 [item-description]
-test = some text
+test = Description of test item
+
+[custom]
+test = Custom name for test item
 ```
+
+Groups make your locale files much easier to read and maintain.
 
 ## Parameters
 
