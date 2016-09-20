@@ -75,7 +75,7 @@ style.font --> /fonts/my-cool-font.ttf
   'cool-18' { size = 18 }
 ```
 
-#### Using custom fonts
+### Using fonts
 
 Most GUI elements have a `font` property, so you can set the font in their style prototype. For example:
 
