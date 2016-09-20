@@ -26,13 +26,13 @@ Where:
 
 ## Examples
 
-In many cases you'll want to override the `style.path` (which is usually pointing at a graphics folder, not your sound folder):
+To automatically prefix sound files with a folder path, set [`sound.path`](sound.path):
 
 ```lua
-sound.path = '__MyAwesoneMod__/sounds'
+sound.path = '__MyAwesoneMod__/audio'
 
 local clickSound = sound.effect 'gui-click.ogg'
--- path treated as: '__MyAwesomeMod__/sounds/gui-click.ogg'
+-- becomes: '__MyAwesomeMod__/audio/gui-click.ogg'
 
 sound.path = nil -- clear the path
 ```
