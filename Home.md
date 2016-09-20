@@ -32,7 +32,7 @@ style.label 'red-label'   { color = '#F00' }
 style.label 'green-label' { color = '#0F0' }
 ```
 
-If you're new to Lua and wondering how that syntax works, it's semantic sugar for this:
+If you're new to Lua and wondering how that syntax works, it's syntax sugar for this:
 
 ```lua
 -- verbose syntax version of above
