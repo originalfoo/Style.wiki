@@ -20,7 +20,9 @@ The `<Settings>` table can contain the following properties:
 * **`localeKey`** (`String`) - the locale key that specifies which `.ttf` font file to use (default: the most recently used `localeKey`)
 * **`size`** ([`<Number>`](Types#number)) - font size (default: `14`)
 
-## Example
+## Examples
+
+### New sizes for existing fonts
 
 You can use existing fonts, for example the `default` or `default-bold` fonts that are used for most aspects of the game. This is useful if you just want to add some new sizes:
 
@@ -36,15 +38,17 @@ style.font -- bigger font sizes:
   'bold-48' { size = 48 }
 ```
 
-## Custom font files
+### Adding custom fonts
 
 > Note: This requires Factorio 0.14.3 and above (a [bug was fixed](https://forums.factorio.com/viewtopic.php?t=31916)), so it's a good idea to add a `base >= 0.14.3` dependency to your mods' `info.json` file.
+
+#### Custom font files
 
 If you want to add your own font, you'll first need to include its `.ttf` file in the `/fonts` folder of your mod.
 
 For example: `/fonts/my-cool-font.ttf`
 
-### Defining the locale key
+#### Custom font locale keys
 
 Next, you'll need to link to the font from a locale file. This might seem strange, until you realise it allows different font files to be chosen depending on player locale. For example, if a player is Chinese, they don't need a font containing Japanese characters.
 
@@ -59,7 +63,7 @@ This tells the game that a font called 'cool-font' can be found in the file `/fo
 
 A different font file could be specified in other locales (eg. `/locale/cn/fonts.cfg` for Chinese), but if not the game will default to the font defined in the `en` locale.
 
-### Adding the font prototypes
+#### Custom font prototypes
 
 You just define fonts like the first example, only using the locale key from your `fonts.cfg` file, for example:
 
@@ -71,7 +75,7 @@ style.font --> /fonts/my-cool-font.ttf
   'cool-18' { size = 18 }
 ```
 
-### Use in GUI elements
+#### Using custom fonts
 
 Most GUI elements have a `font` property, so you can set the font in their style prototype. For example:
 
