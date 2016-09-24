@@ -34,7 +34,7 @@ Then `<key>` is generally just the relevant key, in uppercase (eg. `A` instead o
 Other special keys include:
 
 * `PRINTSCREEN` - [doesn't work on some versions](https://forums.factorio.com/viewtopic.php?f=182&t=33222)
-* `F1` to `F12` - some keyboards only go up to `F10`
+* `F1` to `F12` - some keyboards only go up to `F10`, and `F12` is default [Steam screenshot key](http://imgur.com/QuGxI)
 
 And there are also "shortcuts" for [mouse interactions](https://forums.factorio.com/viewtopic.php?p=209419#p209419):
 
