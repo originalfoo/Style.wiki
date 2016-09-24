@@ -21,28 +21,32 @@ Where:
 
 ### \<Keys>
 
-Shortcut keys are generally in the form: `<modifier(s)> + <key>`. A quick way to determine valid format is to go in to `Game Options` -> `Keyboard` and start changing shortcuts. What you see in there is also what can be used for the `<Keys>` setting of your shortcut.
+Shortcut keys are generally in the form: `<modifier(s)> + <key>`. A quick way to determine valid format is to go in to `Game Options` -> `Keyboard` and start changing shortcuts. What you see in there is also what can be used for the `<Keys>` setting of your shortcut (any spaces in key descriptions should be replaced by `_` underscore).
 
 The `<modifiers>` are optional and can be one (or more, separated by ` + `) of:
 
-* `ALT`
-* `CONTROL`
-* `SHIFT`
+* `Alt`
+* `Control`
+* `Shift`
 
-Then `<key>` is generally just the relevant key, in uppercase (eg. `A` instead of `a`).
+Then `<key>` is generally just the relevant key symbol, but there are many others including...
 
-Other special keys include:
-
-* `PRINTSCREEN` - [doesn't work on some versions](https://forums.factorio.com/viewtopic.php?f=182&t=33222)
+* `Enter` - already used by vanilla game
+* `Escape` - already used by vanilla game
 * `F1` to `F12` - some keyboards only go up to `F10`, and `F12` is default [Steam screenshot key](http://imgur.com/QuGxI)
+* `Pad_-` - numeric keypad `-`, already used by vanilla game
+* `Pad_+` - numeric keypad `+`, already used by vanilla game
+* `PrintScreen` - [doesn't work on some versions](https://forums.factorio.com/viewtopic.php?f=182&t=33222), and Macs don't have this key
+* `Space` - already used by vanilla game
+* `Tab` - avoid using `Alt` or `Control` modifiers with this key
 
-And there are also "shortcuts" for [mouse interactions](https://forums.factorio.com/viewtopic.php?p=209419#p209419):
+And there are also "shortcuts" for [mouse interactions](https://forums.factorio.com/viewtopic.php?p=209419#p209419) (which can be used in conjunction with `<modifiers>` if desired):
 
-* `MOUSE_BUTTON_1` - left click
-* `MOUSE_BUTTON_2` - right click (can be cumbersome on trackpads/mousepads)
-* `MOUSE_BUTTON_3` - middle click (some mice don't have middle click)
-* `MOUSE_WHEEL_UP` - mouse wheel up (not tested)
-* `MOUSE_WHEEL_DOWN` - mouse wheel down (not tested)
+* `Mouse_Button_1` - left click
+* `Mouse_Button_2` - right click (can be cumbersome on trackpads/mousepads)
+* `Mouse_Button_3` - middle click (some mice don't have middle click)
+* `Mouse_Wheel_Up` - mouse wheel up (not tested)
+* `Mouse_Wheel_Down` - mouse wheel down (not tested)
 
 > It is possible for the shortcut keys to be displayed in a localised string (for example a caption or tooltip on a GUI element). For more information, see [this forum topic](https://forums.factorio.com/viewtopic.php?p=200995#p200995).
 
