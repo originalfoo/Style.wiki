@@ -33,7 +33,7 @@ Then `<key>` is generally just the relevant key symbol, but there are many other
 
 * `Enter` - already used by vanilla game
 * `Escape` - already used by vanilla game
-* `F1` to `F12` - some keyboards only go up to `F10`, and `F12` is default [Steam screenshot key](http://imgur.com/QuGxI)
+* `F1` to `F12` - some keyboards only go up to `F10`, and `F12` is [Steam screenshot key](http://imgur.com/QuGxI)
 * `Pad_-` - numeric keypad `-`, already used by vanilla game
 * `Pad_+` - numeric keypad `+`, already used by vanilla game
 * `PrintScreen` - [doesn't work on some versions](https://forums.factorio.com/viewtopic.php?f=182&t=33222), and Macs don't have this key
