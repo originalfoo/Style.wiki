@@ -13,25 +13,40 @@ Where:
 
 * **`<Keys>`** (`<String> | <Array(String)>`) = **mandatory,** the keyboard shortcut
   * Example: `'Alt + R'` (automatically converted to uppercase)
-  * If you specify an array of keys (strings): [v0.0.6+](https://github.com/aubergine10/Style/releases/tag/v0.0.6)
+  * If you specify an array of keys (strings), then: [v0.0.6+](https://github.com/aubergine10/Style/releases/tag/v0.0.6)
     * the first one that isn't [already in use](shortcut.defined) will be chosen;
     * if they are all already in use, then the first element of the array will be chosen.
 * **`<EventName>`** (`<String>`) = **mandatory,** the event to trigger when the shortcut `<Keys>` are pressed
 * **`<Scope>`** (`<String>`) = optional, the scope of the event (default `global`, which equates to `consume = none`)
 
-### Keys
+### \<Keys>
 
-> There's currently no published list of allowed keys or valid combinations, so information here could be incorrect or missing.
+Shortcut keys are generally in the form: `<modifier(s)> + <key>`. A quick way to determine valid format is to go in to `Game Options` -> `Keyboard` and start changing shortcuts. What you see in there is also what can be used for the `<Keys>` setting of your shortcut.
 
-Shortcut keys are in the form: `<modifier(s)> + <key>`, where `<modifiers>` are optional and can be one (or more, separated by ` + `) of:
+The `<modifiers>` are optional and can be one (or more, separated by ` + `) of:
 
 * `ALT`
 * `CONTROL`
 * `SHIFT`
 
+Then `<key>` is generally just the relevant key, in uppercase (eg. `A` instead of `a`).
+
+Other special keys include:
+
+* `PRINTSCREEN` - [doesn't work on some versions](https://forums.factorio.com/viewtopic.php?f=182&t=33222)
+* `F1` to `F12` - some keyboards only go up to `F10`
+
+And there are also "shortcuts" for [mouse interactions](https://forums.factorio.com/viewtopic.php?p=209419#p209419):
+
+* `MOUSE_BUTTON_1` - left click
+* `MOUSE_BUTTON_2` - right click (can be cumbersome on trackpads/mousepads)
+* `MOUSE_BUTTON_3` - middle click (some mice don't have middle click)
+* `MOUSE_WHEEL_UP` - mouse wheel up (not tested)
+* `MOUSE_WHEEL_DOWN` - mouse wheel down (not tested)
+
 > It is possible for the shortcut keys to be displayed in a localised string (for example a caption or tooltip on a GUI element). For more information, see [this forum topic](https://forums.factorio.com/viewtopic.php?p=200995#p200995).
 
-### Scope
+### \<Scope>
 
 The `scope` setting defines what (your mod, other mods, the game?) can receive the event:
 
