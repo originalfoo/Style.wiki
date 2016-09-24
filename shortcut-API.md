@@ -21,7 +21,7 @@ Where:
 
 ### \<Keys>
 
-Shortcut keys are generally in the form: `<modifier(s)> + <key>`. A quick way to determine valid format is to go in to `Game Options` -> `Keyboard` and start changing shortcuts. What you see in there is also what can be used for the `<Keys>` setting of your shortcut (any spaces in key descriptions should be replaced by `_` underscore).
+Shortcut keys are generally in the form: `<modifier(s)> + <key>`. A quick way to determine valid format is to go in to `Game Options` -> `Keyboard` and start changing shortcuts. What you see in there is also what can be used for the `<Keys>` setting of your shortcut (spaces sometimes need replacing with `_` underscore).
 
 The `<modifiers>` are optional and can be one (or more, separated by ` + `) of:
 
